@@ -1,0 +1,7 @@
+Metric,Result
+Total Number of Assets Processed,422
+hive_column Assets Processed,323
+hive_table Assets Processed,99
+Total Time to Compliance,22 minutes 0 seconds
+Mean Per-Asset Time to Compliance,3.1 seconds
+Standard Deviation,2.9 seconds
