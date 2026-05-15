@@ -39,7 +39,7 @@ To replicate this experiment, you need a running environment with the following 
 Clone this repository:
 
 ```bash
-git clone https://github.com/makermi/proactive-governance-experiment.git
+git clone https://github.com/AnonymExplorer/proactive-governance-experiment.git
 cd proactive-governance-experiment
 ```
 
