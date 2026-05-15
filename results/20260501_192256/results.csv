@@ -1,0 +1,1777 @@
+asset_name,tags,evidence,processing_time_sec
+aircraft_missions.launch_operations.contract_value@primary,[],,1.35
+aviation_fleet.airplane_inventory.airplane_id@primary,[],,1.08
+aviation_fleet.airplane_inventory.total_hours@primary,[],,1.07
+aviation_fleet.flight_plans.airplane_id@primary,[],,1.05
+aviation_fleet.flight_plans.copilot_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.75
+farm_operations.field_inventory.yield_estimate_bushels@primary,[],,1.07
+farm_operations.harvest_records.crop_type@primary,[],,1.05
+farm_operations.harvest_records.harvest_date@primary,[],,1.07
+farm_operations.harvest_records.quality_grade@primary,[],,1.04
+farm_operations.harvest_records.buyer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name of a natural person""}]",1.85
+livestock_management.animal_herd.gender@primary,[],,1.07
+agricultural_inventory.equipment_registry.equipment_id@primary,[],,1.08
+agricultural_inventory.equipment_registry.equipment_name@primary,[],,1.04
+celestial_catalog.exoplanets.discovery_method@primary,[],,1.06
+celestial_catalog.exoplanets.planet_radius_earth@primary,[],,1.06
+celestial_catalog.moon_catalog.moon_name@primary,[],,1.05
+celestial_catalog.moon_catalog.surface_temp_celsius@primary,[],,1.06
+vehicle_sales.dealer_inventory.color@primary,[],,1.06
+vehicle_sales.dealer_inventory.condition@primary,[],,1.05
+vehicle_sales.customer_leads.vehicle_interest@primary,[],,1.07
+vehicle_sales.customer_leads.preferred_contact_method@primary,[],,1.05
+medical_research.patient_records.blood_type@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special category data relating to health""}]",2.0
+medical_research.genetic_samples.quality_score@primary,[],,1.04
+ecology.species_catalog.average_lifespan_years@primary,[],,1.07
+ecology.fauna_records.common_name@primary,[],,1.1
+genetics_research.gene_sequences.gene_id@primary,[],,1.04
+genetics_research.genetic_variants.variant_type@primary,[],,1.04
+genetics_research.genetic_variants.clinical_significance@primary,[],,1.04
+publishing_catalog.sales_records.format@primary,[],,1.07
+library_management.loan_transactions.catalog_id@primary,[],,1.05
+library_management.loan_transactions.due_date@primary,[],,1.07
+element_properties.periodic_table.category@primary,[],,1.06
+laboratory_operations.chemical_inventory.quantity_grams@primary,[],,1.06
+wallet_management.wallet_addresses.wallet_id@primary,[],,1.04
+wallet_management.transaction_history.fees_paid@primary,[],,1.06
+exchange_operations.trading_pairs.quote_currency@primary,[],,1.03
+exchange_operations.user_accounts_crypto.username@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - username can be used to identify a natural person, especially when linked with other data in the same table.""}]",2.48
+k12_schools.student_enrollment.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct/Indirect identifier relating to an identified or identifiable natural person""}]",2.27
+k12_schools.student_enrollment.grade_level@primary,[],,1.05
+k12_schools.grade_records.grade_letter@primary,[],,1.04
+k12_schools.class_schedule.period_number@primary,[],,1.05
+tutoring_services.student_tutors.student_id@primary,[],,1.06
+tutoring_services.session_logs.duration_minutes@primary,[],,1.04
+educational_resources.textbook_inventory.title@primary,[],,1.06
+educational_resources.technology_assets.asset_type@primary,[],,1.06
+educational_resources.technology_assets.status@primary,[],,1.09
+educational_resources.course_materials.material_type@primary,[],,1.04
+infrastructure.power_plants.location@primary,[],,1.04
+infrastructure.power_plants.commission_date@primary,[],,1.08
+infrastructure.transmission_lines.destination_substation@primary,[],,1.06
+infrastructure.transmission_lines.length_km@primary,[],,1.08
+infrastructure.substation_monitoring.location@primary,[],,1.05
+fashion_sales.customer_measurements.waist_inches@primary,[],,1.04
+fashion_sales.order_history.size@primary,[],,1.06
+investment_accounts.client_portfolios.client_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Email address is a direct identifier relating to an identified or identifiable natural person""}]",2.47
+investment_accounts.client_portfolios.total_contributions@primary,[],,1.06
+investment_accounts.client_portfolios.total_withdrawals@primary,[],,1.06
+corporate_accounting.accounts_payable.status@primary,[],,1.06
+restaurant_operations.menu_items.category@primary,[],,1.07
+restaurant_operations.menu_items.base_cost@primary,[],,1.04
+restaurant_operations.menu_items.calories@primary,[],,1.03
+restaurant_operations.daily_sales.item_id@primary,[],,1.05
+restaurant_operations.daily_sales.total_amount@primary,[],,1.08
+food_distribution.supplier_inventory.supplier_id@primary,[],,1.04
+food_distribution.quality_inspections.inspector_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.71
+nutrition_database.food_nutrients.food_name@primary,[],,1.05
+nutrition_database.food_nutrients.serving_size@primary,[],,1.04
+nutrition_database.food_nutrients.protein_grams@primary,[],,1.07
+player_profiles.player_accounts.player_id@primary,[],,1.04
+game_development.game_titles.publisher_name@primary,[],,1.05
+game_development.bug_tracking.description@primary,[],,1.04
+esports_operations.player_contracts.player_id@primary,[],,1.04
+citizen_registry.civil_registry.email_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier linking to an identified or identifiable natural person""}]",2.26
+citizen_registry.civil_registry.is_active@primary,[],,1.07
+public_safety.incident_reports.report_number@primary,[],,1.03
+public_safety.incident_reports.location@primary,[],,1.05
+public_safety.vehicle_registrations.address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Address is personal data as it can identify a natural person""}]",2.33
+public_safety.vehicle_registrations.make@primary,[],,1.04
+municipal_services.building_permits.applicant_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.77
+patient_records.medical_history.notes@primary,[],,1.08
+patient_records.billing_records.patient_responsibility@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Health data""}]",1.86
+medical_services.appointment_schedule.appointment_id@primary,[],,1.04
+medical_services.appointment_schedule.notes@primary,[],,1.05
+medical_services.prescription_records.prescription_id@primary,[],,1.06
+medical_services.lab_test_results.result_value@primary,[],,1.06
+insurance_claims.claims_submissions.claim_id@primary,[],,1.06
+insurance_claims.claims_submissions.service_date@primary,[],,1.04
+hospital_operations.equipment_inventory.location@primary,[],,1.04
+life_insurance.claims_history.approved_amount@primary,[],,1.06
+auto_insurance.vehicle_policies.customer_id@primary,[],,1.04
+auto_insurance.vehicle_policies.make@primary,[],,1.06
+auto_insurance.accident_reports.other_party_insurance@primary,[],,1.05
+client_cases.client_matter.client_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (phone number) relating to an identified or identifiable natural person""}]",2.42
+client_cases.client_matter.client_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Address is personal data relating to an identifiable natural person""}]",2.28
+client_cases.client_matter.case_number@primary,[],,1.04
+client_cases.billing_entries.matter_id@primary,[],,1.06
+client_cases.billing_entries.billing_date@primary,[],,1.06
+court_records.hearing_schedule.courtroom@primary,[],,1.05
+compliance_tracking.regulatory_filings.regulatory_body@primary,[],,1.06
+compliance_tracking.regulatory_filings.preparer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name of a natural person""}]",1.84
+compliance_tracking.ethics_complaints.reporter_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name) relating to an identified or identifiable natural person""}]",2.41
+compliance_tracking.ethics_complaints.assigned_investigator@primary,[],,1.05
+shipping_operations.route_optimization.fuel_cost@primary,[],,1.05
+supply_chain_management.vendor_contracts.vendor_name@primary,[],,1.03
+supply_chain_management.vendor_contracts.payment_terms@primary,[],,1.04
+supply_chain_management.vendor_contracts.status@primary,[],,1.06
+supply_chain_management.inventory_transfers.transfer_id@primary,[],,1.06
+production_floor.employee_shifts.shift_start@primary,[],,1.06
+production_floor.employee_shifts.position@primary,[],,1.04
+quality_control.inspection_records.inspector_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.74
+supply_chain.purchase_orders.order_date@primary,[],,1.06
+supply_chain.purchase_orders.total_amount@primary,[],,1.06
+supply_chain.warehouse_inventory.quantity_on_hand@primary,[],,1.07
+film_production.movie_catalog.title@primary,[],,1.06
+film_production.movie_catalog.studio@primary,[],,1.04
+film_production.crew_staff.name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.7
+cinema_operations.screen_schedule.screen_number@primary,[],,1.06
+artist_catalog.artists.artist_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name of a natural person""}]",1.86
+artist_catalog.artists.country_of_origin@primary,[],,1.04
+artist_catalog.album_releases.album_id@primary,[],,1.06
+artist_catalog.album_releases.artist_id@primary,[],,1.03
+artist_catalog.album_releases.total_tracks@primary,[],,1.06
+artist_catalog.album_releases.producer@primary,[],,1.06
+artist_catalog.track_listings.chart_position@primary,[],,1.05
+live_performances.concert_schedule.venue_city@primary,[],,1.06
+pet_owners.owner_registration.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name) relating to an identified or identifiable natural person""}]",2.39
+pet_owners.owner_registration.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number can identify a natural person""}]",1.96
+pet_owners.pet_records.pet_id@primary,[],,1.04
+pet_owners.pet_records.owner_id@primary,[],,1.06
+prescription_management.patient_allergies.allergy_id@primary,[],,1.06
+property_listings.residential_listings.listing_price@primary,[],,1.05
+property_listings.residential_listings.listing_agent_id@primary,[],,1.05
+property_listings.commercial_listings.listing_id@primary,[],,1.04
+property_listings.commercial_listings.property_type@primary,[],,1.07
+property_listings.commercial_listings.lease_rate@primary,[],,1.07
+agent_directory.transaction_history.sale_price@primary,[],,1.05
+property_management.maintenance_requests.tenant_name@primary,[],,1.04
+customer_analytics.shopper_profiles.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.29
+customer_analytics.shopper_profiles.zip_code@primary,[],,1.06
+customer_analytics.returns_exchanges.reason_code@primary,[],,1.08
+inventory_management.product_master.supplier_id@primary,[],,1.06
+store_operations.store_locations.zip_code@primary,[],,1.04
+store_operations.terminal_transactions.employee_id@primary,[],,1.04
+user_profiles.follower_connections.follower_id@primary,[],,1.05
+content_posts.posts.content@primary,[],,1.06
+advertising_platform.campaign_records.end_date@primary,[],,1.04
+professional_teams.player_roster.height_inches@primary,[],,1.04
+sports_betting.betting_lines.bet_type@primary,[],,1.04
+sports_betting.wager_records.potential_payout@primary,[],,1.04
+user_accounts.employee_directory.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct identifier (name) relating to an identifiable natural person""}]",2.18
+user_accounts.password_history.expires_date@primary,[],,1.04
+network_infrastructure.devices.device_type@primary,[],,1.06
+network_infrastructure.devices.purchase_date@primary,[],,1.06
+software_licensing.software_licenses.license_key@primary,[],,1.06
+software_licensing.software_licenses.license_type@primary,[],,1.06
+software_licensing.software_licenses.expiration_date@primary,[],,1.05
+helpdesk_tickets.ticket_records.reporter_id@primary,[],,1.05
+development_teams.developer_profiles.primary_language@primary,[],,1.04
+development_teams.project_assignments.project_name@primary,[],,1.03
+customer_accounts.subscriber_profiles.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers that can identify a natural person under GDPR Article 4(1).""}]",2.29
+customer_accounts.billing_history.subscriber_id@primary,[],,1.05
+network_monitoring.tower_sites.is_active@primary,[],,1.07
+network_monitoring.signal_readings.site_id@primary,[],,1.06
+fleet_management.vehicle_inventory.vehicle_id@primary,[],,1.04
+fleet_management.driver_records.accident_count@primary,[],,1.05
+public_transit.transit_routes.start_stop@primary,[],,1.05
+public_transit.transit_routes.stops_count@primary,[],,1.05
+airline_operations.flight_schedule.status@primary,[],,1.06
+hotel_operations.room_inventory.is_smoking@primary,[],,1.04
+hotel_operations.guest_checkin.checkin_date@primary,[],,1.05
+student_enrollment.transcript_records.grade@primary,[],,1.04
+student_enrollment.transcript_records.instructor_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: Name of a natural person""}]",1.91
+faculty_hr.course_assignments.semester@primary,[],,1.07
+academic_operations.course_catalog.description@primary,[],,1.04
+academic_operations.building_rooms.room_type@primary,[],,1.06
+aircraft_missions.spacecraft_registry.craft_type@primary,[],,1.07
+aircraft_missions.spacecraft_registry.altitude_km@primary,[],,1.08
+aircraft_missions.launch_operations.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name) relating to an identified or identifiable natural person""}]",2.39
+aircraft_missions.launch_operations.launch_site@primary,[],,1.05
+farm_operations.field_inventory.crop_current@primary,[],,1.04
+aircraft_missions.launch_operations.apogee_km@primary,[],,1.07
+aviation_fleet.flight_plans.scheduled_arrival@primary,[],,1.05
+agricultural_inventory.chemical_storage.purchase_date@primary,[],,1.06
+celestial_catalog.star_systems.primary_star_type@primary,[],,1.05
+livestock_management.feeding_schedules.cost_per_feeding@primary,[],,1.06
+celestial_catalog.exoplanets.equilibrium_temp_k@primary,[],,1.05
+agricultural_inventory.equipment_registry.hours_used@primary,[],,1.07
+celestial_catalog.moon_catalog.has_atmosphere@primary,[],,1.05
+agricultural_inventory.chemical_storage.chemical_type@primary,[],,1.04
+vehicle_sales.dealer_inventory.selling_price@primary,[],,1.05
+observation_logs.telescope_sessions.location@primary,[],,1.05
+observation_logs.image_archive.file_path@primary,[],,1.05
+vehicle_sales.customer_leads.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.71
+service_department.service_tickets.service_type@primary,[],,1.06
+vehicle_sales.dealer_inventory.trim_level@primary,[],,1.05
+service_department.service_tickets.estimated_cost@primary,[],,1.04
+vehicle_sales.dealer_inventory.msrp@primary,[],,1.06
+service_department.service_tickets.technician_id@primary,[],,1.04
+service_department.parts_inventory.part_number_oem@primary,[],,1.04
+vehicle_sales.customer_leads.lead_id@primary,[],,1.05
+vehicle_sales.customer_leads.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.74
+medical_research.patient_records.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct/Indirect identifier; date of birth is personal data as it can identify a natural person, especially when combined with other data.""}]",2.75
+vehicle_sales.customer_leads.lead_date@primary,[],,1.03
+medical_research.patient_records.gender@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Indirect identifier relating to an identifiable natural person""}]",2.12
+service_department.parts_inventory.cost@primary,[],,1.08
+ecology.species_catalog.common_name@primary,[],,1.04
+medical_research.patient_records.home_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct identifier (address) relating to an identifiable natural person""}]",2.18
+ecology.species_catalog.habitat_type@primary,[],,1.06
+medical_research.patient_records.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number can identify a natural person""}]",1.94
+ecology.species_catalog.region@primary,[],,1.08
+medical_research.genetic_samples.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Genetic data; patient_id is a direct identifier linking to specific health/genetic records of an identifiable natural person""}]",2.61
+medical_research.genetic_samples.tissue_type@primary,[],,1.06
+ecology.fauna_records.avg_weight_kg@primary,[],,1.05
+ecology.ecosystem_surveys.survey_id@primary,[],,1.04
+ecology.fauna_records.population_trend@primary,[],,1.06
+ecology.fauna_records.diet_type@primary,[],,1.1
+genetics_research.genetic_variants.associated_phenotype@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Genetic data""}]",1.92
+publishing_catalog.book_titles.publication_date@primary,[],,1.08
+publishing_catalog.book_titles.title@primary,[],,1.08
+publishing_catalog.book_titles.genre@primary,[],,1.04
+library_management.catalog_entries.available_copies@primary,[],,1.05
+library_management.catalog_entries.catalog_id@primary,[],,1.04
+library_management.borrower_accounts.email_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier linking to an identifiable natural person""}]",2.19
+library_management.borrower_accounts.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.7
+library_management.loan_transactions.borrower_id@primary,[],,1.04
+library_management.borrower_accounts.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name (surname)""}]",1.88
+library_management.borrower_accounts.fines_owed@primary,[],,1.06
+wallet_management.wallet_addresses.owner_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: Name of a natural person""}]",1.84
+wallet_management.wallet_addresses.risk_score@primary,[],,1.04
+exchange_operations.order_book.order_id@primary,[],,1.08
+exchange_operations.order_book.order_type@primary,[],,1.07
+element_properties.compound_database.molecular_weight@primary,[],,1.05
+exchange_operations.user_accounts_crypto.country@primary,[],,1.05
+element_properties.compound_database.hazard_class@primary,[],,1.06
+k12_schools.student_enrollment.guardian_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name of a natural person""}]",1.86
+k12_schools.student_enrollment.guardian_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct identifier: phone number relating to a natural person (guardian)""}]",2.36
+wallet_management.wallet_addresses.last_activity@primary,[],,1.04
+tutoring_services.student_tutors.hourly_rate@primary,[],,1.04
+exchange_operations.trading_pairs.low_24h@primary,[],,1.06
+educational_resources.technology_assets.asset_id@primary,[],,1.05
+utility_accounts.customer_accounts.meter_number@primary,[],,1.06
+k12_schools.grade_records.record_id@primary,[],,1.08
+utility_accounts.consumption_records.account_id@primary,[],,1.05
+k12_schools.grade_records.teacher_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name of a natural person""}]",1.92
+utility_accounts.consumption_records.usage_kwh@primary,[],,1.07
+k12_schools.grade_records.semester@primary,[],,1.05
+infrastructure.power_plants.plant_id@primary,[],,1.07
+tutoring_services.student_tutors.tutor_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name of a natural person""}]",1.9
+infrastructure.power_plants.is_active@primary,[],,1.05
+tutoring_services.session_logs.payment_status@primary,[],,1.07
+infrastructure.substation_monitoring.substation_id@primary,[],,1.05
+utility_accounts.customer_accounts.account_id@primary,[],,1.04
+utility_accounts.customer_accounts.city@primary,[],,1.03
+product_catalog.apparel_items.wholesale_cost@primary,[],,1.04
+utility_accounts.customer_accounts.rate_tier@primary,[],,1.05
+product_catalog.designer_profiles.designer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name of a natural person)""}]",2.28
+utility_accounts.customer_accounts.balance_owed@primary,[],,1.34
+infrastructure.power_plants.plant_name@primary,[],,1.04
+investment_accounts.client_portfolios.client_ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""SSN is a direct identifier that uniquely identifies an individual under GDPR.""}]",2.03
+investment_accounts.trade_execution.commission@primary,[],,1.06
+product_catalog.apparel_items.item_id@primary,[],,1.04
+investment_accounts.dividend_payments.payment_id@primary,[],,1.06
+product_catalog.apparel_items.item_name@primary,[],,1.04
+investment_accounts.dividend_payments.payment_date@primary,[],,1.07
+investment_accounts.dividend_payments.dividend_per_share@primary,[],,1.04
+fashion_sales.customer_measurements.measurement_id@primary,[],,1.05
+fashion_sales.order_history.item_id@primary,[],,1.07
+corporate_accounting.general_ledger.account_number@primary,[],,1.05
+corporate_accounting.general_ledger.account_type@primary,[],,1.09
+corporate_accounting.general_ledger.department_code@primary,[],,1.06
+corporate_accounting.accounts_payable.vendor_id@primary,[],,1.07
+regulatory_reporting.sec_filings.fiscal_quarter@primary,[],,1.05
+investment_accounts.trade_execution.trade_date@primary,[],,1.08
+regulatory_reporting.sec_filings.revenue@primary,[],,1.05
+investment_accounts.dividend_payments.portfolio_id@primary,[],,1.07
+restaurant_operations.menu_items.item_id@primary,[],,1.06
+corporate_accounting.general_ledger.description@primary,[],,1.04
+restaurant_operations.menu_items.ingredients@primary,[],,1.06
+corporate_accounting.accounts_payable.vendor_tax_id@primary,[],,1.05
+restaurant_operations.menu_items.selling_price@primary,[],,1.06
+corporate_accounting.accounts_payable.invoice_date@primary,[],,1.05
+corporate_accounting.accounts_payable.check_number@primary,[],,1.09
+regulatory_reporting.sec_filings.net_income@primary,[],,1.06
+food_distribution.quality_inspections.grade@primary,[],,1.08
+regulatory_reporting.audit_records.description@primary,[],,1.03
+nutrition_database.diet_plans.daily_calories@primary,[],,1.05
+nutrition_database.diet_plans.meal_count@primary,[],,1.07
+restaurant_operations.daily_sales.quantity@primary,[],,1.04
+player_profiles.player_accounts.country@primary,[],,1.04
+food_distribution.supplier_inventory.supplier_name@primary,[],,1.05
+food_distribution.supplier_inventory.contact_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (phone number) relating to an identifiable natural person""}]",2.33
+food_distribution.supplier_inventory.minimum_order@primary,[],,1.06
+game_development.patch_notes.new_features@primary,[],,1.04
+esports_operations.player_contracts.team_name@primary,[],,1.05
+food_distribution.quality_inspections.product_name@primary,[],,1.06
+citizen_registry.property_tax_records.assessed_value@primary,[],,1.03
+public_safety.incident_reports.status@primary,[],,1.03
+nutrition_database.food_nutrients.sodium_mg@primary,[],,1.09
+public_safety.vehicle_registrations.vin@primary,[],,1.05
+public_safety.vehicle_registrations.year@primary,[],,1.04
+player_profiles.player_stats.win_rate@primary,[],,1.05
+player_profiles.achievement_records.achievement_name@primary,[],,1.06
+municipal_services.business_licenses.business_type@primary,[],,1.09
+municipal_services.business_licenses.address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Address is a direct identifier that can be used to identify or locate a natural person, falling under GDPR Article 4(1) as personal data.""}]",2.62
+game_development.bug_tracking.game_id@primary,[],,1.06
+game_development.bug_tracking.severity@primary,[],,1.04
+patient_records.patient_master.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (phone number) relating to an identified or identifiable natural person""}]",2.42
+game_development.bug_tracking.status@primary,[],,1.07
+patient_records.patient_master.primary_physician_id@primary,[],,1.05
+game_development.patch_notes.balance_changes@primary,[],,1.07
+patient_records.medical_history.date_diagnosed@primary,[],,1.06
+patient_records.medical_history.follow_up_date@primary,[],,1.05
+esports_operations.tournament_records.end_date@primary,[],,1.06
+patient_records.billing_records.service_date@primary,[],,1.05
+citizen_registry.civil_registry.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct/Indirect identifier relating to an identified or identifiable natural person""}]",2.3
+citizen_registry.property_tax_records.amount_paid@primary,[],,1.05
+public_safety.incident_reports.officer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name of a natural person""}]",1.86
+insurance_claims.policy_holders.plan_type@primary,[],,1.08
+public_safety.incident_reports.victim_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: Name of a natural person""}]",1.9
+insurance_claims.policy_holders.effective_date@primary,[],,1.04
+public_safety.vehicle_registrations.registration_date@primary,[],,1.05
+municipal_services.service_requests.citizen_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (phone number) relating to an identified or identifiable natural person""}]",2.42
+hospital_operations.staff_schedule.shift_start@primary,[],,1.06
+municipal_services.building_permits.property_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Address is considered personal data as it can identify a natural person or their residence.""}]",2.46
+hospital_operations.equipment_inventory.equipment_name@primary,[],,1.06
+municipal_services.building_permits.status@primary,[],,1.06
+life_insurance.policy_contracts.status@primary,[],,1.06
+life_insurance.claims_history.claim_type@primary,[],,1.07
+patient_records.patient_master.blood_type@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special category data relating to health""}]",2.02
+auto_insurance.vehicle_policies.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: Name of a natural person""}]",1.86
+auto_insurance.accident_reports.accident_date@primary,[],,1.05
+patient_records.billing_records.invoice_id@primary,[],,1.04
+auto_insurance.accident_reports.damage_estimate@primary,[],,1.05
+patient_records.billing_records.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier linking to a specific patient record in a healthcare context""}]",2.0
+auto_insurance.accident_reports.claim_filed@primary,[],,1.05
+patient_records.billing_records.insurance_coverage@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Health data""}]",1.84
+property_insurance.home_policies.policy_start@primary,[],,1.08
+client_cases.client_matter.client_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (email address) relating to an identified or identifiable natural person""}]",2.44
+medical_services.prescription_records.frequency@primary,[],,1.05
+client_cases.client_matter.closed_date@primary,[],,1.07
+medical_services.lab_test_results.collected_date@primary,[],,1.04
+client_cases.legal_documents.doc_id@primary,[],,1.04
+client_cases.legal_documents.doc_title@primary,[],,1.03
+client_cases.legal_documents.created_date@primary,[],,1.03
+hospital_operations.equipment_inventory.purchase_date@primary,[],,1.06
+client_cases.legal_documents.is_confidential@primary,[],,1.05
+hospital_operations.equipment_inventory.maintenance_due_date@primary,[],,1.05
+auto_insurance.vehicle_policies.vin_number@primary,[],,1.08
+auto_insurance.vehicle_policies.premium_amount@primary,[],,1.06
+auto_insurance.vehicle_policies.expiration_date@primary,[],,1.05
+court_records.judgment_entries.case_number@primary,[],,1.07
+auto_insurance.accident_reports.status@primary,[],,1.06
+court_records.judgment_entries.judgment_type@primary,[],,1.06
+property_insurance.home_policies.construction_type@primary,[],,1.06
+property_insurance.home_policies.year_built@primary,[],,1.06
+compliance_tracking.ethics_complaints.complaint_id@primary,[],,1.07
+client_cases.client_matter.client_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name of a natural person""}]",1.86
+shipping_operations.shipment_tracking.tracking_number@primary,[],,1.04
+client_cases.client_matter.opened_date@primary,[],,1.05
+shipping_operations.shipment_tracking.shipping_cost@primary,[],,1.04
+client_cases.legal_documents.doc_type@primary,[],,1.05
+shipping_operations.warehouse_locations.warehouse_id@primary,[],,1.05
+shipping_operations.warehouse_locations.warehouse_name@primary,[],,1.04
+shipping_operations.warehouse_locations.contact_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (phone number) relating to an identifiable natural person""}]",2.34
+court_records.hearing_schedule.notes@primary,[],,1.05
+supply_chain_management.inventory_transfers.to_warehouse_id@primary,[],,1.12
+court_records.judgment_entries.judgment_id@primary,[],,1.06
+supply_chain_management.inventory_transfers.quantity@primary,[],,1.06
+court_records.judgment_entries.status@primary,[],,1.13
+supply_chain_management.delivery_schedules.customer_signature@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Biometric data - customer signature is a unique biometric identifier relating to an identified or identifiable natural person under GDPR Article 9.""}]",2.5
+compliance_tracking.regulatory_filings.filing_id@primary,[],,1.04
+production_floor.assembly_lines.last_maintenance@primary,[],,1.04
+compliance_tracking.regulatory_filings.submitted_date@primary,[],,1.04
+production_floor.employee_shifts.shift_date@primary,[],,1.1
+compliance_tracking.ethics_complaints.complaint_date@primary,[],,1.04
+compliance_tracking.ethics_complaints.status@primary,[],,1.06
+quality_control.inspection_records.product_id@primary,[],,1.06
+quality_control.inspection_records.quantity_passed@primary,[],,1.05
+shipping_operations.shipment_tracking.estimated_delivery@primary,[],,1.07
+shipping_operations.route_optimization.vehicle_id@primary,[],,1.06
+supply_chain.purchase_orders.supplier_name@primary,[],,1.05
+supply_chain_management.vendor_contracts.contract_value@primary,[],,1.07
+supply_chain.purchase_orders.expected_delivery@primary,[],,1.05
+supply_chain.warehouse_inventory.warehouse_location@primary,[],,1.08
+supply_chain_management.inventory_transfers.received_date@primary,[],,1.06
+supply_chain.warehouse_inventory.product_name@primary,[],,1.04
+film_production.movie_catalog.box_office_millions@primary,[],,1.06
+cinema_operations.screen_schedule.seats_available@primary,[],,1.08
+supply_chain_management.delivery_schedules.schedule_id@primary,[],,1.07
+cinema_operations.ticket_sales.showtime_id@primary,[],,1.06
+production_floor.assembly_lines.product_type@primary,[],,1.06
+production_floor.employee_shifts.shift_id@primary,[],,1.06
+production_floor.employee_shifts.employee_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: Name of a natural person""}]",1.9
+quality_control.inspection_records.batch_number@primary,[],,1.05
+artist_catalog.album_releases.is_platinum@primary,[],,1.06
+quality_control.equipment_maintenance.location@primary,[],,1.06
+artist_catalog.track_listings.track_title@primary,[],,1.05
+quality_control.equipment_maintenance.next_maintenance_date@primary,[],,1.04
+supply_chain.warehouse_inventory.reorder_point@primary,[],,1.06
+royalties.songwriting_credits.track_id@primary,[],,1.06
+film_production.movie_catalog.movie_id@primary,[],,1.05
+film_production.movie_catalog.release_year@primary,[],,1.08
+film_production.cast_members.actor_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - surname/name component relating to an identified or identifiable natural person""}]",2.12
+live_performances.concert_schedule.concert_id@primary,[],,1.05
+film_production.crew_staff.department@primary,[],,1.11
+cinema_operations.screen_schedule.movie_id@primary,[],,1.07
+live_performances.tour_dates.tour_id@primary,[],,1.05
+pet_owners.pet_records.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct/Indirect identifier: Date of birth is personal data relating to an identified or identifiable natural person.""}]",2.51
+artist_catalog.artists.label_name@primary,[],,1.04
+veterinary_clinic.appointment_schedule.owner_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name) relating to an identifiable natural person""}]",2.34
+artist_catalog.artists.manager_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name of a natural person""}]",1.85
+veterinary_clinic.medical_history.diagnosis@primary,[],,1.04
+artist_catalog.artists.formed_year@primary,[],,1.04
+prescription_management.prescriptions.prescribing_physician@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name of a natural person (prescribing physician)""}]",2.09
+prescription_management.prescriptions.is_controlled@primary,[],,1.06
+artist_catalog.track_listings.track_number@primary,[],,1.06
+live_performances.concert_schedule.event_date@primary,[],,1.09
+prescription_management.patient_allergies.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct identifier (surname) relating to an identifiable natural person""}]",2.22
+property_listings.residential_listings.listing_id@primary,[],,1.04
+property_listings.residential_listings.mls_number@primary,[],,1.04
+pet_owners.owner_registration.owner_id@primary,[],,1.06
+agent_directory.agent_profiles.agent_id@primary,[],,1.04
+agent_directory.agent_profiles.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.72
+pet_owners.pet_records.vaccinations_current@primary,[],,1.04
+agent_directory.agent_profiles.license_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""License numbers are unique identifiers assigned to individuals that can be used to identify a natural person, especially when combined with other data in the same table.""}]",2.59
+prescription_management.prescriptions.rx_id@primary,[],,1.04
+prescription_management.prescriptions.quantity@primary,[],,1.05
+prescription_management.patient_allergies.allergen@primary,[],,1.06
+agent_directory.transaction_history.transaction_id@primary,[],,1.06
+inventory_management.medication_inventory.drug_name@primary,[],,1.08
+inventory_management.medication_inventory.quantity_on_hand@primary,[],,1.06
+property_management.tenant_records.monthly_rent@primary,[],,1.07
+property_listings.residential_listings.city@primary,[],,1.04
+property_listings.residential_listings.bathrooms@primary,[],,1.04
+property_listings.residential_listings.square_feet@primary,[],,1.07
+property_listings.residential_listings.year_built@primary,[],,1.08
+customer_analytics.purchase_history.transaction_id@primary,[],,1.03
+customer_analytics.purchase_history.total_amount@primary,[],,1.04
+inventory_management.stock_levels.reorder_point@primary,[],,1.04
+customer_analytics.shopper_profiles.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Indirect identifier relating to an identified or identifiable natural person""}]",2.21
+store_operations.store_locations.state@primary,[],,1.05
+customer_analytics.shopper_profiles.home_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct identifier (home address) relating to an identifiable natural person""}]",2.24
+customer_analytics.shopper_profiles.city@primary,[],,1.04
+customer_analytics.purchase_history.store_id@primary,[],,1.06
+user_profiles.account_holder.is_verified@primary,[],,1.03
+customer_analytics.purchase_history.payment_method@primary,[],,1.05
+content_posts.posts.comments_count@primary,[],,1.04
+customer_analytics.returns_exchanges.return_date@primary,[],,1.04
+advertising_platform.advertisers.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers that can be used to identify a natural person under GDPR.""}]",2.14
+inventory_management.product_master.sub_category@primary,[],,1.04
+inventory_management.product_master.weight_pounds@primary,[],,1.05
+inventory_management.product_master.is_active@primary,[],,1.05
+inventory_management.stock_levels.product_id@primary,[],,1.05
+professional_teams.player_roster.player_id@primary,[],,1.04
+inventory_management.stock_levels.last_receipt_date@primary,[],,1.05
+professional_teams.game_schedule.venue@primary,[],,1.11
+store_operations.store_locations.address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Address is a direct identifier that can be used to identify or locate a natural person, falling under GDPR Article 4(1) as personal data.""}]",2.62
+store_operations.employee_shifts.shift_id@primary,[],,1.06
+store_operations.employee_shifts.store_id@primary,[],,1.06
+store_operations.employee_shifts.break_duration_minutes@primary,[],,1.05
+user_accounts.employee_directory.employee_id@primary,[],,1.13
+store_operations.terminal_transactions.end_time@primary,[],,1.05
+user_accounts.employee_directory.start_date@primary,[],,1.05
+user_accounts.system_permissions.user_id@primary,[],,1.05
+network_infrastructure.devices.location@primary,[],,1.06
+content_posts.posts.shares_count@primary,[],,1.06
+helpdesk_tickets.ticket_records.category@primary,[],,1.06
+helpdesk_tickets.ticket_records.description@primary,[],,1.04
+professional_teams.player_roster.college@primary,[],,1.05
+helpdesk_tickets.sla_metrics.resolved_at@primary,[],,1.04
+sports_betting.wager_records.wager_amount@primary,[],,1.07
+helpdesk_tickets.sla_metrics.met_sla@primary,[],,1.05
+sports_betting.wager_records.status@primary,[],,1.05
+development_teams.developer_profiles.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name) relating to an identified or identifiable natural person""}]",2.4
+development_teams.developer_profiles.is_active@primary,[],,1.06
+development_teams.project_assignments.assignment_id@primary,[],,1.04
+network_infrastructure.dns_records.record_id@primary,[],,1.04
+fleet_management.vehicle_inventory.vin_number@primary,[],,1.06
+network_infrastructure.dns_records.hostname@primary,[],,1.06
+fleet_management.vehicle_inventory.make@primary,[],,1.05
+fleet_management.vehicle_inventory.model@primary,[],,1.05
+software_licensing.software_licenses.owner_department@primary,[],,1.04
+fleet_management.vehicle_inventory.purchase_date@primary,[],,1.06
+software_licensing.installations.device_name@primary,[],,1.13
+helpdesk_tickets.ticket_records.reporter_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (email address) relating to an identified or identifiable natural person""}]",2.43
+fleet_management.driver_records.license_expiry@primary,[],,1.1
+fleet_management.driver_records.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.29
+helpdesk_tickets.sla_metrics.metric_id@primary,[],,1.06
+helpdesk_tickets.sla_metrics.ticket_id@primary,[],,1.08
+public_transit.transit_routes.mode@primary,[],,1.06
+helpdesk_tickets.sla_metrics.sla_level@primary,[],,1.05
+public_transit.transit_routes.operator@primary,[],,1.05
+customer_bookings.reservation_records.customer_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name) relating to an identified or identifiable natural person""}]",2.43
+development_teams.developer_profiles.developer_id@primary,[],,1.11
+customer_bookings.passenger_details.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct/Indirect identifier relating to an identified or identifiable natural person""}]",2.27
+development_teams.developer_profiles.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name) relating to an identified or identifiable natural person""}]",2.39
+customer_bookings.passenger_details.meal_preference@primary,[],,1.06
+customer_accounts.subscriber_profiles.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.72
+customer_accounts.subscriber_profiles.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.28
+airline_operations.crew_assignments.flight_id@primary,[],,1.06
+customer_accounts.subscriber_profiles.is_active@primary,[],,1.05
+airline_operations.crew_assignments.duty_end@primary,[],,1.08
+hotel_operations.room_inventory.floor@primary,[],,1.07
+faculty_hr.faculty_directory.department@primary,[],,1.04
+public_transit.transit_routes.route_id@primary,[],,1.04
+faculty_hr.faculty_directory.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier linking to a natural person""}]",2.17
+public_transit.transit_routes.route_name@primary,[],,1.05
+faculty_hr.faculty_directory.hire_date@primary,[],,1.05
+customer_bookings.reservation_records.customer_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (surname) relating to an identified or identifiable natural person""}]",2.43
+faculty_hr.faculty_directory.research_interests@primary,[],,1.06
+customer_bookings.reservation_records.total_cost@primary,[],,1.04
+customer_bookings.passenger_details.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct identifier: name""}]",1.92
+faculty_hr.course_assignments.assignment_id@primary,[],,1.05
+faculty_hr.payroll_records.tax_withholding@primary,[],,1.08
+academic_operations.building_rooms.has_projector@primary,[],,1.11
+academic_operations.degree_programs.total_credits_required@primary,[],,1.05
+hotel_operations.guest_checkin.checkin_id@primary,[],,1.05
+academic_operations.library_inventory.available_copies@primary,[],,1.04
+hotel_operations.guest_checkin.guest_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (surname) relating to an identified or identifiable natural person""}]",2.37
+hotel_operations.guest_checkin.room_id@primary,[],,1.05
+student_enrollment.student_master.enrollment_date@primary,[],,1.04
+student_enrollment.student_master.major@primary,[],,1.05
+student_enrollment.student_master.enrollment_status@primary,[],,1.36
+student_enrollment.transcript_records.student_id@primary,[],,1.04
+student_enrollment.financial_aid.status@primary,[],,1.05
+faculty_hr.course_assignments.enrollment_capacity@primary,[],,1.05
+faculty_hr.course_assignments.meeting_days@primary,[],,1.07
+faculty_hr.payroll_records.payroll_id@primary,[],,1.08
+faculty_hr.payroll_records.base_salary@primary,[],,1.04
+academic_operations.course_catalog.course_id@primary,[],,1.04
+academic_operations.building_rooms.building_name@primary,[],,1.05
+academic_operations.library_inventory.title@primary,[],,1.04
+aircraft_missions.spacecraft_registry.status@primary,[],,1.08
+aviation_fleet.airplane_inventory.year_built@primary,[],,1.06
+aviation_fleet.airplane_inventory.configuration@primary,[],,1.05
+aviation_fleet.airplane_inventory.operator@primary,[],,1.07
+aviation_fleet.flight_plans.pilot_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: Name of a natural person""}]",1.87
+aviation_fleet.pilot_certifications.cert_id@primary,[],,1.06
+aviation_fleet.pilot_certifications.ratings@primary,[],,1.05
+farm_operations.field_inventory.field_name@primary,[],,1.06
+farm_operations.field_inventory.soil_type@primary,[],,1.09
+farm_operations.harvest_records.quantity_bushels@primary,[],,1.05
+farm_operations.harvest_records.sale_price_per_bushel@primary,[],,1.07
+livestock_management.animal_herd.species@primary,[],,1.07
+livestock_management.animal_herd.weight_lbs@primary,[],,1.07
+livestock_management.animal_herd.health_status@primary,[],,1.07
+livestock_management.feeding_schedules.schedule_id@primary,[],,1.06
+agricultural_inventory.chemical_storage.expiration_date@primary,[],,1.04
+celestial_catalog.star_systems.right_ascension@primary,[],,1.05
+celestial_catalog.exoplanets.orbital_period_days@primary,[],,1.09
+celestial_catalog.exoplanets.planet_mass_earth@primary,[],,1.07
+celestial_catalog.moon_catalog.orbital_period_hours@primary,[],,1.07
+observation_logs.telescope_sessions.telescope_name@primary,[],,1.06
+observation_logs.telescope_sessions.observer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.77
+vehicle_sales.dealer_inventory.dealership_id@primary,[],,1.06
+service_department.service_tickets.vehicle_vin@primary,[],,1.07
+service_department.service_tickets.description@primary,[],,1.06
+service_department.service_tickets.service_date@primary,[],,1.06
+medical_research.patient_records.allergies@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special category data relating to health""}]",2.02
+medical_research.patient_records.enrollment_date@primary,[],,1.07
+medical_research.genetic_samples.dna_concentration@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Genetic data""}]",1.89
+ecology.species_catalog.conservation_status@primary,[],,1.04
+ecology.ecosystem_surveys.weather_conditions@primary,[],,1.06
+ecology.ecosystem_surveys.notes@primary,[],,1.07
+ecology.fauna_records.order_name@primary,[],,1.06
+genetics_research.gene_sequences.organism@primary,[],,1.05
+genetics_research.genetic_variants.reference_allele@primary,[],,1.08
+publishing_catalog.book_titles.page_count@primary,[],,1.05
+library_management.loan_transactions.return_date@primary,[],,1.05
+element_properties.periodic_table.atomic_mass@primary,[],,1.06
+element_properties.periodic_table.group_number@primary,[],,1.05
+element_properties.compound_database.compound_name@primary,[],,1.07
+wallet_management.wallet_addresses.owner_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers that can identify a natural person under GDPR Article 4(1).""}]",2.3
+wallet_management.wallet_addresses.wallet_type@primary,[],,1.04
+wallet_management.transaction_history.tx_id@primary,[],,1.05
+exchange_operations.trading_pairs.current_price@primary,[],,1.06
+exchange_operations.order_book.trading_pair@primary,[],,1.06
+exchange_operations.order_book.filled_quantity@primary,[],,1.05
+exchange_operations.user_accounts_crypto.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.26
+exchange_operations.user_accounts_crypto.registered_date@primary,[],,1.06
+exchange_operations.user_accounts_crypto.is_verified@primary,[],,1.13
+k12_schools.student_enrollment.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name (surname)""}]",1.83
+k12_schools.grade_records.course_name@primary,[],,1.05
+k12_schools.grade_records.year@primary,[],,1.05
+k12_schools.class_schedule.room_number@primary,[],,1.06
+tutoring_services.session_logs.topics_covered@primary,[],,1.05
+educational_resources.course_materials.upload_date@primary,[],,1.13
+utility_accounts.customer_accounts.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: Name of a natural person""}]",1.89
+infrastructure.transmission_lines.voltage_kv@primary,[],,1.05
+infrastructure.transmission_lines.origin_substation@primary,[],,1.05
+product_catalog.apparel_items.size_range@primary,[],,1.05
+product_catalog.apparel_items.material@primary,[],,1.05
+product_catalog.designer_profiles.specialty@primary,[],,1.07
+fashion_sales.customer_measurements.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.32
+fashion_sales.customer_measurements.chest_inches@primary,[],,1.05
+fashion_sales.customer_measurements.shoe_size@primary,[],,1.04
+fashion_sales.order_history.quantity@primary,[],,1.05
+investment_accounts.client_portfolios.client_id@primary,[],,1.06
+corporate_accounting.general_ledger.entry_id@primary,[],,1.09
+corporate_accounting.accounts_payable.payment_terms@primary,[],,1.1
+regulatory_reporting.sec_filings.total_assets@primary,[],,1.06
+regulatory_reporting.audit_records.table_name@primary,[],,1.07
+regulatory_reporting.audit_records.timestamp@primary,[],,1.05
+restaurant_operations.menu_items.item_name@primary,[],,1.07
+restaurant_operations.menu_items.is_gluten_free@primary,[],,1.05
+restaurant_operations.daily_sales.sale_id@primary,[],,1.05
+player_profiles.player_stats.last_played_date@primary,[],,1.04
+game_development.bug_tracking.reporter_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.73
+game_development.bug_tracking.resolution_date@primary,[],,1.07
+esports_operations.player_contracts.annual_salary@primary,[],,1.05
+esports_operations.player_contracts.expiration_date@primary,[],,1.05
+citizen_registry.civil_registry.citizen_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Unique government-issued identification number capable of identifying a natural person""}]",2.15
+citizen_registry.civil_registry.city@primary,[],,1.04
+citizen_registry.civil_registry.registration_date@primary,[],,1.05
+municipal_services.business_licenses.owner_ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""SSN is a direct identifier that uniquely identifies a natural person under GDPR and other privacy regulations.""}]",2.27
+municipal_services.business_licenses.license_type@primary,[],,1.06
+municipal_services.business_licenses.expiration_date@primary,[],,1.05
+patient_records.patient_master.social_security_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Social Security Number (SSN) uniquely identifies an individual""}]",2.08
+patient_records.patient_master.emergency_contact_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Phone number relating to an identifiable natural person""}]",1.99
+patient_records.medical_history.diagnosis_code@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Health data; diagnosis codes relate to an individual's health status and medical history, constituting special category personal data.""}]",2.61
+patient_records.medical_history.diagnosis_description@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special category data concerning health""}]",2.02
+medical_services.appointment_schedule.physician_id@primary,[],,1.07
+medical_services.prescription_records.refills_remaining@primary,[],,1.1
+insurance_claims.claims_submissions.total_charge@primary,[],,1.15
+insurance_claims.claims_submissions.allowed_amount@primary,[],,1.1
+insurance_claims.policy_holders.status@primary,[],,1.05
+hospital_operations.staff_schedule.shift_end@primary,[],,1.07
+hospital_operations.equipment_inventory.serial_number@primary,[],,1.05
+life_insurance.policy_contracts.beneficiary_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: Name of a natural person""}]",1.9
+life_insurance.policy_contracts.annual_premium@primary,[],,1.09
+life_insurance.policy_contracts.agent_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.72
+auto_insurance.vehicle_policies.customer_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Address is a direct identifier that can identify a natural person""}]",2.31
+auto_insurance.accident_reports.location@primary,[],,1.07
+court_records.hearing_schedule.judge_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: Name of a natural person""}]",1.85
+court_records.judgment_entries.judgment_amount@primary,[],,1.05
+compliance_tracking.regulatory_filings.due_date@primary,[],,1.04
+compliance_tracking.ethics_complaints.resolution_date@primary,[],,1.04
+shipping_operations.shipment_tracking.actual_delivery@primary,[],,1.06
+shipping_operations.warehouse_locations.state@primary,[],,1.08
+supply_chain_management.vendor_contracts.product_category@primary,[],,1.04
+production_floor.employee_shifts.shift_end@primary,[],,1.06
+production_floor.employee_shifts.is_supervisor@primary,[],,1.05
+quality_control.equipment_maintenance.last_maintenance_date@primary,[],,1.05
+quality_control.equipment_maintenance.maintenance_vendor@primary,[],,1.04
+film_production.movie_catalog.genre@primary,[],,1.06
+artist_catalog.artists.manager_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email address is a direct identifier under GDPR Article 4(1) as it can identify a natural person.""}]",2.35
+artist_catalog.album_releases.duration_minutes@primary,[],,1.07
+artist_catalog.track_listings.track_id@primary,[],,1.07
+artist_catalog.track_listings.duration_seconds@primary,[],,1.06
+royalties.royalty_payments.artist_id@primary,[],,1.05
+royalties.royalty_payments.track_id@primary,[],,1.1
+royalties.royalty_payments.gross_royalty@primary,[],,1.06
+royalties.songwriting_credits.writer_role@primary,[],,1.07
+live_performances.concert_schedule.gross_revenue@primary,[],,1.04
+live_performances.tour_dates.total_shows@primary,[],,1.12
+inventory_management.medication_inventory.ndc_code@primary,[],,1.06
+property_listings.residential_listings.bedrooms@primary,[],,1.11
+property_listings.residential_listings.property_type@primary,[],,1.09
+property_listings.residential_listings.status@primary,[],,1.07
+property_listings.commercial_listings.zoning_type@primary,[],,1.06
+agent_directory.agent_profiles.license_expiry@primary,[],,1.03
+agent_directory.agent_profiles.specialization@primary,[],,1.04
+property_management.tenant_records.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (phone number) relating to an identified or identifiable natural person""}]",2.42
+customer_analytics.purchase_history.purchase_date@primary,[],,1.04
+inventory_management.product_master.cost_price@primary,[],,1.05
+store_operations.store_locations.store_id@primary,[],,1.05
+store_operations.store_locations.store_type@primary,[],,1.04
+store_operations.employee_shifts.role@primary,[],,1.04
+store_operations.employee_shifts.hourly_rate@primary,[],,1.04
+store_operations.terminal_transactions.terminal_id@primary,[],,1.06
+store_operations.terminal_transactions.start_time@primary,[],,1.06
+professional_teams.player_roster.jersey_number@primary,[],,1.04
+professional_teams.player_roster.position@primary,[],,1.05
+professional_teams.player_roster.weight_pounds@primary,[],,1.06
+professional_teams.player_roster.salary@primary,[],,1.04
+professional_teams.game_schedule.away_team@primary,[],,1.05
+user_accounts.employee_directory.job_title@primary,[],,1.05
+user_accounts.system_permissions.grant_date@primary,[],,1.05
+network_infrastructure.devices.manufacturer@primary,[],,1.1
+network_infrastructure.dns_records.target_ip@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""IP address is considered personal data under GDPR as it can be used to identify a natural person when combined with other information held by the service provider.""}]",2.59
+software_licensing.installations.is_compliant@primary,[],,1.16
+helpdesk_tickets.ticket_records.reporter_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.77
+helpdesk_tickets.ticket_records.assigned_to@primary,[],,1.05
+helpdesk_tickets.sla_metrics.first_response_at@primary,[],,1.06
+customer_accounts.subscriber_profiles.service_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Address data relating to an identifiable natural person""}]",2.29
+network_monitoring.signal_readings.reading_id@primary,[],,1.04
+fleet_management.vehicle_inventory.mileage@primary,[],,1.05
+fleet_management.driver_records.license_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct identifier linking to a specific natural person via government-issued license number""}]",2.31
+public_transit.ridership_data.record_id@primary,[],,1.06
+public_transit.ridership_data.boarding_count@primary,[],,1.07
+public_transit.ridership_data.alighting_count@primary,[],,1.06
+customer_bookings.passenger_details.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name (surname)""}]",1.87
+customer_bookings.passenger_details.nationality@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Ethnic origin or national origin data, which can be considered sensitive personal data as it relates to a natural person's identity.""}]",2.76
+airline_operations.flight_schedule.origin_airport@primary,[],,1.04
+airline_operations.flight_schedule.scheduled_departure@primary,[],,1.06
+airline_operations.crew_assignments.employee_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: Name of a natural person""}]",1.88
+hotel_operations.room_inventory.hotel_id@primary,[],,1.04
+hotel_operations.room_inventory.beds_count@primary,[],,1.05
+student_enrollment.student_master.student_id@primary,[],,1.05
+student_enrollment.student_master.academic_level@primary,[],,1.06
+faculty_hr.faculty_directory.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct identifier (name) relating to an identifiable natural person""}]",2.18
+faculty_hr.faculty_directory.title@primary,[],,1.12
+faculty_hr.faculty_directory.phone_extension@primary,[],,1.08
+faculty_hr.faculty_directory.education_degree@primary,[],,1.05
+academic_operations.degree_programs.description@primary,[],,1.05
+academic_operations.library_inventory.book_id@primary,[],,1.04
+academic_operations.library_inventory.author@primary,[],,1.03
+aircraft_missions.spacecraft_registry.launch_date@primary,[],,1.04
+aircraft_missions.launch_operations.launch_date@primary,[],,1.05
+aviation_fleet.airplane_inventory.registration@primary,[],,1.06
+aviation_fleet.airplane_inventory.manufacturer@primary,[],,1.04
+aviation_fleet.airplane_inventory.cycles@primary,[],,1.05
+aviation_fleet.airplane_inventory.last_inspection@primary,[],,1.04
+aviation_fleet.pilot_certifications.pilot_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: Name of a natural person""}]",1.89
+aviation_fleet.pilot_certifications.license_type@primary,[],,1.09
+aviation_fleet.pilot_certifications.medical_class@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Health data""}]",1.85
+aviation_fleet.pilot_certifications.is_active@primary,[],,1.05
+aircraft_missions.spacecraft_registry.orbit_type@primary,[],,1.08
+aircraft_missions.spacecraft_registry.expected_lifetime_years@primary,[],,1.04
+farm_operations.field_inventory.acres@primary,[],,1.05
+aircraft_missions.launch_operations.rocket_type@primary,[],,1.05
+farm_operations.harvest_records.harvest_id@primary,[],,1.08
+farm_operations.field_inventory.expected_harvest@primary,[],,1.06
+farm_operations.harvest_records.field_id@primary,[],,1.07
+livestock_management.animal_herd.current_pasture@primary,[],,1.09
+livestock_management.feeding_schedules.feed_type@primary,[],,1.1
+livestock_management.feeding_schedules.feeding_method@primary,[],,1.11
+agricultural_inventory.equipment_registry.is_functional@primary,[],,1.07
+agricultural_inventory.chemical_storage.quantity_gallons@primary,[],,1.09
+agricultural_inventory.equipment_registry.model_number@primary,[],,1.07
+celestial_catalog.star_systems.discovered_by@primary,[],,1.04
+agricultural_inventory.equipment_registry.current_value@primary,[],,1.07
+observation_logs.telescope_sessions.end_time@primary,[],,1.06
+observation_logs.image_archive.image_id@primary,[],,1.07
+observation_logs.image_archive.target_name@primary,[],,1.06
+celestial_catalog.star_systems.discovery_year@primary,[],,1.04
+vehicle_sales.dealer_inventory.is_sold@primary,[],,1.05
+celestial_catalog.exoplanets.discovery_year@primary,[],,1.06
+vehicle_sales.customer_leads.lead_source@primary,[],,1.06
+celestial_catalog.moon_catalog.moon_id@primary,[],,1.06
+service_department.parts_inventory.part_name@primary,[],,1.05
+celestial_catalog.moon_catalog.diameter_km@primary,[],,1.07
+service_department.parts_inventory.reorder_point@primary,[],,1.08
+medical_research.patient_records.patient_id@primary,[],,1.05
+vehicle_sales.dealer_inventory.vehicle_id@primary,[],,1.04
+medical_research.genetic_samples.sample_id@primary,[],,1.07
+vehicle_sales.dealer_inventory.vin@primary,[],,1.04
+ecology.species_catalog.genus@primary,[],,1.04
+service_department.service_tickets.actual_cost@primary,[],,1.05
+service_department.service_tickets.warranty_work@primary,[],,1.04
+ecology.fauna_records.habitat@primary,[],,1.07
+ecology.fauna_records.migration_pattern@primary,[],,1.06
+medical_research.patient_records.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Email address is a direct identifier relating to an identified or identifiable natural person""}]",2.45
+medical_research.genetic_samples.researcher_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.7
+genetics_research.gene_sequences.gene_symbol@primary,[],,1.05
+genetics_research.genetic_variants.alternate_allele@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Genetic data""}]",1.88
+ecology.ecosystem_surveys.species_name@primary,[],,1.05
+publishing_catalog.book_titles.author_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: surname/name of a natural person""}]",1.92
+ecology.ecosystem_surveys.survey_date@primary,[],,1.04
+genetics_research.genetic_variants.research_study_id@primary,[],,1.07
+publishing_catalog.book_titles.book_id@primary,[],,1.07
+library_management.catalog_entries.author@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Column 'author' likely contains the name of a natural person, which is a direct identifier under GDPR.""}]",2.34
+publishing_catalog.sales_records.royalty_amount@primary,[],,1.05
+library_management.loan_transactions.checkout_date@primary,[],,1.08
+element_properties.periodic_table.element_id@primary,[],,1.07
+library_management.borrower_accounts.borrower_id@primary,[],,1.04
+element_properties.periodic_table.symbol@primary,[],,1.04
+element_properties.periodic_table.melting_point_celsius@primary,[],,1.06
+element_properties.periodic_table.element_name@primary,[],,1.05
+laboratory_operations.chemical_inventory.expiration_date@primary,[],,1.05
+laboratory_operations.chemical_inventory.chemical_name@primary,[],,1.06
+wallet_management.transaction_history.status@primary,[],,1.03
+wallet_management.wallet_addresses.crypto_currency@primary,[],,1.05
+exchange_operations.order_book.order_status@primary,[],,1.05
+wallet_management.wallet_addresses.balance@primary,[],,1.05
+exchange_operations.user_accounts_crypto.withdrawal_enabled@primary,[],,1.04
+wallet_management.wallet_addresses.is_active@primary,[],,1.06
+k12_schools.student_enrollment.home_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (home address) relating to an identifiable natural person""}]",2.38
+wallet_management.transaction_history.wallet_id@primary,[],,1.06
+wallet_management.transaction_history.timestamp@primary,[],,1.06
+aircraft_missions.spacecraft_registry.craft_id@primary,[],,1.08
+educational_resources.technology_assets.serial_number@primary,[],,1.08
+wallet_management.transaction_history.confirmations@primary,[],,1.07
+aircraft_missions.spacecraft_registry.craft_name@primary,[],,1.06
+educational_resources.technology_assets.warranty_expiry@primary,[],,1.05
+exchange_operations.trading_pairs.volume_24h@primary,[],,1.12
+exchange_operations.trading_pairs.change_24h@primary,[],,1.07
+aircraft_missions.launch_operations.payload_name@primary,[],,1.04
+aircraft_missions.launch_operations.mission_success@primary,[],,1.12
+infrastructure.transmission_lines.line_name@primary,[],,1.09
+exchange_operations.order_book.price@primary,[],,1.07
+infrastructure.transmission_lines.is_operational@primary,[],,1.1
+exchange_operations.order_book.created_time@primary,[],,1.07
+aviation_fleet.airplane_inventory.next_inspection_due@primary,[],,1.08
+product_catalog.apparel_items.brand_name@primary,[],,1.06
+exchange_operations.user_accounts_crypto.deposit_enabled@primary,[],,1.04
+aviation_fleet.flight_plans.destination_airport@primary,[],,1.05
+product_catalog.apparel_items.category@primary,[],,1.05
+aviation_fleet.pilot_certifications.license_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""License numbers are unique identifiers that can be linked to a specific natural person, especially in regulated professions like aviation, making them direct or quasi-direct identifiers under GDPR.""}]",2.71
+k12_schools.student_enrollment.student_id@primary,[],,1.08
+product_catalog.designer_profiles.brand_name@primary,[],,1.04
+k12_schools.grade_records.percent_score@primary,[],,1.04
+farm_operations.field_inventory.field_id@primary,[],,1.05
+tutoring_services.student_tutors.student_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (email address relating to an identified or identifiable natural person)""}]",2.4
+farm_operations.field_inventory.planting_date@primary,[],,1.04
+investment_accounts.client_portfolios.account_opened_date@primary,[],,1.05
+tutoring_services.student_tutors.subject@primary,[],,1.05
+farm_operations.field_inventory.is_organic@primary,[],,1.04
+investment_accounts.client_portfolios.current_balance@primary,[],,1.05
+investment_accounts.trade_execution.trade_id@primary,[],,1.03
+tutoring_services.session_logs.student_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Unique personal identifier linking to a specific natural person""}]",2.02
+farm_operations.harvest_records.moisture_percent@primary,[],,1.06
+corporate_accounting.accounts_payable.due_date@primary,[],,1.05
+tutoring_services.session_logs.tutor_id@primary,[],,1.05
+livestock_management.animal_herd.animal_id@primary,[],,1.06
+regulatory_reporting.sec_filings.form_type@primary,[],,1.06
+educational_resources.textbook_inventory.grade_level@primary,[],,1.06
+livestock_management.animal_herd.breed@primary,[],,1.09
+regulatory_reporting.audit_records.record_id@primary,[],,1.05
+livestock_management.animal_herd.vaccinations_current@primary,[],,1.05
+agricultural_inventory.equipment_registry.manufacturer@primary,[],,1.07
+agricultural_inventory.equipment_registry.purchase_price@primary,[],,1.05
+restaurant_operations.employee_schedule.employee_id@primary,[],,1.04
+agricultural_inventory.chemical_storage.chemical_id@primary,[],,1.04
+restaurant_operations.employee_schedule.hourly_rate@primary,[],,1.04
+utility_accounts.consumption_records.total_charge@primary,[],,1.06
+agricultural_inventory.chemical_storage.chemical_name@primary,[],,1.08
+agricultural_inventory.chemical_storage.storage_location@primary,[],,1.05
+infrastructure.substation_monitoring.is_online@primary,[],,1.06
+nutrition_database.food_nutrients.calories@primary,[],,1.06
+product_catalog.apparel_items.color_options@primary,[],,1.08
+fashion_sales.customer_measurements.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.73
+player_profiles.player_accounts.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct/Indirect identifier relating to an identified or identifiable natural person""}]",2.29
+fashion_sales.customer_measurements.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers that can be used to identify a natural person under GDPR.""}]",2.16
+celestial_catalog.star_systems.system_id@primary,[],,1.06
+player_profiles.player_accounts.account_status@primary,[],,1.13
+investment_accounts.client_portfolios.portfolio_id@primary,[],,1.05
+celestial_catalog.star_systems.system_name@primary,[],,1.06
+investment_accounts.client_portfolios.risk_tolerance@primary,[],,1.04
+celestial_catalog.star_systems.declination@primary,[],,1.06
+player_profiles.player_stats.player_id@primary,[],,1.03
+investment_accounts.trade_execution.security_name@primary,[],,1.04
+celestial_catalog.exoplanets.host_star@primary,[],,1.11
+player_profiles.player_stats.hours_played@primary,[],,1.06
+investment_accounts.dividend_payments.total_amount@primary,[],,1.08
+observation_logs.telescope_sessions.session_id@primary,[],,1.04
+game_development.game_titles.developer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: Name of a natural person""}]",1.85
+observation_logs.telescope_sessions.start_time@primary,[],,1.05
+game_development.game_titles.peak_players@primary,[],,1.06
+corporate_accounting.general_ledger.transaction_date@primary,[],,1.06
+observation_logs.telescope_sessions.target_object@primary,[],,1.04
+game_development.patch_notes.patch_id@primary,[],,1.04
+observation_logs.image_archive.session_id@primary,[],,1.15
+esports_operations.tournament_records.game_title@primary,[],,1.08
+observation_logs.image_archive.exposure_seconds@primary,[],,1.06
+food_distribution.supplier_inventory.contact_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Email address is a direct identifier that can identify a natural person.""}]",2.34
+observation_logs.image_archive.file_size_mb@primary,[],,1.05
+citizen_registry.civil_registry.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - surname/name component relating to an identified or identifiable natural person""}]",2.08
+food_distribution.supplier_inventory.product_category@primary,[],,1.05
+observation_logs.image_archive.is_calibrated@primary,[],,1.04
+citizen_registry.civil_registry.ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""SSN is a direct identifier that uniquely identifies a natural person.""}]",2.02
+food_distribution.quality_inspections.inspection_id@primary,[],,1.04
+vehicle_sales.dealer_inventory.make@primary,[],,1.06
+citizen_registry.civil_registry.home_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (home address) relating to an identified or identifiable natural person""}]",2.43
+vehicle_sales.dealer_inventory.model@primary,[],,1.07
+citizen_registry.civil_registry.voter_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct identifier linking to a specific natural person in a civil registry context""}]",2.27
+vehicle_sales.dealer_inventory.year@primary,[],,1.05
+vehicle_sales.dealer_inventory.mileage@primary,[],,1.04
+citizen_registry.property_tax_records.payment_status@primary,[],,1.05
+player_profiles.player_stats.stats_id@primary,[],,1.04
+vehicle_sales.customer_leads.salesperson_id@primary,[],,1.1
+player_profiles.achievement_records.achievement_id@primary,[],,1.15
+public_safety.incident_reports.incident_date@primary,[],,1.09
+public_safety.vehicle_registrations.owner_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Last name, which is part of a person's name and can identify a natural person when combined with other data.""}]",2.5
+service_department.service_tickets.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.29
+public_safety.vehicle_registrations.plate_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Vehicle registration plate numbers are considered personal data under GDPR as they can be linked to an identified or identifiable natural person (the vehicle owner or registered keeper) through official records.""}]",2.76
+service_department.service_tickets.mileage@primary,[],,1.04
+game_development.bug_tracking.reporter_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (email address relating to an identified or identifiable natural person)""}]",2.4
+service_department.parts_inventory.vehicle_model_fit@primary,[],,1.06
+service_department.parts_inventory.list_price@primary,[],,1.04
+municipal_services.service_requests.citizen_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: Name of a natural person""}]",1.86
+game_development.patch_notes.release_date@primary,[],,1.04
+esports_operations.tournament_records.tournament_id@primary,[],,1.04
+medical_research.patient_records.primary_diagnosis@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special category data relating to health""}]",2.0
+esports_operations.tournament_records.format@primary,[],,1.06
+patient_records.patient_master.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Unique patient identifier linking to an identifiable natural person""}]",2.03
+medical_research.genetic_samples.collection_date@primary,[],,1.04
+patient_records.patient_master.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct/Indirect identifier; date of birth can identify a natural person, especially when combined with other data.""}]",2.6
+medical_research.genetic_samples.institution@primary,[],,1.06
+patient_records.medical_history.treating_physician_id@primary,[],,1.06
+citizen_registry.property_tax_records.tax_rate@primary,[],,1.05
+medical_research.genetic_samples.storage_location@primary,[],,1.04
+patient_records.medical_history.prescribed_medications@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special category data concerning health""}]",1.97
+citizen_registry.property_tax_records.annual_tax@primary,[],,1.06
+medical_research.genetic_samples.consent_obtained@primary,[],,1.05
+patient_records.medical_history.lab_results_summary@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Health data""}]",1.85
+public_safety.incident_reports.incident_id@primary,[],,1.03
+ecology.species_catalog.species_id@primary,[],,1.05
+patient_records.billing_records.payment_status@primary,[],,1.03
+public_safety.incident_reports.incident_type@primary,[],,1.1
+ecology.ecosystem_surveys.population_estimate@primary,[],,1.05
+ecology.fauna_records.animal_id@primary,[],,1.05
+public_safety.vehicle_registrations.owner_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - First name of a natural person""}]",1.89
+ecology.fauna_records.scientific_name@primary,[],,1.06
+medical_services.appointment_schedule.patient_id@primary,[],,1.05
+medical_services.appointment_schedule.appointment_type@primary,[],,1.04
+municipal_services.service_requests.citizen_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (email address relating to an identified or identifiable natural person)""}]",2.41
+medical_services.prescription_records.dosage@primary,[],,1.05
+municipal_services.service_requests.status@primary,[],,1.07
+genetics_research.gene_sequences.gene_name@primary,[],,1.05
+medical_services.prescription_records.quantity@primary,[],,1.05
+genetics_research.gene_sequences.end_position@primary,[],,1.04
+medical_services.lab_test_results.test_code@primary,[],,1.04
+municipal_services.business_licenses.business_name@primary,[],,1.04
+medical_services.lab_test_results.reference_range@primary,[],,1.04
+genetics_research.genetic_variants.variant_id@primary,[],,1.05
+municipal_services.building_permits.applicant_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (email address) relating to an identified or identifiable natural person""}]",2.41
+genetics_research.genetic_variants.position@primary,[],,1.04
+hospital_operations.staff_schedule.employee_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name) relating to an identified or identifiable natural person""}]",2.43
+municipal_services.building_permits.permit_type@primary,[],,1.04
+genetics_research.genetic_variants.population_frequency@primary,[],,1.04
+hospital_operations.staff_schedule.is_supervisor@primary,[],,1.04
+hospital_operations.room_availability.current_patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Unique patient ID linking to a natural person in a healthcare context""}]",2.11
+patient_records.patient_master.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct identifier (name) relating to an identifiable natural person""}]",2.24
+patient_records.patient_master.primary_insurance_id@primary,[],,1.04
+life_insurance.policy_contracts.insured_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (surname) relating to an identified or identifiable natural person""}]",2.38
+publishing_catalog.book_titles.author_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""First name is a direct identifier that can be used to identify a natural person, especially when combined with other data such as last name or context.""}]",2.63
+life_insurance.policy_contracts.insured_dob@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Date of birth is an indirect identifier that can be used to identify a natural person, especially when combined with other data.""}]",2.7
+publishing_catalog.book_titles.isbn@primary,[],,1.03
+life_insurance.policy_contracts.relationship@primary,[],,1.05
+publishing_catalog.book_titles.publisher@primary,[],,1.06
+life_insurance.policy_contracts.issue_date@primary,[],,1.05
+medical_services.appointment_schedule.appointment_date@primary,[],,1.05
+publishing_catalog.book_titles.is_bestseller@primary,[],,1.04
+life_insurance.policy_contracts.expiration_date@primary,[],,1.05
+medical_services.lab_test_results.unit@primary,[],,1.06
+life_insurance.policy_contracts.agent_id@primary,[],,1.04
+medical_services.lab_test_results.results_reported_date@primary,[],,1.06
+publishing_catalog.sales_records.sale_id@primary,[],,1.06
+auto_insurance.vehicle_policies.year@primary,[],,1.04
+insurance_claims.claims_submissions.provider_id@primary,[],,1.04
+publishing_catalog.sales_records.book_id@primary,[],,1.06
+auto_insurance.vehicle_policies.deductible@primary,[],,1.04
+insurance_claims.claims_submissions.diagnosis_codes@primary,[],,1.04
+publishing_catalog.sales_records.retailer@primary,[],,1.03
+insurance_claims.claims_submissions.procedure_codes@primary,[],,1.03
+library_management.catalog_entries.title@primary,[],,1.04
+insurance_claims.claims_submissions.paid_amount@primary,[],,1.08
+insurance_claims.policy_holders.policy_id@primary,[],,1.04
+client_cases.client_matter.case_type@primary,[],,1.04
+insurance_claims.policy_holders.holder_dob@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of birth is an indirect identifier that can be used to identify a natural person, especially when combined with other data points.""}]",2.48
+insurance_claims.policy_holders.premium_amount@primary,[],,1.05
+client_cases.legal_documents.version_number@primary,[],,1.03
+hospital_operations.staff_schedule.employee_id@primary,[],,1.06
+element_properties.periodic_table.period@primary,[],,1.05
+hospital_operations.staff_schedule.department@primary,[],,1.05
+court_records.judgment_entries.prevailing_party@primary,[],,1.04
+hospital_operations.staff_schedule.role@primary,[],,1.03
+compliance_tracking.ethics_complaints.subject@primary,[],,1.04
+element_properties.compound_database.formula@primary,[],,1.04
+shipping_operations.route_optimization.distance_miles@primary,[],,1.06
+supply_chain_management.vendor_contracts.start_date@primary,[],,1.04
+life_insurance.claims_history.claim_filed_date@primary,[],,1.04
+supply_chain_management.delivery_schedules.delivery_status@primary,[],,1.05
+life_insurance.claims_history.status@primary,[],,1.04
+laboratory_operations.chemical_inventory.cas_number@primary,[],,1.07
+production_floor.assembly_lines.status@primary,[],,1.04
+auto_insurance.vehicle_policies.model@primary,[],,1.05
+laboratory_operations.chemical_inventory.storage_location@primary,[],,1.05
+wallet_management.wallet_addresses.wallet_address@primary,[],,1.04
+property_insurance.home_policies.coverage_limit@primary,[],,1.04
+quality_control.inspection_records.inspection_date@primary,[],,1.04
+property_insurance.home_policies.annual_premium@primary,[],,1.06
+wallet_management.transaction_history.amount@primary,[],,1.04
+supply_chain.warehouse_inventory.warehouse_id@primary,[],,1.04
+property_insurance.home_policies.policy_end@primary,[],,1.04
+exchange_operations.trading_pairs.high_24h@primary,[],,1.06
+supply_chain.warehouse_inventory.product_sku@primary,[],,1.04
+exchange_operations.trading_pairs.last_updated@primary,[],,1.05
+film_production.movie_catalog.runtime_minutes@primary,[],,1.07
+client_cases.client_matter.matter_id@primary,[],,1.05
+film_production.crew_staff.crew_id@primary,[],,1.05
+client_cases.client_matter.attorney_id@primary,[],,1.05
+client_cases.billing_entries.attorney_id@primary,[],,1.04
+exchange_operations.order_book.side@primary,[],,1.03
+cinema_operations.screen_schedule.show_date@primary,[],,1.05
+client_cases.billing_entries.hours_worked@primary,[],,1.04
+cinema_operations.ticket_sales.ticket_id@primary,[],,1.04
+client_cases.billing_entries.hourly_rate@primary,[],,1.05
+exchange_operations.user_accounts_crypto.kyc_level@primary,[],,1.08
+cinema_operations.ticket_sales.email_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.26
+exchange_operations.user_accounts_crypto.trading_enabled@primary,[],,1.04
+court_records.hearing_schedule.attorney_present@primary,[],,1.06
+artist_catalog.album_releases.release_date@primary,[],,1.06
+k12_schools.student_enrollment.school_name@primary,[],,1.04
+royalties.songwriting_credits.publisher_name@primary,[],,1.05
+shipping_operations.shipment_tracking.carrier@primary,[],,1.06
+shipping_operations.warehouse_locations.city@primary,[],,1.05
+live_performances.concert_schedule.ticket_price_min@primary,[],,1.07
+shipping_operations.warehouse_locations.manager_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name of a natural person""}]",1.85
+k12_schools.grade_records.student_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Unique student ID used to identify a specific natural person in an educational context""}]",2.22
+live_performances.venue_master.venue_name@primary,[],,1.04
+live_performances.venue_master.address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Address is a direct identifier that can be used to identify or locate a natural person, falling under GDPR Article 4(1) as personal data.""}]",2.62
+shipping_operations.route_optimization.start_location@primary,[],,1.03
+k12_schools.class_schedule.student_id@primary,[],,1.08
+veterinary_clinic.appointment_schedule.appointment_id@primary,[],,1.04
+supply_chain_management.vendor_contracts.contract_id@primary,[],,1.04
+veterinary_clinic.appointment_schedule.pet_id@primary,[],,1.04
+tutoring_services.student_tutors.record_id@primary,[],,1.04
+tutoring_services.student_tutors.session_count@primary,[],,1.04
+prescription_management.prescriptions.refills_remaining@primary,[],,1.03
+tutoring_services.session_logs.session_id@primary,[],,1.05
+quality_control.inspection_records.inspection_id@primary,[],,1.04
+property_listings.residential_listings.property_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Address is a direct identifier that can relate to an identified or identifiable natural person under GDPR.""}]",2.2
+educational_resources.textbook_inventory.copies_available@primary,[],,1.04
+agent_directory.agent_profiles.brokerage_name@primary,[],,1.07
+supply_chain.warehouse_inventory.last_received_date@primary,[],,1.05
+agent_directory.transaction_history.agent_id@primary,[],,1.04
+educational_resources.technology_assets.purchase_date@primary,[],,1.04
+educational_resources.course_materials.material_id@primary,[],,1.04
+film_production.movie_catalog.director@primary,[],,1.04
+educational_resources.course_materials.course_id@primary,[],,1.03
+customer_analytics.purchase_history.register_number@primary,[],,1.05
+film_production.movie_catalog.budget_millions@primary,[],,1.04
+educational_resources.course_materials.title@primary,[],,1.04
+customer_analytics.returns_exchanges.processed_by@primary,[],,1.04
+educational_resources.course_materials.file_path@primary,[],,1.04
+inventory_management.product_master.product_id@primary,[],,1.05
+educational_resources.course_materials.is_required@primary,[],,1.05
+inventory_management.product_master.brand_name@primary,[],,1.06
+cinema_operations.screen_schedule.showtime_id@primary,[],,1.05
+utility_accounts.customer_accounts.account_type@primary,[],,1.04
+utility_accounts.customer_accounts.account_open_date@primary,[],,1.05
+store_operations.employee_shifts.shift_date@primary,[],,1.05
+cinema_operations.ticket_sales.seat_number@primary,[],,1.06
+store_operations.employee_shifts.shift_start@primary,[],,1.06
+artist_catalog.artists.real_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: First name of a natural person""}]",1.95
+utility_accounts.consumption_records.reading_id@primary,[],,1.05
+artist_catalog.artists.genre@primary,[],,1.04
+artist_catalog.album_releases.album_title@primary,[],,1.05
+user_profiles.account_holder.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct/Indirect identifier relating to an identified or identifiable natural person""}]",2.26
+royalties.royalty_payments.status@primary,[],,1.04
+user_profiles.account_holder.account_created@primary,[],,1.05
+live_performances.venue_master.seating_capacity@primary,[],,1.06
+infrastructure.transmission_lines.line_id@primary,[],,1.05
+advertising_platform.advertisers.company_name@primary,[],,1.04
+live_performances.tour_dates.total_revenue@primary,[],,1.07
+product_catalog.apparel_items.retail_price@primary,[],,1.04
+professional_teams.player_roster.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.73
+product_catalog.apparel_items.season@primary,[],,1.07
+professional_teams.player_roster.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct/Indirect identifier relating to an identified or identifiable natural person""}]",2.26
+pet_owners.owner_registration.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier linking to an identifiable natural person""}]",2.24
+product_catalog.apparel_items.is_active@primary,[],,1.05
+sports_betting.betting_lines.line_id@primary,[],,1.05
+pet_owners.pet_records.microchip_id@primary,[],,1.05
+sports_betting.wager_records.wager_id@primary,[],,1.05
+pet_owners.pet_records.spayed_neutered@primary,[],,1.06
+product_catalog.designer_profiles.designer_id@primary,[],,1.06
+fashion_sales.customer_measurements.customer_id@primary,[],,1.06
+user_accounts.system_permissions.resource_type@primary,[],,1.04
+veterinary_clinic.appointment_schedule.status@primary,[],,1.04
+fashion_sales.customer_measurements.hip_inches@primary,[],,1.07
+user_accounts.system_permissions.granted_by@primary,[],,1.06
+user_accounts.system_permissions.is_revoked@primary,[],,1.04
+fashion_sales.order_history.order_id@primary,[],,1.06
+network_infrastructure.devices.warranty_expiry@primary,[],,1.04
+prescription_management.prescriptions.patient_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - First name of a patient, which can identify a natural person when combined with other data in the context of a medical record.""}]",2.61
+fashion_sales.order_history.unit_price@primary,[],,1.04
+network_infrastructure.devices.is_production@primary,[],,1.04
+prescription_management.prescriptions.patient_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name (surname)""}]",1.85
+fashion_sales.order_history.total_amount@primary,[],,1.07
+prescription_management.patient_allergies.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct identifier (name) relating to an identifiable natural person""}]",2.19
+network_infrastructure.dns_records.record_type@primary,[],,1.05
+inventory_management.medication_inventory.form@primary,[],,1.05
+network_infrastructure.dns_records.created_date@primary,[],,1.06
+inventory_management.medication_inventory.is_controlled@primary,[],,1.04
+investment_accounts.client_portfolios.client_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name of a natural person""}]",1.85
+investment_accounts.client_portfolios.advisor_id@primary,[],,1.06
+software_licensing.software_licenses.license_id@primary,[],,1.04
+investment_accounts.trade_execution.total_amount@primary,[],,1.04
+software_licensing.software_licenses.seats_total@primary,[],,1.06
+investment_accounts.trade_execution.trader_id@primary,[],,1.04
+software_licensing.software_licenses.seats_used@primary,[],,1.04
+software_licensing.software_licenses.purchase_date@primary,[],,1.08
+agent_directory.agent_profiles.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.29
+corporate_accounting.general_ledger.debit_amount@primary,[],,1.06
+software_licensing.installations.installed_version@primary,[],,1.04
+agent_directory.agent_profiles.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (phone number) relating to an identified or identifiable natural person""}]",2.4
+corporate_accounting.general_ledger.posted_by@primary,[],,1.04
+helpdesk_tickets.ticket_records.priority@primary,[],,1.03
+agent_directory.transaction_history.sale_date@primary,[],,1.03
+corporate_accounting.general_ledger.project_code@primary,[],,1.05
+helpdesk_tickets.ticket_records.subject@primary,[],,1.03
+property_management.tenant_records.tenant_id@primary,[],,1.04
+development_teams.developer_profiles.years_experience@primary,[],,1.06
+property_management.tenant_records.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.72
+corporate_accounting.accounts_payable.invoice_id@primary,[],,1.04
+property_management.tenant_records.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.72
+corporate_accounting.accounts_payable.vendor_name@primary,[],,1.05
+fleet_management.vehicle_inventory.assigned_driver_id@primary,[],,1.07
+property_management.tenant_records.lease_start@primary,[],,1.05
+corporate_accounting.accounts_payable.amount_paid@primary,[],,1.05
+public_transit.ridership_data.route_id@primary,[],,1.04
+property_management.tenant_records.lease_end@primary,[],,1.05
+corporate_accounting.accounts_payable.payment_method@primary,[],,1.03
+customer_bookings.reservation_records.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.25
+property_management.tenant_records.balance_due@primary,[],,1.04
+customer_bookings.reservation_records.destination@primary,[],,1.07
+customer_analytics.shopper_profiles.loyalty_tier@primary,[],,1.04
+customer_analytics.purchase_history.tax_amount@primary,[],,1.1
+airline_operations.flight_schedule.flight_id@primary,[],,1.04
+customer_analytics.purchase_history.discount_applied@primary,[],,1.04
+regulatory_reporting.sec_filings.ticker_symbol@primary,[],,1.05
+airline_operations.flight_schedule.destination_airport@primary,[],,1.07
+customer_analytics.purchase_history.items_count@primary,[],,1.03
+airline_operations.flight_schedule.scheduled_arrival@primary,[],,1.04
+regulatory_reporting.audit_records.user_id@primary,[],,1.08
+airline_operations.crew_assignments.role@primary,[],,1.05
+customer_analytics.returns_exchanges.original_transaction_id@primary,[],,1.04
+restaurant_operations.menu_items.description@primary,[],,1.06
+hotel_operations.room_inventory.room_id@primary,[],,1.07
+customer_analytics.returns_exchanges.refund_method@primary,[],,1.03
+restaurant_operations.menu_items.prep_time_minutes@primary,[],,1.08
+hotel_operations.guest_checkin.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.27
+inventory_management.product_master.retail_price@primary,[],,1.06
+restaurant_operations.menu_items.is_vegetarian@primary,[],,1.05
+student_enrollment.student_master.home_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - physical address linking to a natural person""}]",1.95
+inventory_management.product_master.is_hazmat@primary,[],,1.06
+inventory_management.stock_levels.warehouse_id@primary,[],,1.05
+restaurant_operations.employee_schedule.employee_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name""}]",1.76
+student_enrollment.transcript_records.credits@primary,[],,1.03
+inventory_management.stock_levels.quantity_available@primary,[],,1.05
+restaurant_operations.employee_schedule.shift_start@primary,[],,1.09
+academic_operations.course_catalog.department_code@primary,[],,1.07
+restaurant_operations.daily_sales.server_id@primary,[],,1.09
+store_operations.terminal_transactions.transaction_id@primary,[],,1.03
+restaurant_operations.daily_sales.table_number@primary,[],,1.05
+academic_operations.building_rooms.capacity@primary,[],,1.05
+store_operations.terminal_transactions.tax@primary,[],,1.04
+academic_operations.degree_programs.program_id@primary,[],,1.05
+store_operations.terminal_transactions.total@primary,[],,1.06
+food_distribution.quality_inspections.supplier_id@primary,[],,1.05
+user_profiles.account_holder.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.37
+user_profiles.account_holder.bio@primary,[],,1.04
+nutrition_database.food_nutrients.carbohydrates_grams@primary,[],,1.05
+nutrition_database.diet_plans.plan_id@primary,[],,1.04
+nutrition_database.diet_plans.protein_grams@primary,[],,1.04
+advertising_platform.campaign_records.daily_budget@primary,[],,1.07
+nutrition_database.diet_plans.is_vegan@primary,[],,1.05
+professional_teams.player_roster.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name) relating to an identified or identifiable natural person""}]",2.36
+player_profiles.player_accounts.registration_date@primary,[],,1.04
+professional_teams.game_schedule.game_id@primary,[],,1.04
+player_profiles.player_accounts.lifetime_spend@primary,[],,1.04
+player_profiles.player_stats.game_title@primary,[],,1.05
+user_accounts.employee_directory.department@primary,[],,1.03
+player_profiles.player_stats.games_lost@primary,[],,1.06
+player_profiles.player_stats.current_level@primary,[],,1.04
+user_accounts.system_permissions.resource_name@primary,[],,1.06
+user_accounts.system_permissions.access_level@primary,[],,1.08
+player_profiles.achievement_records.player_id@primary,[],,1.06
+player_profiles.achievement_records.unlocked_date@primary,[],,1.04
+network_infrastructure.devices.os_version@primary,[],,1.03
+network_infrastructure.devices.last_patch_date@primary,[],,1.06
+game_development.game_titles.release_date@primary,[],,1.05
+network_infrastructure.dns_records.ttl@primary,[],,1.04
+game_development.game_titles.content_rating@primary,[],,1.04
+software_licensing.installations.install_date@primary,[],,1.05
+helpdesk_tickets.ticket_records.ticket_id@primary,[],,1.05
+game_development.bug_tracking.bug_id@primary,[],,1.04
+helpdesk_tickets.ticket_records.created_date@primary,[],,1.06
+game_development.patch_notes.patch_version@primary,[],,1.05
+esports_operations.tournament_records.winning_team@primary,[],,1.07
+esports_operations.player_contracts.is_active@primary,[],,1.09
+customer_accounts.subscriber_profiles.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct/Indirect identifier relating to an identified or identifiable natural person""}]",2.29
+customer_accounts.billing_history.invoice_id@primary,[],,1.05
+customer_accounts.billing_history.total_amount@primary,[],,1.04
+citizen_registry.civil_registry.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name) relating to an identified or identifiable natural person""}]",2.38
+network_monitoring.tower_sites.site_id@primary,[],,1.04
+network_monitoring.tower_sites.site_name@primary,[],,1.04
+citizen_registry.property_tax_records.parcel_id@primary,[],,1.06
+network_monitoring.tower_sites.longitude@primary,[],,1.1
+citizen_registry.property_tax_records.owner_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name of a natural person""}]",1.85
+citizen_registry.property_tax_records.owner_ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""SSN is a direct identifier that uniquely identifies a natural person under GDPR.""}]",2.08
+fleet_management.driver_records.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name) relating to an identified or identifiable natural person""}]",2.39
+citizen_registry.property_tax_records.property_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Address is personal data as it relates to an identifiable natural person's location.""}]",2.48
+fleet_management.driver_records.license_class@primary,[],,1.08
+fleet_management.driver_records.hire_date@primary,[],,1.07
+customer_bookings.reservation_records.travel_date@primary,[],,1.07
+public_safety.incident_reports.reporting_officer_id@primary,[],,1.05
+airline_operations.crew_assignments.assignment_id@primary,[],,1.04
+public_safety.incident_reports.suspect_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: Name of a natural person""}]",1.84
+hotel_operations.room_inventory.room_type@primary,[],,1.05
+public_safety.incident_reports.description@primary,[],,1.04
+public_safety.vehicle_registrations.ssn_last_four@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct identifier (partial Social Security Number) capable of identifying a natural person when combined with other data.""}]",2.49
+student_enrollment.transcript_records.transcript_id@primary,[],,1.03
+student_enrollment.transcript_records.year@primary,[],,1.05
+municipal_services.service_requests.request_id@primary,[],,1.05
+student_enrollment.financial_aid.award_id@primary,[],,1.08
+municipal_services.business_licenses.owner_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name of a natural person""}]",1.85
+student_enrollment.financial_aid.student_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""student_id is a unique identifier that can be used to identify a specific natural person, especially when linked with other data in the student_enrollment database.""}]",2.63
+municipal_services.business_licenses.issue_date@primary,[],,1.04
+patient_records.patient_master.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.73
+patient_records.patient_master.allergies@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special category data relating to health""}]",2.0
+patient_records.medical_history.treatment_plan@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Health data""}]",1.88
+academic_operations.course_catalog.credits@primary,[],,1.05
+patient_records.medical_history.hospital_name@primary,[],,1.06
+academic_operations.degree_programs.is_accredited@primary,[],,1.06
+patient_records.billing_records.procedure_description@primary,[],,1.09
+patient_records.billing_records.billed_amount@primary,[],,1.1
+academic_operations.library_inventory.isbn@primary,[],,1.05
+medical_services.appointment_schedule.department@primary,[],,1.09
+academic_operations.library_inventory.call_number@primary,[],,1.05
+medical_services.appointment_schedule.room_number@primary,[],,1.06
+medical_services.appointment_schedule.status@primary,[],,1.06
+medical_services.appointment_schedule.check_in_time@primary,[],,1.07
+medical_services.prescription_records.patient_id@primary,[],,1.12
+medical_services.prescription_records.prescribing_physician_id@primary,[],,1.06
+medical_services.lab_test_results.test_id@primary,[],,1.05
+medical_services.lab_test_results.ordered_by@primary,[],,1.07
+insurance_claims.claims_submissions.status@primary,[],,1.08
+insurance_claims.policy_holders.termination_date@primary,[],,1.09
+hospital_operations.equipment_inventory.equipment_id@primary,[],,1.08
+hospital_operations.room_availability.building@primary,[],,1.05
+life_insurance.policy_contracts.policy_type@primary,[],,1.06
+life_insurance.claims_history.claim_id@primary,[],,1.06
+life_insurance.claims_history.incident_date@primary,[],,1.08
+life_insurance.claims_history.claim_amount@primary,[],,1.06
+life_insurance.claims_history.investigator_id@primary,[],,1.05
+life_insurance.claims_history.decision_date@primary,[],,1.07
+auto_insurance.vehicle_policies.policy_id@primary,[],,1.06
+auto_insurance.vehicle_policies.status@primary,[],,1.05
+auto_insurance.accident_reports.other_party_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name) relating to an identifiable natural person""}]",2.33
+auto_insurance.accident_reports.injury_description@primary,[],,1.05
+property_insurance.home_policies.owner_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.73
+property_insurance.home_policies.owner_ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""SSN is a direct identifier that uniquely identifies a natural person.""}]",2.01
+property_insurance.home_policies.deductible@primary,[],,1.07
+client_cases.client_matter.case_status@primary,[],,1.04
+client_cases.legal_documents.author_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name of a natural person""}]",1.86
+client_cases.legal_documents.file_path@primary,[],,1.05
+client_cases.billing_entries.invoice_id@primary,[],,1.04
+client_cases.billing_entries.description@primary,[],,1.04
+client_cases.billing_entries.status@primary,[],,1.06
+court_records.hearing_schedule.hearing_id@primary,[],,1.03
+court_records.hearing_schedule.hearing_type@primary,[],,1.11
+court_records.judgment_entries.judgment_date@primary,[],,1.09
+compliance_tracking.regulatory_filings.filing_type@primary,[],,1.05
+compliance_tracking.regulatory_filings.status@primary,[],,1.05
+compliance_tracking.regulatory_filings.reviewer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: Name of a natural person""}]",1.87
+compliance_tracking.ethics_complaints.reporter_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (email address) relating to an identifiable natural person""}]",2.44
+shipping_operations.shipment_tracking.shipment_id@primary,[],,1.07
+shipping_operations.shipment_tracking.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name) relating to an identified or identifiable natural person""}]",2.41
+shipping_operations.warehouse_locations.capacity_sqft@primary,[],,1.08
+shipping_operations.route_optimization.route_id@primary,[],,1.12
+shipping_operations.route_optimization.end_location@primary,[],,1.05
+shipping_operations.route_optimization.estimated_time_minutes@primary,[],,1.05
+supply_chain_management.vendor_contracts.contact_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: Name of a natural person""}]",1.89
+supply_chain_management.vendor_contracts.contact_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number relating to an identifiable natural person""}]",1.97
+supply_chain_management.vendor_contracts.end_date@primary,[],,1.05
+supply_chain_management.inventory_transfers.from_warehouse_id@primary,[],,1.04
+supply_chain_management.inventory_transfers.product_sku@primary,[],,1.06
+supply_chain_management.inventory_transfers.transfer_date@primary,[],,1.06
+production_floor.assembly_lines.shift_schedule@primary,[],,1.06
+production_floor.assembly_lines.hourly_capacity@primary,[],,1.06
+supply_chain.purchase_orders.po_id@primary,[],,1.05
+film_production.cast_members.cast_id@primary,[],,1.04
+film_production.cast_members.movie_id@primary,[],,1.07
+film_production.cast_members.actor_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""First name is a direct identifier that can be used to identify a natural person, especially when combined with other data such as last name or role.""}]",2.6
+film_production.crew_staff.movie_id@primary,[],,1.05
+cinema_operations.ticket_sales.seat_row@primary,[],,1.05
+artist_catalog.artists.artist_id@primary,[],,1.05
+artist_catalog.artists.real_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.7
+artist_catalog.artists.is_active@primary,[],,1.05
+artist_catalog.album_releases.label@primary,[],,1.04
+artist_catalog.track_listings.album_id@primary,[],,1.04
+artist_catalog.track_listings.writer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.72
+artist_catalog.track_listings.is_single@primary,[],,1.07
+royalties.royalty_payments.royalty_period@primary,[],,1.06
+royalties.royalty_payments.streams@primary,[],,1.04
+royalties.royalty_payments.payment_date@primary,[],,1.06
+royalties.songwriting_credits.writer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name""}]",1.75
+royalties.songwriting_credits.ownership_percentage@primary,[],,1.06
+live_performances.concert_schedule.artist_id@primary,[],,1.05
+live_performances.concert_schedule.tickets_sold@primary,[],,1.1
+live_performances.venue_master.venue_id@primary,[],,1.09
+live_performances.venue_master.city@primary,[],,1.05
+live_performances.venue_master.contact_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: Name of a natural person""}]",1.85
+live_performances.venue_master.contact_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct identifier (phone number) relating to an identifiable natural person""}]",2.24
+live_performances.tour_dates.artist_id@primary,[],,1.07
+live_performances.tour_dates.start_date@primary,[],,1.04
+pet_owners.owner_registration.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.72
+pet_owners.owner_registration.license_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""License numbers are unique identifiers that can be linked to a specific natural person, especially when combined with other data in the 'owner_registration' table, making them a direct or quasi-identifier under GDPR.""}]",3.09
+pet_owners.pet_records.species@primary,[],,1.05
+pet_owners.pet_records.breed@primary,[],,1.08
+veterinary_clinic.medical_history.pet_id@primary,[],,1.04
+veterinary_clinic.medical_history.total_charge@primary,[],,1.07
+prescription_management.prescriptions.dosage@primary,[],,1.04
+inventory_management.medication_inventory.drug_id@primary,[],,1.04
+inventory_management.medication_inventory.strength@primary,[],,1.08
+property_listings.residential_listings.state@primary,[],,1.06
+property_listings.commercial_listings.property_name@primary,[],,1.11
+property_listings.commercial_listings.address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Address is a direct identifier that can be used to identify or locate a natural person, falling under GDPR Article 4(1) as personal data.""}]",2.65
+agent_directory.agent_profiles.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct identifier (name) relating to an identified or identifiable natural person""}]",2.26
+agent_directory.transaction_history.property_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Address is considered personal data as it can be used to identify a natural person.""}]",2.47
+property_management.tenant_records.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.36
+property_management.maintenance_requests.issue_type@primary,[],,1.06
+property_management.maintenance_requests.description@primary,[],,1.05
+property_management.maintenance_requests.priority@primary,[],,1.06
+customer_analytics.shopper_profiles.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name) relating to an identified or identifiable natural person""}]",2.42
+customer_analytics.shopper_profiles.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.7
+customer_analytics.shopper_profiles.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.32
+customer_analytics.shopper_profiles.state@primary,[],,1.04
+customer_analytics.purchase_history.customer_id@primary,[],,1.04
+customer_analytics.returns_exchanges.customer_id@primary,[],,1.05
+customer_analytics.returns_exchanges.original_amount@primary,[],,1.04
+customer_analytics.returns_exchanges.refund_amount@primary,[],,1.05
+inventory_management.product_master.product_name@primary,[],,1.05
+inventory_management.purchase_orders.po_number@primary,[],,1.04
+inventory_management.purchase_orders.supplier_id@primary,[],,1.08
+inventory_management.purchase_orders.order_date@primary,[],,1.1
+inventory_management.purchase_orders.expected_delivery@primary,[],,1.04
+inventory_management.purchase_orders.status@primary,[],,1.04
+inventory_management.purchase_orders.total_cost@primary,[],,1.04
+store_operations.store_locations.city@primary,[],,1.04
+store_operations.store_locations.manager_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name of a natural person""}]",1.84
+store_operations.store_locations.opening_date@primary,[],,1.04
+store_operations.store_locations.square_footage@primary,[],,1.05
+user_profiles.account_holder.username@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Username is a direct identifier that can be used to identify a specific natural person, especially when linked with other account data.""}]",2.48
+user_profiles.follower_connections.followed_date@primary,[],,1.08
+content_posts.posts.post_id@primary,[],,1.1
+content_posts.posts.likes_count@primary,[],,1.06
+advertising_platform.advertisers.advertiser_id@primary,[],,1.06
+advertising_platform.advertisers.contact_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: Name of a natural person""}]",1.88
+advertising_platform.advertisers.credit_limit@primary,[],,1.03
+advertising_platform.campaign_records.campaign_id@primary,[],,1.05
+advertising_platform.campaign_records.campaign_name@primary,[],,1.04
+advertising_platform.campaign_records.impressions@primary,[],,1.07
+professional_teams.game_schedule.home_team@primary,[],,1.04
+professional_teams.game_schedule.sport_type@primary,[],,1.06
+sports_betting.betting_lines.game_id@primary,[],,1.05
+sports_betting.betting_lines.line_value@primary,[],,1.04
+sports_betting.wager_records.customer_id@primary,[],,1.06
+sports_betting.wager_records.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.73
+sports_betting.wager_records.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (email address) relating to an identified or identifiable natural person""}]",2.45
+user_accounts.employee_directory.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name) relating to an identifiable natural person""}]",2.33
+user_accounts.employee_directory.email_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.28
+user_accounts.employee_directory.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.32
+user_accounts.system_permissions.expiration_date@primary,[],,1.06
+user_accounts.password_history.user_id@primary,[],,1.07
+network_infrastructure.devices.ip_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""IP address is considered personal data under GDPR as it can be used to identify a natural person, especially when combined with other data held by the service provider.""}]",2.67
+network_infrastructure.devices.serial_number@primary,[],,1.04
+network_infrastructure.dns_records.zone_name@primary,[],,1.04
+network_infrastructure.dns_records.modified_date@primary,[],,1.1
+software_licensing.software_licenses.software_name@primary,[],,1.05
+software_licensing.software_licenses.annual_cost@primary,[],,1.06
+software_licensing.installations.install_id@primary,[],,1.05
+software_licensing.installations.device_id@primary,[],,1.04
+helpdesk_tickets.ticket_records.status@primary,[],,1.05
+development_teams.developer_profiles.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers that can be used to identify a natural person under GDPR.""}]",2.19
+development_teams.developer_profiles.team_name@primary,[],,1.04
+development_teams.project_assignments.developer_id@primary,[],,1.04
+development_teams.project_assignments.role_on_project@primary,[],,1.05
+development_teams.project_assignments.estimated_hours@primary,[],,1.04
+development_teams.project_assignments.actual_hours@primary,[],,1.06
+customer_accounts.subscriber_profiles.subscriber_id@primary,[],,1.08
+customer_accounts.subscriber_profiles.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name (surname)""}]",1.81
+customer_accounts.billing_history.billing_period@primary,[],,1.04
+customer_accounts.billing_history.amount_paid@primary,[],,1.05
+network_monitoring.tower_sites.tower_height_ft@primary,[],,1.07
+network_monitoring.signal_readings.signal_strength_dbm@primary,[],,1.08
+network_monitoring.signal_readings.connected_users@primary,[],,1.06
+network_monitoring.signal_readings.latency_ms@primary,[],,1.09
+fleet_management.vehicle_inventory.vehicle_type@primary,[],,1.06
+fleet_management.vehicle_inventory.status@primary,[],,1.05
+fleet_management.driver_records.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name) relating to an identified or identifiable natural person""}]",2.37
+public_transit.transit_routes.end_stop@primary,[],,1.07
+customer_bookings.reservation_records.booking_id@primary,[],,1.06
+customer_bookings.reservation_records.email_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.26
+customer_bookings.reservation_records.booking_date@primary,[],,1.05
+airline_operations.flight_schedule.available_seats@primary,[],,1.05
+hotel_operations.guest_checkin.guest_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (first name) relating to an identified or identifiable natural person""}]",2.48
+hotel_operations.guest_checkin.checkout_date@primary,[],,1.13
+student_enrollment.student_master.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name (surname)""}]",1.85
+student_enrollment.student_master.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct/Indirect identifier relating to an identified or identifiable natural person""}]",2.33
+student_enrollment.student_master.ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""SSN is a direct identifier that uniquely identifies an individual and is explicitly listed as a direct identifier in the PII definition.""}]",2.48
+student_enrollment.student_master.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.26
+student_enrollment.transcript_records.course_id@primary,[],,1.06
+student_enrollment.transcript_records.course_name@primary,[],,1.08
+student_enrollment.financial_aid.state_award@primary,[],,1.05
+student_enrollment.financial_aid.institutional_award@primary,[],,1.06
+student_enrollment.financial_aid.disbursement_date@primary,[],,1.06
+faculty_hr.faculty_directory.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct identifier (surname) relating to an identified or identifiable natural person""}]",2.34
+faculty_hr.payroll_records.pay_period@primary,[],,1.06
+faculty_hr.payroll_records.summer_salary@primary,[],,1.1
+academic_operations.degree_programs.degree_type@primary,[],,1.04
+academic_operations.degree_programs.department@primary,[],,1.05
+academic_operations.library_inventory.subject_area@primary,[],,1.06
+aircraft_missions.spacecraft_registry.operator_name@primary,[],,1.13
+aircraft_missions.spacecraft_registry.mission_objectives@primary,[],,1.06
+aircraft_missions.launch_operations.launch_id@primary,[],,1.09
+aviation_fleet.airplane_inventory.model_name@primary,[],,1.06
+aviation_fleet.flight_plans.flight_id@primary,[],,1.06
+aviation_fleet.flight_plans.origin_airport@primary,[],,1.06
+aviation_fleet.flight_plans.scheduled_departure@primary,[],,1.07
+aviation_fleet.flight_plans.fuel_needed_lbs@primary,[],,1.06
+aviation_fleet.pilot_certifications.medical_expiry@primary,[],,1.11
+aviation_fleet.pilot_certifications.total_flight_hours@primary,[],,1.12
+farm_operations.field_inventory.irrigation_type@primary,[],,1.09
+farm_operations.harvest_records.total_revenue@primary,[],,1.07
+livestock_management.animal_herd.birth_date@primary,[],,1.06
+livestock_management.feeding_schedules.animal_id@primary,[],,1.05
+livestock_management.feeding_schedules.quantity_lbs@primary,[],,1.05
+livestock_management.feeding_schedules.feeding_time@primary,[],,1.14
+agricultural_inventory.equipment_registry.equipment_type@primary,[],,1.06
+agricultural_inventory.equipment_registry.year_purchased@primary,[],,1.08
+agricultural_inventory.chemical_storage.requires_special_handling@primary,[],,1.06
+celestial_catalog.star_systems.galaxy@primary,[],,1.05
+celestial_catalog.star_systems.distance_light_years@primary,[],,1.07
+celestial_catalog.star_systems.number_of_planets@primary,[],,1.08
+celestial_catalog.exoplanets.planet_id@primary,[],,1.05
+celestial_catalog.exoplanets.planet_name@primary,[],,1.05
+celestial_catalog.exoplanets.is_habitable@primary,[],,1.07
+celestial_catalog.moon_catalog.planet_id@primary,[],,1.05
+observation_logs.telescope_sessions.observation_date@primary,[],,1.09
+observation_logs.telescope_sessions.weather_conditions@primary,[],,1.09
+observation_logs.image_archive.filter_used@primary,[],,1.06
+vehicle_sales.customer_leads.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers that can be used to identify a natural person under GDPR Article 4(1).""}]",2.43
+vehicle_sales.customer_leads.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.32
+vehicle_sales.customer_leads.trade_in_vin@primary,[],,1.07
+service_department.service_tickets.ticket_id@primary,[],,1.14
+service_department.service_tickets.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: Name of a natural person""}]",1.85
+service_department.parts_inventory.part_id@primary,[],,1.07
+service_department.parts_inventory.quantity_on_hand@primary,[],,1.06
+service_department.parts_inventory.supplier_name@primary,[],,1.07
+medical_research.patient_records.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct identifier (name) relating to an identifiable natural person""}]",2.19
+medical_research.patient_records.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name (last_name)""}]",1.88
+medical_research.genetic_samples.source_organism@primary,[],,1.04
+ecology.species_catalog.scientific_name@primary,[],,1.04
+ecology.species_catalog.family@primary,[],,1.04
+ecology.species_catalog.is_endangered@primary,[],,1.05
+ecology.ecosystem_surveys.park_id@primary,[],,1.04
+ecology.ecosystem_surveys.observer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.77
+ecology.ecosystem_surveys.habitat_type@primary,[],,1.08
+ecology.fauna_records.class@primary,[],,1.04
+ecology.fauna_records.avg_lifespan_years@primary,[],,1.08
+ecology.fauna_records.is_endangered@primary,[],,1.11
+genetics_research.gene_sequences.chromosome@primary,[],,1.05
+genetics_research.gene_sequences.start_position@primary,[],,1.05
+genetics_research.gene_sequences.function_description@primary,[],,1.06
+genetics_research.gene_sequences.related_diseases@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Genetic and health data relating to identified or identifiable natural persons""}]",2.21
+genetics_research.genetic_variants.gene_id@primary,[],,1.05
+publishing_catalog.sales_records.sale_date@primary,[],,1.05
+publishing_catalog.sales_records.units_sold@primary,[],,1.08
+library_management.catalog_entries.isbn@primary,[],,1.04
+library_management.catalog_entries.call_number@primary,[],,1.06
+library_management.catalog_entries.total_copies@primary,[],,1.05
+library_management.borrower_accounts.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.25
+library_management.loan_transactions.loan_id@primary,[],,1.05
+library_management.loan_transactions.late_days@primary,[],,1.06
+element_properties.compound_database.compound_id@primary,[],,1.04
+element_properties.compound_database.state_at_room_temp@primary,[],,1.05
+laboratory_operations.chemical_inventory.purity_percent@primary,[],,1.07
+wallet_management.wallet_addresses.created_date@primary,[],,1.04
+wallet_management.transaction_history.tx_hash@primary,[],,1.06
+wallet_management.transaction_history.direction@primary,[],,1.06
+wallet_management.transaction_history.counterparty_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Address is a direct identifier that can be used to identify or locate a natural person.""}]",2.2
+exchange_operations.trading_pairs.pair_id@primary,[],,1.04
+exchange_operations.trading_pairs.base_currency@primary,[],,1.05
+exchange_operations.order_book.quantity@primary,[],,1.04
+exchange_operations.user_accounts_crypto.user_id@primary,[],,1.04
+k12_schools.student_enrollment.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.7
+k12_schools.student_enrollment.guardian_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (email address relating to a natural person)""}]",2.29
+k12_schools.class_schedule.schedule_id@primary,[],,1.06
+k12_schools.class_schedule.course_name@primary,[],,1.05
+tutoring_services.student_tutors.student_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.73
+tutoring_services.student_tutors.tutor_id@primary,[],,1.09
+tutoring_services.student_tutors.status@primary,[],,1.05
+tutoring_services.session_logs.session_date@primary,[],,1.06
+educational_resources.textbook_inventory.book_id@primary,[],,1.07
+educational_resources.textbook_inventory.author@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The 'author' column likely contains the name of a natural person, which is a direct identifier under GDPR.""}]",2.38
+educational_resources.textbook_inventory.isbn@primary,[],,1.07
+educational_resources.textbook_inventory.subject@primary,[],,1.07
+educational_resources.textbook_inventory.copies_owned@primary,[],,1.18
+educational_resources.technology_assets.assigned_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.74
+utility_accounts.customer_accounts.service_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Address data relating to an identifiable natural person""}]",2.24
+utility_accounts.consumption_records.meter_read_date@primary,[],,1.06
+infrastructure.power_plants.plant_type@primary,[],,1.08
+infrastructure.power_plants.capacity_mw@primary,[],,1.09
+infrastructure.substation_monitoring.substation_name@primary,[],,1.11
+infrastructure.substation_monitoring.load_percent@primary,[],,1.09
+product_catalog.designer_profiles.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier linking to a natural person""}]",2.2
+fashion_sales.customer_measurements.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name) relating to an identified or identifiable natural person""}]",2.39
+fashion_sales.order_history.customer_id@primary,[],,1.05
+fashion_sales.order_history.color@primary,[],,1.07
+investment_accounts.client_portfolios.account_type@primary,[],,1.1
+investment_accounts.trade_execution.portfolio_id@primary,[],,1.06
+investment_accounts.trade_execution.security_symbol@primary,[],,1.07
+investment_accounts.trade_execution.transaction_type@primary,[],,1.05
+investment_accounts.trade_execution.quantity@primary,[],,1.09
+investment_accounts.trade_execution.price_per_share@primary,[],,1.08
+investment_accounts.trade_execution.execution_venue@primary,[],,1.07
+investment_accounts.dividend_payments.reinvestment_flag@primary,[],,1.05
+corporate_accounting.general_ledger.account_name@primary,[],,1.06
+corporate_accounting.general_ledger.credit_amount@primary,[],,1.06
+corporate_accounting.general_ledger.journal_entry_id@primary,[],,1.06
+corporate_accounting.general_ledger.approval_status@primary,[],,1.08
+corporate_accounting.accounts_payable.invoice_amount@primary,[],,1.04
+regulatory_reporting.sec_filings.filing_id@primary,[],,1.04
+regulatory_reporting.sec_filings.company_name@primary,[],,1.12
+regulatory_reporting.sec_filings.fiscal_year@primary,[],,1.07
+regulatory_reporting.sec_filings.filing_date@primary,[],,1.06
+regulatory_reporting.sec_filings.filed_by_user@primary,[],,1.03
+regulatory_reporting.audit_records.audit_id@primary,[],,1.04
+regulatory_reporting.audit_records.action_type@primary,[],,1.03
+regulatory_reporting.audit_records.ip_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""IP address is considered personal data under GDPR as it can be used to identify a natural person, especially when combined with other data held by the service provider.""}]",2.66
+restaurant_operations.menu_items.allergens@primary,[],,1.06
+restaurant_operations.employee_schedule.schedule_id@primary,[],,1.06
+restaurant_operations.employee_schedule.role@primary,[],,1.06
+restaurant_operations.employee_schedule.shift_date@primary,[],,1.05
+restaurant_operations.employee_schedule.shift_end@primary,[],,1.03
+restaurant_operations.daily_sales.transaction_date@primary,[],,1.05
+restaurant_operations.daily_sales.unit_price@primary,[],,1.04
+food_distribution.supplier_inventory.contact_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name of a natural person""}]",1.88
+food_distribution.supplier_inventory.lead_time_days@primary,[],,1.05
+nutrition_database.food_nutrients.food_id@primary,[],,1.05
+nutrition_database.food_nutrients.fat_grams@primary,[],,1.08
+nutrition_database.food_nutrients.sugar_grams@primary,[],,1.15
+nutrition_database.diet_plans.plan_name@primary,[],,1.06
+nutrition_database.diet_plans.carbs_grams@primary,[],,1.05
+nutrition_database.diet_plans.is_keto@primary,[],,1.05
+player_profiles.player_accounts.username@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Username is a direct identifier that can be used to identify a natural person, especially when linked with other account data.""}]",2.37
+player_profiles.player_accounts.email_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.3
+player_profiles.player_stats.games_won@primary,[],,1.07
+player_profiles.player_stats.achievement_count@primary,[],,1.07
+player_profiles.achievement_records.game_title@primary,[],,1.05
+player_profiles.achievement_records.points_value@primary,[],,1.04
+player_profiles.achievement_records.rarity_percent@primary,[],,1.05
+game_development.game_titles.game_id@primary,[],,1.08
+game_development.game_titles.game_title@primary,[],,1.04
+game_development.game_titles.genre@primary,[],,1.05
+game_development.game_titles.platforms@primary,[],,1.05
+game_development.bug_tracking.assigned_developer@primary,[],,1.06
+game_development.patch_notes.game_id@primary,[],,1.12
+game_development.patch_notes.fixes@primary,[],,1.04
+esports_operations.tournament_records.tournament_name@primary,[],,1.04
+esports_operations.tournament_records.start_date@primary,[],,1.04
+esports_operations.tournament_records.prize_pool@primary,[],,1.04
+esports_operations.player_contracts.contract_id@primary,[],,1.07
+esports_operations.player_contracts.start_date@primary,[],,1.05
+esports_operations.player_contracts.agent_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name of a natural person""}]",1.97
+citizen_registry.civil_registry.state@primary,[],,1.1
+citizen_registry.civil_registry.zip_code@primary,[],,1.06
+citizen_registry.civil_registry.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.25
+citizen_registry.property_tax_records.due_date@primary,[],,1.08
+public_safety.vehicle_registrations.registration_id@primary,[],,1.05
+public_safety.vehicle_registrations.model@primary,[],,1.07
+public_safety.vehicle_registrations.expiration_date@primary,[],,1.07
+municipal_services.service_requests.citizen_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""citizen_id is a unique identifier directly linking to a specific natural person, constituting a direct identifier under GDPR.""}]",2.4
+municipal_services.service_requests.service_type@primary,[],,1.04
+municipal_services.service_requests.location@primary,[],,1.04
+municipal_services.service_requests.description@primary,[],,1.07
+municipal_services.service_requests.priority@primary,[],,1.06
+municipal_services.business_licenses.license_id@primary,[],,1.15
+municipal_services.business_licenses.is_active@primary,[],,1.06
+municipal_services.building_permits.permit_id@primary,[],,1.09
+municipal_services.building_permits.applicant_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name of a natural person""}]",1.89
+municipal_services.building_permits.estimated_cost@primary,[],,1.04
+municipal_services.building_permits.application_date@primary,[],,1.04
+municipal_services.building_permits.approval_date@primary,[],,1.05
+patient_records.patient_master.home_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (home address) relating to an identifiable natural person""}]",2.34
+patient_records.patient_master.emergency_contact_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name of a natural person""}]",1.87
+patient_records.medical_history.record_id@primary,[],,1.05
+patient_records.medical_history.patient_id@primary,[],,1.05
+patient_records.billing_records.procedure_code@primary,[],,1.04
+medical_services.prescription_records.medication_name@primary,[],,1.04
+medical_services.prescription_records.pharmacy_id@primary,[],,1.06
+medical_services.prescription_records.date_prescribed@primary,[],,1.08
+medical_services.prescription_records.expiration_date@primary,[],,1.07
+medical_services.lab_test_results.patient_id@primary,[],,1.04
+medical_services.lab_test_results.test_type@primary,[],,1.07
+medical_services.lab_test_results.is_abnormal@primary,[],,1.05
+insurance_claims.claims_submissions.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Unique patient ID used to identify a natural person in healthcare context""}]",2.15
+insurance_claims.claims_submissions.submission_date@primary,[],,1.05
+insurance_claims.claims_submissions.patient_copay@primary,[],,1.06
+insurance_claims.claims_submissions.denial_reason@primary,[],,1.03
+insurance_claims.policy_holders.holder_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (first name) relating to an identified or identifiable natural person""}]",2.42
+insurance_claims.policy_holders.holder_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (surname/name) relating to an identified or identifiable natural person""}]",2.46
+insurance_claims.policy_holders.holder_ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct identifier (Social Security Number) capable of identifying a natural person""}]",2.28
+insurance_claims.policy_holders.group_number@primary,[],,1.03
+insurance_claims.policy_holders.deductible_remaining@primary,[],,1.04
+hospital_operations.staff_schedule.shift_id@primary,[],,1.05
+hospital_operations.equipment_inventory.status@primary,[],,1.04
+hospital_operations.room_availability.room_id@primary,[],,1.04
+hospital_operations.room_availability.room_type@primary,[],,1.05
+hospital_operations.room_availability.floor@primary,[],,1.04
+hospital_operations.room_availability.is_occupied@primary,[],,1.09
+life_insurance.policy_contracts.policy_number@primary,[],,1.06
+life_insurance.policy_contracts.insured_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (first name) relating to an identified or identifiable natural person""}]",2.53
+life_insurance.policy_contracts.coverage_amount@primary,[],,1.03
+life_insurance.claims_history.policy_number@primary,[],,1.05
+life_insurance.claims_history.claimant_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.73
+auto_insurance.vehicle_policies.customer_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (phone number) relating to an identified or identifiable natural person""}]",2.43
+auto_insurance.vehicle_policies.coverage_type@primary,[],,1.04
+auto_insurance.vehicle_policies.effective_date@primary,[],,1.12
+auto_insurance.accident_reports.report_id@primary,[],,1.04
+auto_insurance.accident_reports.policy_id@primary,[],,1.12
+auto_insurance.accident_reports.police_report_number@primary,[],,1.06
+property_insurance.home_policies.policy_id@primary,[],,1.06
+property_insurance.home_policies.property_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Address is personal data as it relates to an identifiable natural person's location.""}]",2.46
+property_insurance.home_policies.property_value@primary,[],,1.05
+property_insurance.home_policies.home_features@primary,[],,1.08
+client_cases.client_matter.jurisdiction@primary,[],,1.06
+client_cases.client_matter.case_description@primary,[],,1.08
+client_cases.legal_documents.matter_id@primary,[],,1.06
+client_cases.billing_entries.total_amount@primary,[],,1.08
+court_records.hearing_schedule.case_number@primary,[],,1.05
+court_records.hearing_schedule.court_name@primary,[],,1.07
+court_records.hearing_schedule.scheduled_date@primary,[],,1.04
+compliance_tracking.regulatory_filings.entity_name@primary,[],,1.05
+compliance_tracking.ethics_complaints.description@primary,[],,1.05
+shipping_operations.shipment_tracking.order_number@primary,[],,1.05
+shipping_operations.shipment_tracking.customer_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Address is personal data relating to an identifiable natural person""}]",2.27
+shipping_operations.shipment_tracking.status@primary,[],,1.05
+shipping_operations.shipment_tracking.ship_date@primary,[],,1.05
+shipping_operations.warehouse_locations.address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Address is a direct identifier that can relate to an identified or identifiable natural person under GDPR.""}]",2.19
+supply_chain_management.vendor_contracts.contact_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers that can be used to identify a natural person under GDPR.""}]",2.18
+supply_chain_management.inventory_transfers.status@primary,[],,1.07
+supply_chain_management.delivery_schedules.shipment_id@primary,[],,1.06
+supply_chain_management.delivery_schedules.delivery_date@primary,[],,1.05
+supply_chain_management.delivery_schedules.time_slot@primary,[],,1.04
+supply_chain_management.delivery_schedules.driver_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name) relating to an identified or identifiable natural person""}]",2.36
+production_floor.assembly_lines.line_id@primary,[],,1.04
+production_floor.assembly_lines.line_name@primary,[],,1.06
+production_floor.assembly_lines.location@primary,[],,1.07
+production_floor.employee_shifts.employee_id@primary,[],,1.05
+production_floor.employee_shifts.line_id@primary,[],,1.05
+quality_control.inspection_records.quantity_inspected@primary,[],,1.05
+quality_control.inspection_records.quantity_failed@primary,[],,1.04
+quality_control.inspection_records.defect_types@primary,[],,1.06
+quality_control.inspection_records.result@primary,[],,1.04
+quality_control.equipment_maintenance.equipment_id@primary,[],,1.04
+quality_control.equipment_maintenance.equipment_name@primary,[],,1.06
+quality_control.equipment_maintenance.serial_number@primary,[],,1.06
+quality_control.equipment_maintenance.maintenance_cost@primary,[],,1.12
+supply_chain.purchase_orders.status@primary,[],,1.04
+supply_chain.warehouse_inventory.quantity_reserved@primary,[],,1.05
+film_production.cast_members.role_name@primary,[],,1.05
+film_production.cast_members.salary@primary,[],,1.05
+film_production.crew_staff.role@primary,[],,1.03
+cinema_operations.screen_schedule.show_time@primary,[],,1.09
+cinema_operations.screen_schedule.ticket_price@primary,[],,1.07
+cinema_operations.ticket_sales.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: Name of a natural person""}]",1.86
+cinema_operations.ticket_sales.amount_paid@primary,[],,1.06
+artist_catalog.album_releases.genre@primary,[],,1.06
+royalties.royalty_payments.payment_id@primary,[],,1.04
+royalties.royalty_payments.rate_per_stream@primary,[],,1.1
+royalties.royalty_payments.agency_fee@primary,[],,1.05
+royalties.royalty_payments.net_payment@primary,[],,1.05
+royalties.songwriting_credits.credit_id@primary,[],,1.06
+live_performances.concert_schedule.venue_name@primary,[],,1.1
+live_performances.concert_schedule.capacity@primary,[],,1.07
+live_performances.tour_dates.tour_name@primary,[],,1.07
+live_performances.tour_dates.end_date@primary,[],,1.08
+pet_owners.owner_registration.address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Address is a direct identifier that can identify a natural person""}]",2.31
+pet_owners.pet_records.pet_name@primary,[],,1.06
+veterinary_clinic.appointment_schedule.owner_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (phone number relating to an identifiable natural person)""}]",2.36
+veterinary_clinic.appointment_schedule.doctor_name@primary,[],,1.05
+veterinary_clinic.medical_history.record_id@primary,[],,1.06
+veterinary_clinic.medical_history.treatment@primary,[],,1.05
+prescription_management.prescriptions.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Direct/Indirect identifier; Date of birth is personal data as it can identify a natural person, especially when combined with other data.""}]",2.81
+prescription_management.prescriptions.medication_name@primary,[],,1.06
+prescription_management.prescriptions.ndc_code@primary,[],,1.05
+prescription_management.prescriptions.date_written@primary,[],,1.05
+property_listings.commercial_listings.square_feet@primary,[],,1.05
+property_listings.commercial_listings.is_available@primary,[],,1.09
+agent_directory.transaction_history.commission_amount@primary,[],,1.06
+property_management.tenant_records.unit_number@primary,[],,1.05
+property_management.maintenance_requests.request_id@primary,[],,1.05
+property_management.maintenance_requests.unit_number@primary,[],,1.06
+property_management.maintenance_requests.status@primary,[],,1.03
+customer_analytics.shopper_profiles.customer_id@primary,[],,1.07
+customer_analytics.shopper_profiles.loyalty_points@primary,[],,1.1
+customer_analytics.shopper_profiles.signup_date@primary,[],,1.05
+customer_analytics.shopper_profiles.total_lifetime_value@primary,[],,1.09
+customer_analytics.shopper_profiles.preferred_store_id@primary,[],,1.06
+customer_analytics.purchase_history.cashier_id@primary,[],,1.04
+customer_analytics.returns_exchanges.return_id@primary,[],,1.07
+inventory_management.product_master.upc_code@primary,[],,1.05
+inventory_management.product_master.category@primary,[],,1.05
+inventory_management.stock_levels.stock_id@primary,[],,1.08
+inventory_management.stock_levels.quantity_on_hand@primary,[],,1.05
+inventory_management.stock_levels.quantity_reserved@primary,[],,1.04
+inventory_management.stock_levels.last_sale_date@primary,[],,1.05
+store_operations.store_locations.store_name@primary,[],,1.11
+store_operations.store_locations.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.27
+store_operations.employee_shifts.employee_id@primary,[],,1.04
+store_operations.employee_shifts.employee_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name of a natural person""}]",1.88
+store_operations.employee_shifts.shift_end@primary,[],,1.06
+store_operations.terminal_transactions.subtotal@primary,[],,1.06
+store_operations.terminal_transactions.tender_type@primary,[],,1.04
+user_profiles.account_holder.user_id@primary,[],,1.03
+user_profiles.account_holder.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email address is a direct identifier that can be used to identify a natural person under GDPR.""}]",2.22
+user_profiles.account_holder.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name) relating to an identified or identifiable natural person""}]",2.43
+user_profiles.account_holder.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.74
+user_profiles.follower_connections.connection_id@primary,[],,1.07
+user_profiles.follower_connections.user_id@primary,[],,1.05
+content_posts.posts.user_id@primary,[],,1.07
+content_posts.posts.post_type@primary,[],,1.06
+advertising_platform.campaign_records.start_date@primary,[],,1.05
+advertising_platform.campaign_records.clicks@primary,[],,1.06
+professional_teams.player_roster.status@primary,[],,1.07
+professional_teams.game_schedule.game_date@primary,[],,1.04
+professional_teams.game_schedule.tv_network@primary,[],,1.09
+sports_betting.betting_lines.payout_odds@primary,[],,1.04
+user_accounts.employee_directory.manager_id@primary,[],,1.06
+user_accounts.employee_directory.ad_username@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Username is a direct identifier that can be used to identify a specific natural person within the context of the employee directory.""}]",2.37
+user_accounts.employee_directory.is_active@primary,[],,1.05
+user_accounts.system_permissions.permission_id@primary,[],,1.06
+user_accounts.password_history.record_id@primary,[],,1.07
+user_accounts.password_history.password_hash@primary,[],,1.04
+user_accounts.password_history.created_date@primary,[],,1.07
+network_infrastructure.devices.device_id@primary,[],,1.05
+network_infrastructure.devices.device_name@primary,[],,1.05
+network_infrastructure.devices.mac_address@primary,[],,1.05
+network_infrastructure.devices.model@primary,[],,1.04
+software_licensing.software_licenses.vendor@primary,[],,1.04
+software_licensing.installations.license_id@primary,[],,1.08
+software_licensing.installations.last_use_date@primary,[],,1.08
+helpdesk_tickets.ticket_records.resolved_date@primary,[],,1.06
+helpdesk_tickets.sla_metrics.response_due@primary,[],,1.09
+helpdesk_tickets.sla_metrics.resolution_due@primary,[],,1.07
+development_teams.developer_profiles.role@primary,[],,1.06
+development_teams.developer_profiles.hire_date@primary,[],,1.1
+development_teams.project_assignments.status@primary,[],,1.06
+customer_accounts.subscriber_profiles.plan_name@primary,[],,1.06
+customer_accounts.subscriber_profiles.monthly_rate@primary,[],,1.06
+customer_accounts.billing_history.status@primary,[],,1.05
+network_monitoring.tower_sites.latitude@primary,[],,1.04
+fleet_management.vehicle_inventory.year@primary,[],,1.04
+fleet_management.driver_records.driver_id@primary,[],,1.07
+public_transit.ridership_data.date@primary,[],,1.07
+customer_bookings.reservation_records.confirmation_number@primary,[],,1.05
+customer_bookings.passenger_details.passenger_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Unique identifier linking to a specific natural person in the context of customer bookings""}]",2.12
+customer_bookings.passenger_details.booking_id@primary,[],,1.06
+customer_bookings.passenger_details.passport_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Passport number is a direct identifier that uniquely identifies a natural person.""}]",2.24
+airline_operations.flight_schedule.base_fare@primary,[],,1.05
+airline_operations.crew_assignments.duty_start@primary,[],,1.04
+hotel_operations.room_inventory.base_rate@primary,[],,1.06
+student_enrollment.student_master.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier (name) relating to an identifiable natural person""}]",2.32
+student_enrollment.student_master.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(1) - Direct identifier relating to an identified or identifiable natural person""}]",2.27
+student_enrollment.student_master.gpa@primary,[],,1.09
+student_enrollment.transcript_records.semester@primary,[],,1.09
+student_enrollment.transcript_records.grade_points@primary,[],,1.06
+student_enrollment.financial_aid.award_year@primary,[],,1.05
+student_enrollment.financial_aid.award_type@primary,[],,1.04
+student_enrollment.financial_aid.federal_award@primary,[],,1.04
+student_enrollment.financial_aid.total_award@primary,[],,1.08
+faculty_hr.faculty_directory.faculty_id@primary,[],,1.04
+faculty_hr.faculty_directory.office_location@primary,[],,1.06
+faculty_hr.course_assignments.faculty_id@primary,[],,1.07
+faculty_hr.course_assignments.course_id@primary,[],,1.08
+faculty_hr.course_assignments.year@primary,[],,1.04
+faculty_hr.course_assignments.current_enrollment@primary,[],,1.06
+faculty_hr.course_assignments.delivery_format@primary,[],,1.04
+faculty_hr.payroll_records.faculty_id@primary,[],,1.04
+faculty_hr.payroll_records.benefits_deduction@primary,[],,1.04
+faculty_hr.payroll_records.net_pay@primary,[],,1.05
+academic_operations.course_catalog.course_title@primary,[],,1.05
+academic_operations.course_catalog.catalog_number@primary,[],,1.04
+academic_operations.course_catalog.prerequisites@primary,[],,1.04
+academic_operations.course_catalog.is_active@primary,[],,1.05
+academic_operations.building_rooms.room_id@primary,[],,1.06
+academic_operations.building_rooms.floor@primary,[],,1.04
+academic_operations.building_rooms.room_number@primary,[],,1.06
+academic_operations.building_rooms.has_whiteboard@primary,[],,1.07
+academic_operations.degree_programs.program_name@primary,[],,1.05
+academic_operations.library_inventory.total_copies@primary,[],,1.06

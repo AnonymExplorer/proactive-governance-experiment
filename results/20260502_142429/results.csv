@@ -1,0 +1,1777 @@
+asset_name,tags,evidence,processing_time_sec
+aircraft_missions.launch_operations.contract_value@primary,[],,1.12
+aviation_fleet.airplane_inventory.airplane_id@primary,[],,0.71
+aviation_fleet.airplane_inventory.total_hours@primary,[],,0.74
+aviation_fleet.flight_plans.airplane_id@primary,[],,0.71
+aviation_fleet.flight_plans.copilot_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name of a natural person (copilot)""}]",1.92
+farm_operations.field_inventory.yield_estimate_bushels@primary,[],,0.76
+farm_operations.harvest_records.crop_type@primary,[],,0.71
+farm_operations.harvest_records.harvest_date@primary,[],,0.73
+farm_operations.harvest_records.quality_grade@primary,[],,0.7
+farm_operations.harvest_records.buyer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.54
+livestock_management.animal_herd.gender@primary,[],,0.7
+agricultural_inventory.equipment_registry.equipment_id@primary,[],,0.71
+agricultural_inventory.equipment_registry.equipment_name@primary,[],,0.7
+celestial_catalog.exoplanets.discovery_method@primary,[],,0.71
+celestial_catalog.exoplanets.planet_radius_earth@primary,[],,0.7
+celestial_catalog.moon_catalog.moon_name@primary,[],,0.7
+celestial_catalog.moon_catalog.surface_temp_celsius@primary,[],,0.7
+vehicle_sales.dealer_inventory.color@primary,[],,0.71
+vehicle_sales.dealer_inventory.condition@primary,[],,0.69
+vehicle_sales.customer_leads.vehicle_interest@primary,[],,0.68
+vehicle_sales.customer_leads.preferred_contact_method@primary,[],,0.7
+medical_research.patient_records.blood_type@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special categories of personal data (Health data)""}]",1.99
+medical_research.genetic_samples.quality_score@primary,[],,0.68
+ecology.species_catalog.average_lifespan_years@primary,[],,0.71
+ecology.fauna_records.common_name@primary,[],,0.72
+genetics_research.gene_sequences.gene_id@primary,[],,0.71
+genetics_research.genetic_variants.variant_type@primary,[],,0.68
+genetics_research.genetic_variants.clinical_significance@primary,[],,0.71
+publishing_catalog.sales_records.format@primary,[],,0.69
+library_management.loan_transactions.catalog_id@primary,[],,0.69
+library_management.loan_transactions.due_date@primary,[],,0.69
+element_properties.periodic_table.category@primary,[],,0.68
+laboratory_operations.chemical_inventory.quantity_grams@primary,[],,0.72
+wallet_management.wallet_addresses.wallet_id@primary,[],,0.68
+wallet_management.transaction_history.fees_paid@primary,[],,0.7
+exchange_operations.trading_pairs.quote_currency@primary,[],,0.69
+exchange_operations.user_accounts_crypto.username@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Username can be used as an indirect identifier to link to a natural person's identity or account profile.""}]",2.05
+k12_schools.student_enrollment.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - date of birth can be used to identify a natural person""}]",2.07
+k12_schools.student_enrollment.grade_level@primary,[],,0.71
+k12_schools.grade_records.grade_letter@primary,[],,0.69
+k12_schools.class_schedule.period_number@primary,[],,0.68
+tutoring_services.student_tutors.student_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""student_id is a unique identifier that can be used to distinguish and identify a natural person within the database context.""}]",2.1
+tutoring_services.session_logs.duration_minutes@primary,[],,0.68
+educational_resources.textbook_inventory.title@primary,[],,0.7
+educational_resources.technology_assets.asset_type@primary,[],,0.72
+educational_resources.technology_assets.status@primary,[],,0.71
+educational_resources.course_materials.material_type@primary,[],,0.69
+infrastructure.power_plants.location@primary,[],,0.7
+infrastructure.power_plants.commission_date@primary,[],,0.71
+infrastructure.transmission_lines.destination_substation@primary,[],,0.73
+infrastructure.transmission_lines.length_km@primary,[],,0.71
+infrastructure.substation_monitoring.location@primary,[],,0.69
+fashion_sales.customer_measurements.waist_inches@primary,[],,0.73
+fashion_sales.order_history.size@primary,[],,0.71
+investment_accounts.client_portfolios.client_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.23
+investment_accounts.client_portfolios.total_contributions@primary,[],,0.69
+investment_accounts.client_portfolios.total_withdrawals@primary,[],,0.69
+corporate_accounting.accounts_payable.status@primary,[],,0.69
+restaurant_operations.menu_items.category@primary,[],,0.7
+restaurant_operations.menu_items.base_cost@primary,[],,0.7
+restaurant_operations.menu_items.calories@primary,[],,0.69
+restaurant_operations.daily_sales.item_id@primary,[],,0.68
+restaurant_operations.daily_sales.total_amount@primary,[],,0.69
+food_distribution.supplier_inventory.supplier_id@primary,[],,0.72
+food_distribution.quality_inspections.inspector_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.74
+nutrition_database.food_nutrients.food_name@primary,[],,0.71
+nutrition_database.food_nutrients.serving_size@primary,[],,0.69
+nutrition_database.food_nutrients.protein_grams@primary,[],,0.69
+player_profiles.player_accounts.player_id@primary,[],,0.69
+game_development.game_titles.publisher_name@primary,[],,0.71
+game_development.bug_tracking.description@primary,[],,0.71
+esports_operations.player_contracts.player_id@primary,[],,0.7
+citizen_registry.civil_registry.email_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.77
+citizen_registry.civil_registry.is_active@primary,[],,0.69
+public_safety.incident_reports.report_number@primary,[],,0.69
+public_safety.incident_reports.location@primary,[],,0.69
+public_safety.vehicle_registrations.address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - physical address""}]",1.58
+public_safety.vehicle_registrations.make@primary,[],,0.7
+municipal_services.building_permits.applicant_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.73
+patient_records.medical_history.notes@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special categories of personal data (Health data)""}]",2.02
+patient_records.billing_records.patient_responsibility@primary,[],,0.73
+medical_services.appointment_schedule.appointment_id@primary,[],,0.69
+medical_services.appointment_schedule.notes@primary,[],,0.7
+medical_services.prescription_records.prescription_id@primary,[],,0.72
+medical_services.lab_test_results.result_value@primary,[],,0.71
+insurance_claims.claims_submissions.claim_id@primary,[],,0.68
+insurance_claims.claims_submissions.service_date@primary,[],,0.69
+hospital_operations.equipment_inventory.location@primary,[],,0.68
+life_insurance.claims_history.approved_amount@primary,[],,0.71
+auto_insurance.vehicle_policies.customer_id@primary,[],,0.68
+auto_insurance.vehicle_policies.make@primary,[],,0.68
+auto_insurance.accident_reports.other_party_insurance@primary,[],,0.71
+client_cases.client_matter.client_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.56
+client_cases.client_matter.client_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - physical address""}]",1.72
+client_cases.client_matter.case_number@primary,[],,0.69
+client_cases.billing_entries.matter_id@primary,[],,0.68
+client_cases.billing_entries.billing_date@primary,[],,0.71
+court_records.hearing_schedule.courtroom@primary,[],,0.67
+compliance_tracking.regulatory_filings.regulatory_body@primary,[],,0.68
+compliance_tracking.regulatory_filings.preparer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.7
+compliance_tracking.ethics_complaints.reporter_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.7
+compliance_tracking.ethics_complaints.assigned_investigator@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name/Identity of an individual (investigator)""}]",1.79
+shipping_operations.route_optimization.fuel_cost@primary,[],,0.69
+supply_chain_management.vendor_contracts.vendor_name@primary,[],,0.68
+supply_chain_management.vendor_contracts.payment_terms@primary,[],,0.69
+supply_chain_management.vendor_contracts.status@primary,[],,0.69
+supply_chain_management.inventory_transfers.transfer_id@primary,[],,0.72
+production_floor.employee_shifts.shift_start@primary,[],,0.72
+production_floor.employee_shifts.position@primary,[],,0.72
+quality_control.inspection_records.inspector_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.73
+supply_chain.purchase_orders.order_date@primary,[],,0.7
+supply_chain.purchase_orders.total_amount@primary,[],,0.7
+supply_chain.warehouse_inventory.quantity_on_hand@primary,[],,0.71
+film_production.movie_catalog.title@primary,[],,0.7
+film_production.movie_catalog.studio@primary,[],,0.69
+film_production.crew_staff.name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.7
+cinema_operations.screen_schedule.screen_number@primary,[],,0.71
+artist_catalog.artists.artist_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name of a natural person""}]",1.67
+artist_catalog.artists.country_of_origin@primary,[],,0.68
+artist_catalog.album_releases.album_id@primary,[],,0.71
+artist_catalog.album_releases.artist_id@primary,[],,0.69
+artist_catalog.album_releases.total_tracks@primary,[],,0.68
+artist_catalog.album_releases.producer@primary,[],,0.74
+artist_catalog.track_listings.chart_position@primary,[],,0.69
+live_performances.concert_schedule.venue_city@primary,[],,0.69
+pet_owners.owner_registration.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.54
+pet_owners.owner_registration.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.56
+pet_owners.pet_records.pet_id@primary,[],,0.69
+pet_owners.pet_records.owner_id@primary,[],,0.69
+prescription_management.patient_allergies.allergy_id@primary,[],,0.71
+property_listings.residential_listings.listing_price@primary,[],,0.71
+property_listings.residential_listings.listing_agent_id@primary,[],,0.68
+property_listings.commercial_listings.listing_id@primary,[],,0.68
+property_listings.commercial_listings.property_type@primary,[],,0.7
+property_listings.commercial_listings.lease_rate@primary,[],,0.73
+agent_directory.transaction_history.sale_price@primary,[],,0.68
+property_management.maintenance_requests.tenant_name@primary,[],,0.68
+customer_analytics.shopper_profiles.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.73
+customer_analytics.shopper_profiles.zip_code@primary,[],,0.69
+customer_analytics.returns_exchanges.reason_code@primary,[],,0.71
+inventory_management.product_master.supplier_id@primary,[],,0.69
+store_operations.store_locations.zip_code@primary,[],,0.69
+store_operations.terminal_transactions.employee_id@primary,[],,0.69
+user_profiles.follower_connections.follower_id@primary,[],,0.68
+content_posts.posts.content@primary,[],,0.67
+advertising_platform.campaign_records.end_date@primary,[],,0.71
+professional_teams.player_roster.height_inches@primary,[],,0.69
+sports_betting.betting_lines.bet_type@primary,[],,0.7
+sports_betting.wager_records.potential_payout@primary,[],,0.7
+user_accounts.employee_directory.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.22
+user_accounts.password_history.expires_date@primary,[],,0.73
+network_infrastructure.devices.device_type@primary,[],,0.69
+network_infrastructure.devices.purchase_date@primary,[],,0.71
+software_licensing.software_licenses.license_key@primary,[],,0.7
+software_licensing.software_licenses.license_type@primary,[],,0.71
+software_licensing.software_licenses.expiration_date@primary,[],,0.71
+helpdesk_tickets.ticket_records.reporter_id@primary,[],,0.72
+development_teams.developer_profiles.primary_language@primary,[],,0.71
+development_teams.project_assignments.project_name@primary,[],,0.68
+customer_accounts.subscriber_profiles.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.73
+customer_accounts.billing_history.subscriber_id@primary,[],,0.69
+network_monitoring.tower_sites.is_active@primary,[],,0.69
+network_monitoring.signal_readings.site_id@primary,[],,0.69
+fleet_management.vehicle_inventory.vehicle_id@primary,[],,0.69
+fleet_management.driver_records.accident_count@primary,[],,0.69
+public_transit.transit_routes.start_stop@primary,[],,0.68
+public_transit.transit_routes.stops_count@primary,[],,0.68
+airline_operations.flight_schedule.status@primary,[],,0.68
+hotel_operations.room_inventory.is_smoking@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special categories of personal data (Health data/lifestyle habits)""}]",1.92
+hotel_operations.guest_checkin.checkin_date@primary,[],,0.72
+student_enrollment.transcript_records.grade@primary,[],,0.69
+student_enrollment.transcript_records.instructor_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.54
+faculty_hr.course_assignments.semester@primary,[],,0.69
+academic_operations.course_catalog.description@primary,[],,0.69
+academic_operations.building_rooms.room_type@primary,[],,0.69
+aircraft_missions.spacecraft_registry.craft_type@primary,[],,0.69
+aircraft_missions.spacecraft_registry.altitude_km@primary,[],,0.72
+aircraft_missions.launch_operations.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.21
+aircraft_missions.launch_operations.launch_site@primary,[],,0.68
+farm_operations.field_inventory.crop_current@primary,[],,0.69
+aircraft_missions.launch_operations.apogee_km@primary,[],,0.7
+aviation_fleet.flight_plans.scheduled_arrival@primary,[],,0.72
+agricultural_inventory.chemical_storage.purchase_date@primary,[],,0.69
+celestial_catalog.star_systems.primary_star_type@primary,[],,0.71
+livestock_management.feeding_schedules.cost_per_feeding@primary,[],,0.7
+celestial_catalog.exoplanets.equilibrium_temp_k@primary,[],,0.71
+agricultural_inventory.equipment_registry.hours_used@primary,[],,0.73
+celestial_catalog.moon_catalog.has_atmosphere@primary,[],,0.69
+agricultural_inventory.chemical_storage.chemical_type@primary,[],,0.71
+vehicle_sales.dealer_inventory.selling_price@primary,[],,0.69
+observation_logs.telescope_sessions.location@primary,[],,0.7
+observation_logs.image_archive.file_path@primary,[],,0.68
+vehicle_sales.customer_leads.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.19
+service_department.service_tickets.service_type@primary,[],,0.68
+vehicle_sales.dealer_inventory.trim_level@primary,[],,0.72
+service_department.service_tickets.estimated_cost@primary,[],,0.69
+vehicle_sales.dealer_inventory.msrp@primary,[],,0.71
+service_department.service_tickets.technician_id@primary,[],,0.7
+service_department.parts_inventory.part_number_oem@primary,[],,0.68
+vehicle_sales.customer_leads.lead_id@primary,[],,0.69
+vehicle_sales.customer_leads.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.72
+medical_research.patient_records.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR definition of indirect identifiers - date of birth""}]",1.86
+vehicle_sales.customer_leads.lead_date@primary,[],,0.69
+medical_research.patient_records.gender@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Indirect identifier - gender""}]",1.6
+service_department.parts_inventory.cost@primary,[],,0.7
+ecology.species_catalog.common_name@primary,[],,0.7
+medical_research.patient_records.home_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - physical address""}]",1.72
+ecology.species_catalog.habitat_type@primary,[],,0.68
+medical_research.patient_records.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.62
+ecology.species_catalog.region@primary,[],,0.69
+medical_research.genetic_samples.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Indirect identifier (Unique ID linked to health/genetic data)""}]",1.95
+medical_research.genetic_samples.tissue_type@primary,[],,0.68
+ecology.fauna_records.avg_weight_kg@primary,[],,0.7
+ecology.ecosystem_surveys.survey_id@primary,[],,0.68
+ecology.fauna_records.population_trend@primary,[],,0.71
+ecology.fauna_records.diet_type@primary,[],,0.69
+genetics_research.genetic_variants.associated_phenotype@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special categories of personal data (Genetic and Health data)""}]",2.07
+publishing_catalog.book_titles.publication_date@primary,[],,0.7
+publishing_catalog.book_titles.title@primary,[],,0.69
+publishing_catalog.book_titles.genre@primary,[],,0.69
+library_management.catalog_entries.available_copies@primary,[],,0.69
+library_management.catalog_entries.catalog_id@primary,[],,0.72
+library_management.borrower_accounts.email_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.22
+library_management.borrower_accounts.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.21
+library_management.loan_transactions.borrower_id@primary,[],,0.71
+library_management.borrower_accounts.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.2
+library_management.borrower_accounts.fines_owed@primary,[],,0.7
+wallet_management.wallet_addresses.owner_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.7
+wallet_management.wallet_addresses.risk_score@primary,[],,0.71
+exchange_operations.order_book.order_id@primary,[],,0.68
+exchange_operations.order_book.order_type@primary,[],,0.69
+element_properties.compound_database.molecular_weight@primary,[],,0.71
+exchange_operations.user_accounts_crypto.country@primary,[],,0.69
+element_properties.compound_database.hazard_class@primary,[],,0.7
+k12_schools.student_enrollment.guardian_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name of a natural person (guardian)""}]",1.73
+k12_schools.student_enrollment.guardian_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Phone number""}]",1.73
+wallet_management.wallet_addresses.last_activity@primary,[],,0.69
+tutoring_services.student_tutors.hourly_rate@primary,[],,0.7
+exchange_operations.trading_pairs.low_24h@primary,[],,0.7
+educational_resources.technology_assets.asset_id@primary,[],,0.69
+utility_accounts.customer_accounts.meter_number@primary,[],,0.7
+k12_schools.grade_records.record_id@primary,[],,0.7
+utility_accounts.consumption_records.account_id@primary,[],,0.68
+k12_schools.grade_records.teacher_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.7
+utility_accounts.consumption_records.usage_kwh@primary,[],,0.7
+k12_schools.grade_records.semester@primary,[],,0.7
+infrastructure.power_plants.plant_id@primary,[],,0.7
+tutoring_services.student_tutors.tutor_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.68
+infrastructure.power_plants.is_active@primary,[],,0.7
+tutoring_services.session_logs.payment_status@primary,[],,0.69
+infrastructure.substation_monitoring.substation_id@primary,[],,0.68
+utility_accounts.customer_accounts.account_id@primary,[],,0.71
+utility_accounts.customer_accounts.city@primary,[],,0.68
+product_catalog.apparel_items.wholesale_cost@primary,[],,0.7
+utility_accounts.customer_accounts.rate_tier@primary,[],,0.68
+product_catalog.designer_profiles.designer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.57
+utility_accounts.customer_accounts.balance_owed@primary,[],,0.68
+infrastructure.power_plants.plant_name@primary,[],,0.73
+investment_accounts.client_portfolios.client_ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Social Security Number (SSN)""}]",1.7
+investment_accounts.trade_execution.commission@primary,[],,0.69
+product_catalog.apparel_items.item_id@primary,[],,0.68
+investment_accounts.dividend_payments.payment_id@primary,[],,0.68
+product_catalog.apparel_items.item_name@primary,[],,0.69
+investment_accounts.dividend_payments.payment_date@primary,[],,0.69
+investment_accounts.dividend_payments.dividend_per_share@primary,[],,0.73
+fashion_sales.customer_measurements.measurement_id@primary,[],,0.7
+fashion_sales.order_history.item_id@primary,[],,0.69
+corporate_accounting.general_ledger.account_number@primary,[],,0.67
+corporate_accounting.general_ledger.account_type@primary,[],,0.7
+corporate_accounting.general_ledger.department_code@primary,[],,0.69
+corporate_accounting.accounts_payable.vendor_id@primary,[],,0.71
+regulatory_reporting.sec_filings.fiscal_quarter@primary,[],,0.72
+investment_accounts.trade_execution.trade_date@primary,[],,0.68
+regulatory_reporting.sec_filings.revenue@primary,[],,0.71
+investment_accounts.dividend_payments.portfolio_id@primary,[],,0.7
+restaurant_operations.menu_items.item_id@primary,[],,0.7
+corporate_accounting.general_ledger.description@primary,[],,0.69
+restaurant_operations.menu_items.ingredients@primary,[],,0.71
+corporate_accounting.accounts_payable.vendor_tax_id@primary,[],,0.69
+restaurant_operations.menu_items.selling_price@primary,[],,0.7
+corporate_accounting.accounts_payable.invoice_date@primary,[],,0.69
+corporate_accounting.accounts_payable.check_number@primary,[],,0.7
+regulatory_reporting.sec_filings.net_income@primary,[],,0.7
+food_distribution.quality_inspections.grade@primary,[],,0.7
+regulatory_reporting.audit_records.description@primary,[],,0.67
+nutrition_database.diet_plans.daily_calories@primary,[],,0.71
+nutrition_database.diet_plans.meal_count@primary,[],,0.7
+restaurant_operations.daily_sales.quantity@primary,[],,0.69
+player_profiles.player_accounts.country@primary,[],,0.68
+food_distribution.supplier_inventory.supplier_name@primary,[],,0.68
+food_distribution.supplier_inventory.contact_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.58
+food_distribution.supplier_inventory.minimum_order@primary,[],,0.69
+game_development.patch_notes.new_features@primary,[],,0.69
+esports_operations.player_contracts.team_name@primary,[],,0.68
+food_distribution.quality_inspections.product_name@primary,[],,0.7
+citizen_registry.property_tax_records.assessed_value@primary,[],,0.69
+public_safety.incident_reports.status@primary,[],,0.68
+nutrition_database.food_nutrients.sodium_mg@primary,[],,0.69
+public_safety.vehicle_registrations.vin@primary,[],,0.71
+public_safety.vehicle_registrations.year@primary,[],,0.68
+player_profiles.player_stats.win_rate@primary,[],,0.69
+player_profiles.achievement_records.achievement_name@primary,[],,0.7
+municipal_services.business_licenses.business_type@primary,[],,0.69
+municipal_services.business_licenses.address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - address""}]",1.57
+game_development.bug_tracking.game_id@primary,[],,0.69
+game_development.bug_tracking.severity@primary,[],,0.7
+patient_records.patient_master.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.57
+game_development.bug_tracking.status@primary,[],,0.68
+patient_records.patient_master.primary_physician_id@primary,[],,0.69
+game_development.patch_notes.balance_changes@primary,[],,0.71
+patient_records.medical_history.date_diagnosed@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special categories of personal data (Health data)""}]",1.89
+patient_records.medical_history.follow_up_date@primary,[],,0.7
+esports_operations.tournament_records.end_date@primary,[],,0.68
+patient_records.billing_records.service_date@primary,[],,0.68
+citizen_registry.civil_registry.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - date of birth can be used to identify a natural person in combination with other data""}]",2.19
+citizen_registry.property_tax_records.amount_paid@primary,[],,0.69
+public_safety.incident_reports.officer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.71
+insurance_claims.policy_holders.plan_type@primary,[],,0.74
+public_safety.incident_reports.victim_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name""}]",1.72
+insurance_claims.policy_holders.effective_date@primary,[],,0.7
+public_safety.vehicle_registrations.registration_date@primary,[],,0.7
+municipal_services.service_requests.citizen_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.76
+hospital_operations.staff_schedule.shift_start@primary,[],,0.71
+municipal_services.building_permits.property_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - physical address""}]",1.78
+hospital_operations.equipment_inventory.equipment_name@primary,[],,0.7
+municipal_services.building_permits.status@primary,[],,0.69
+life_insurance.policy_contracts.status@primary,[],,0.71
+life_insurance.claims_history.claim_type@primary,[],,0.77
+patient_records.patient_master.blood_type@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special categories of personal data (Health data)""}]",2.02
+auto_insurance.vehicle_policies.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.73
+auto_insurance.accident_reports.accident_date@primary,[],,0.7
+patient_records.billing_records.invoice_id@primary,[],,0.69
+auto_insurance.accident_reports.damage_estimate@primary,[],,0.7
+patient_records.billing_records.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - Unique ID used to link to an identifiable natural person within a healthcare context""}]",1.97
+auto_insurance.accident_reports.claim_filed@primary,[],,0.71
+patient_records.billing_records.insurance_coverage@primary,[],,0.68
+property_insurance.home_policies.policy_start@primary,[],,0.75
+client_cases.client_matter.client_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.76
+medical_services.prescription_records.frequency@primary,[],,0.7
+client_cases.client_matter.closed_date@primary,[],,0.69
+medical_services.lab_test_results.collected_date@primary,[],,0.69
+client_cases.legal_documents.doc_id@primary,[],,0.68
+client_cases.legal_documents.doc_title@primary,[],,0.7
+client_cases.legal_documents.created_date@primary,[],,0.68
+hospital_operations.equipment_inventory.purchase_date@primary,[],,0.69
+client_cases.legal_documents.is_confidential@primary,[],,0.68
+hospital_operations.equipment_inventory.maintenance_due_date@primary,[],,0.71
+auto_insurance.vehicle_policies.vin_number@primary,[],,0.69
+auto_insurance.vehicle_policies.premium_amount@primary,[],,0.69
+auto_insurance.vehicle_policies.expiration_date@primary,[],,0.7
+court_records.judgment_entries.case_number@primary,[],,0.71
+auto_insurance.accident_reports.status@primary,[],,0.69
+court_records.judgment_entries.judgment_type@primary,[],,0.7
+property_insurance.home_policies.construction_type@primary,[],,0.7
+property_insurance.home_policies.year_built@primary,[],,0.7
+compliance_tracking.ethics_complaints.complaint_id@primary,[],,0.69
+client_cases.client_matter.client_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.68
+shipping_operations.shipment_tracking.tracking_number@primary,[],,0.72
+client_cases.client_matter.opened_date@primary,[],,0.68
+shipping_operations.shipment_tracking.shipping_cost@primary,[],,0.71
+client_cases.legal_documents.doc_type@primary,[],,0.68
+shipping_operations.warehouse_locations.warehouse_id@primary,[],,0.7
+shipping_operations.warehouse_locations.warehouse_name@primary,[],,0.7
+shipping_operations.warehouse_locations.contact_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.8
+court_records.hearing_schedule.notes@primary,[],,0.69
+supply_chain_management.inventory_transfers.to_warehouse_id@primary,[],,0.72
+court_records.judgment_entries.judgment_id@primary,[],,0.69
+supply_chain_management.inventory_transfers.quantity@primary,[],,0.69
+court_records.judgment_entries.status@primary,[],,0.68
+supply_chain_management.delivery_schedules.customer_signature@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4(14) - Biometric data (signature is a unique identifier used for authentication/identification)""}]",2.31
+compliance_tracking.regulatory_filings.filing_id@primary,[],,0.71
+production_floor.assembly_lines.last_maintenance@primary,[],,0.69
+compliance_tracking.regulatory_filings.submitted_date@primary,[],,0.69
+production_floor.employee_shifts.shift_date@primary,[],,0.7
+compliance_tracking.ethics_complaints.complaint_date@primary,[],,0.69
+compliance_tracking.ethics_complaints.status@primary,[],,0.68
+quality_control.inspection_records.product_id@primary,[],,0.69
+quality_control.inspection_records.quantity_passed@primary,[],,0.7
+shipping_operations.shipment_tracking.estimated_delivery@primary,[],,0.72
+shipping_operations.route_optimization.vehicle_id@primary,[],,0.68
+supply_chain.purchase_orders.supplier_name@primary,[],,0.71
+supply_chain_management.vendor_contracts.contract_value@primary,[],,0.69
+supply_chain.purchase_orders.expected_delivery@primary,[],,0.68
+supply_chain.warehouse_inventory.warehouse_location@primary,[],,0.69
+supply_chain_management.inventory_transfers.received_date@primary,[],,0.68
+supply_chain.warehouse_inventory.product_name@primary,[],,0.69
+film_production.movie_catalog.box_office_millions@primary,[],,0.71
+cinema_operations.screen_schedule.seats_available@primary,[],,0.73
+supply_chain_management.delivery_schedules.schedule_id@primary,[],,0.69
+cinema_operations.ticket_sales.showtime_id@primary,[],,0.69
+production_floor.assembly_lines.product_type@primary,[],,0.68
+production_floor.employee_shifts.shift_id@primary,[],,0.69
+production_floor.employee_shifts.employee_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.56
+quality_control.inspection_records.batch_number@primary,[],,0.73
+artist_catalog.album_releases.is_platinum@primary,[],,0.69
+quality_control.equipment_maintenance.location@primary,[],,0.71
+artist_catalog.track_listings.track_title@primary,[],,0.69
+quality_control.equipment_maintenance.next_maintenance_date@primary,[],,0.69
+supply_chain.warehouse_inventory.reorder_point@primary,[],,0.7
+royalties.songwriting_credits.track_id@primary,[],,0.7
+film_production.movie_catalog.movie_id@primary,[],,0.7
+film_production.movie_catalog.release_year@primary,[],,0.7
+film_production.cast_members.actor_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name (Last Name)""}]",1.79
+live_performances.concert_schedule.concert_id@primary,[],,0.72
+film_production.crew_staff.department@primary,[],,0.69
+cinema_operations.screen_schedule.movie_id@primary,[],,0.69
+live_performances.tour_dates.tour_id@primary,[],,0.69
+pet_owners.pet_records.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - date of birth can be used to identify a natural person""}]",1.88
+artist_catalog.artists.label_name@primary,[],,0.7
+veterinary_clinic.appointment_schedule.owner_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name""}]",1.69
+artist_catalog.artists.manager_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.23
+veterinary_clinic.medical_history.diagnosis@primary,[],,0.69
+artist_catalog.artists.formed_year@primary,[],,0.7
+prescription_management.prescriptions.prescribing_physician@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name of a natural person (physician)""}]",1.78
+prescription_management.prescriptions.is_controlled@primary,[],,0.7
+artist_catalog.track_listings.track_number@primary,[],,0.72
+live_performances.concert_schedule.event_date@primary,[],,0.7
+prescription_management.patient_allergies.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name (last_name)""}]",1.66
+property_listings.residential_listings.listing_id@primary,[],,0.7
+property_listings.residential_listings.mls_number@primary,[],,0.69
+pet_owners.owner_registration.owner_id@primary,[],,0.69
+agent_directory.agent_profiles.agent_id@primary,[],,0.72
+agent_directory.agent_profiles.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.71
+pet_owners.pet_records.vaccinations_current@primary,[],,0.7
+agent_directory.agent_profiles.license_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""license_number is a direct identifier that can be used to identify a natural person.""}]",2.07
+prescription_management.prescriptions.rx_id@primary,[],,0.71
+prescription_management.prescriptions.quantity@primary,[],,0.71
+prescription_management.patient_allergies.allergen@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special categories of personal data (Health data)""}]",1.86
+agent_directory.transaction_history.transaction_id@primary,[],,0.72
+inventory_management.medication_inventory.drug_name@primary,[],,0.7
+inventory_management.medication_inventory.quantity_on_hand@primary,[],,0.7
+property_management.tenant_records.monthly_rent@primary,[],,0.69
+property_listings.residential_listings.city@primary,[],,0.7
+property_listings.residential_listings.bathrooms@primary,[],,0.71
+property_listings.residential_listings.square_feet@primary,[],,0.71
+property_listings.residential_listings.year_built@primary,[],,0.71
+customer_analytics.purchase_history.transaction_id@primary,[],,0.68
+customer_analytics.purchase_history.total_amount@primary,[],,0.71
+inventory_management.stock_levels.reorder_point@primary,[],,0.69
+customer_analytics.shopper_profiles.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - date of birth can be used to identify a natural person""}]",2.03
+store_operations.store_locations.state@primary,[],,0.7
+customer_analytics.shopper_profiles.home_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - physical address""}]",1.74
+customer_analytics.shopper_profiles.city@primary,[],,0.7
+customer_analytics.purchase_history.store_id@primary,[],,0.72
+user_profiles.account_holder.is_verified@primary,[],,0.7
+customer_analytics.purchase_history.payment_method@primary,[],,0.68
+content_posts.posts.comments_count@primary,[],,0.7
+customer_analytics.returns_exchanges.return_date@primary,[],,0.71
+advertising_platform.advertisers.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.75
+inventory_management.product_master.sub_category@primary,[],,0.72
+inventory_management.product_master.weight_pounds@primary,[],,0.7
+inventory_management.product_master.is_active@primary,[],,0.67
+inventory_management.stock_levels.product_id@primary,[],,0.69
+professional_teams.player_roster.player_id@primary,[],,0.7
+inventory_management.stock_levels.last_receipt_date@primary,[],,0.71
+professional_teams.game_schedule.venue@primary,[],,0.7
+store_operations.store_locations.address@primary,[],,0.72
+store_operations.employee_shifts.shift_id@primary,[],,0.7
+store_operations.employee_shifts.store_id@primary,[],,0.71
+store_operations.employee_shifts.break_duration_minutes@primary,[],,0.7
+user_accounts.employee_directory.employee_id@primary,[],,0.69
+store_operations.terminal_transactions.end_time@primary,[],,0.73
+user_accounts.employee_directory.start_date@primary,[],,0.7
+user_accounts.system_permissions.user_id@primary,[],,0.7
+network_infrastructure.devices.location@primary,[],,0.68
+content_posts.posts.shares_count@primary,[],,0.72
+helpdesk_tickets.ticket_records.category@primary,[],,0.69
+helpdesk_tickets.ticket_records.description@primary,[],,0.69
+professional_teams.player_roster.college@primary,[],,0.7
+helpdesk_tickets.sla_metrics.resolved_at@primary,[],,0.7
+sports_betting.wager_records.wager_amount@primary,[],,0.71
+helpdesk_tickets.sla_metrics.met_sla@primary,[],,0.71
+sports_betting.wager_records.status@primary,[],,0.7
+development_teams.developer_profiles.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.2
+development_teams.developer_profiles.is_active@primary,[],,0.7
+development_teams.project_assignments.assignment_id@primary,[],,0.71
+network_infrastructure.dns_records.record_id@primary,[],,0.7
+fleet_management.vehicle_inventory.vin_number@primary,[],,0.71
+network_infrastructure.dns_records.hostname@primary,[],,0.72
+fleet_management.vehicle_inventory.make@primary,[],,0.69
+fleet_management.vehicle_inventory.model@primary,[],,0.7
+software_licensing.software_licenses.owner_department@primary,[],,0.71
+fleet_management.vehicle_inventory.purchase_date@primary,[],,0.7
+software_licensing.installations.device_name@primary,[],,0.69
+helpdesk_tickets.ticket_records.reporter_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.73
+fleet_management.driver_records.license_expiry@primary,[],,0.71
+fleet_management.driver_records.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.76
+helpdesk_tickets.sla_metrics.metric_id@primary,[],,0.69
+helpdesk_tickets.sla_metrics.ticket_id@primary,[],,0.69
+public_transit.transit_routes.mode@primary,[],,0.71
+helpdesk_tickets.sla_metrics.sla_level@primary,[],,0.7
+public_transit.transit_routes.operator@primary,[],,0.7
+customer_bookings.reservation_records.customer_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.77
+development_teams.developer_profiles.developer_id@primary,[],,0.68
+customer_bookings.passenger_details.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - date of birth can be used to identify a natural person""}]",1.99
+development_teams.developer_profiles.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.24
+customer_bookings.passenger_details.meal_preference@primary,[],,0.7
+customer_accounts.subscriber_profiles.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.69
+customer_accounts.subscriber_profiles.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.25
+airline_operations.crew_assignments.flight_id@primary,[],,0.71
+customer_accounts.subscriber_profiles.is_active@primary,[],,0.71
+airline_operations.crew_assignments.duty_end@primary,[],,0.71
+hotel_operations.room_inventory.floor@primary,[],,0.7
+faculty_hr.faculty_directory.department@primary,[],,0.71
+public_transit.transit_routes.route_id@primary,[],,0.7
+faculty_hr.faculty_directory.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.22
+public_transit.transit_routes.route_name@primary,[],,0.71
+faculty_hr.faculty_directory.hire_date@primary,[],,0.7
+customer_bookings.reservation_records.customer_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.72
+faculty_hr.faculty_directory.research_interests@primary,[],,0.7
+customer_bookings.reservation_records.total_cost@primary,[],,0.72
+customer_bookings.passenger_details.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.23
+faculty_hr.course_assignments.assignment_id@primary,[],,0.68
+faculty_hr.payroll_records.tax_withholding@primary,[],,0.7
+academic_operations.building_rooms.has_projector@primary,[],,0.7
+academic_operations.degree_programs.total_credits_required@primary,[],,0.69
+hotel_operations.guest_checkin.checkin_id@primary,[],,0.71
+academic_operations.library_inventory.available_copies@primary,[],,0.71
+hotel_operations.guest_checkin.guest_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.74
+hotel_operations.guest_checkin.room_id@primary,[],,0.72
+student_enrollment.student_master.enrollment_date@primary,[],,0.69
+student_enrollment.student_master.major@primary,[],,0.7
+student_enrollment.student_master.enrollment_status@primary,[],,0.68
+student_enrollment.transcript_records.student_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""student_id is a unique identifier that can be used to identify a natural person within the context of the student_enrollment database.""}]",2.23
+student_enrollment.financial_aid.status@primary,[],,0.7
+faculty_hr.course_assignments.enrollment_capacity@primary,[],,0.7
+faculty_hr.course_assignments.meeting_days@primary,[],,0.69
+faculty_hr.payroll_records.payroll_id@primary,[],,0.69
+faculty_hr.payroll_records.base_salary@primary,[],,0.72
+academic_operations.course_catalog.course_id@primary,[],,0.69
+academic_operations.building_rooms.building_name@primary,[],,0.69
+academic_operations.library_inventory.title@primary,[],,0.7
+aircraft_missions.spacecraft_registry.status@primary,[],,0.69
+aviation_fleet.airplane_inventory.year_built@primary,[],,0.7
+aviation_fleet.airplane_inventory.configuration@primary,[],,0.69
+aviation_fleet.airplane_inventory.operator@primary,[],,0.68
+aviation_fleet.flight_plans.pilot_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.54
+aviation_fleet.pilot_certifications.cert_id@primary,[],,0.7
+aviation_fleet.pilot_certifications.ratings@primary,[],,0.71
+farm_operations.field_inventory.field_name@primary,[],,0.7
+farm_operations.field_inventory.soil_type@primary,[],,0.68
+farm_operations.harvest_records.quantity_bushels@primary,[],,0.74
+farm_operations.harvest_records.sale_price_per_bushel@primary,[],,0.75
+livestock_management.animal_herd.species@primary,[],,0.69
+livestock_management.animal_herd.weight_lbs@primary,[],,0.7
+livestock_management.animal_herd.health_status@primary,[],,0.69
+livestock_management.feeding_schedules.schedule_id@primary,[],,0.7
+agricultural_inventory.chemical_storage.expiration_date@primary,[],,0.7
+celestial_catalog.star_systems.right_ascension@primary,[],,0.7
+celestial_catalog.exoplanets.orbital_period_days@primary,[],,0.72
+celestial_catalog.exoplanets.planet_mass_earth@primary,[],,0.74
+celestial_catalog.moon_catalog.orbital_period_hours@primary,[],,0.77
+observation_logs.telescope_sessions.telescope_name@primary,[],,0.69
+observation_logs.telescope_sessions.observer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.22
+vehicle_sales.dealer_inventory.dealership_id@primary,[],,0.68
+service_department.service_tickets.vehicle_vin@primary,[],,0.69
+service_department.service_tickets.description@primary,[],,0.67
+service_department.service_tickets.service_date@primary,[],,0.69
+medical_research.patient_records.allergies@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special categories of personal data (Health data)""}]",1.98
+medical_research.patient_records.enrollment_date@primary,[],,0.69
+medical_research.genetic_samples.dna_concentration@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Genetic data""}]",1.68
+ecology.species_catalog.conservation_status@primary,[],,0.69
+ecology.ecosystem_surveys.weather_conditions@primary,[],,0.69
+ecology.ecosystem_surveys.notes@primary,[],,0.69
+ecology.fauna_records.order_name@primary,[],,0.68
+genetics_research.gene_sequences.organism@primary,[],,0.7
+genetics_research.genetic_variants.reference_allele@primary,[],,0.68
+publishing_catalog.book_titles.page_count@primary,[],,0.69
+library_management.loan_transactions.return_date@primary,[],,0.7
+element_properties.periodic_table.atomic_mass@primary,[],,0.7
+element_properties.periodic_table.group_number@primary,[],,0.7
+element_properties.compound_database.compound_name@primary,[],,0.69
+wallet_management.wallet_addresses.owner_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.73
+wallet_management.wallet_addresses.wallet_type@primary,[],,0.68
+wallet_management.transaction_history.tx_id@primary,[],,0.69
+exchange_operations.trading_pairs.current_price@primary,[],,0.7
+exchange_operations.order_book.trading_pair@primary,[],,0.69
+exchange_operations.order_book.filled_quantity@primary,[],,0.71
+exchange_operations.user_accounts_crypto.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.72
+exchange_operations.user_accounts_crypto.registered_date@primary,[],,0.69
+exchange_operations.user_accounts_crypto.is_verified@primary,[],,0.68
+k12_schools.student_enrollment.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.68
+k12_schools.grade_records.course_name@primary,[],,0.69
+k12_schools.grade_records.year@primary,[],,0.71
+k12_schools.class_schedule.room_number@primary,[],,0.69
+tutoring_services.session_logs.topics_covered@primary,[],,0.69
+educational_resources.course_materials.upload_date@primary,[],,0.68
+utility_accounts.customer_accounts.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name""}]",1.68
+infrastructure.transmission_lines.voltage_kv@primary,[],,0.69
+infrastructure.transmission_lines.origin_substation@primary,[],,0.71
+product_catalog.apparel_items.size_range@primary,[],,0.69
+product_catalog.apparel_items.material@primary,[],,0.69
+product_catalog.designer_profiles.specialty@primary,[],,0.67
+fashion_sales.customer_measurements.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.23
+fashion_sales.customer_measurements.chest_inches@primary,[],,0.7
+fashion_sales.customer_measurements.shoe_size@primary,[],,0.7
+fashion_sales.order_history.quantity@primary,[],,0.69
+investment_accounts.client_portfolios.client_id@primary,[],,0.68
+corporate_accounting.general_ledger.entry_id@primary,[],,0.7
+corporate_accounting.accounts_payable.payment_terms@primary,[],,0.7
+regulatory_reporting.sec_filings.total_assets@primary,[],,0.68
+regulatory_reporting.audit_records.table_name@primary,[],,0.74
+regulatory_reporting.audit_records.timestamp@primary,[],,0.67
+restaurant_operations.menu_items.item_name@primary,[],,0.68
+restaurant_operations.menu_items.is_gluten_free@primary,[],,0.69
+restaurant_operations.daily_sales.sale_id@primary,[],,0.69
+player_profiles.player_stats.last_played_date@primary,[],,0.69
+game_development.bug_tracking.reporter_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.19
+game_development.bug_tracking.resolution_date@primary,[],,0.69
+esports_operations.player_contracts.annual_salary@primary,[],,0.69
+esports_operations.player_contracts.expiration_date@primary,[],,0.69
+citizen_registry.civil_registry.citizen_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - National identification number (citizen_id) used to uniquely identify a natural person.""}]",2.09
+citizen_registry.civil_registry.city@primary,[],,0.68
+citizen_registry.civil_registry.registration_date@primary,[],,0.69
+municipal_services.business_licenses.owner_ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Social Security Number (SSN)""}]",1.84
+municipal_services.business_licenses.license_type@primary,[],,0.69
+municipal_services.business_licenses.expiration_date@primary,[],,0.7
+patient_records.patient_master.social_security_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Social Security Number (SSN) is a unique identifier for a natural person.""}]",2.1
+patient_records.patient_master.emergency_contact_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.73
+patient_records.medical_history.diagnosis_code@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special categories of personal data (health data)""}]",1.83
+patient_records.medical_history.diagnosis_description@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special categories of personal data (health data)""}]",1.87
+medical_services.appointment_schedule.physician_id@primary,[],,0.69
+medical_services.prescription_records.refills_remaining@primary,[],,0.69
+insurance_claims.claims_submissions.total_charge@primary,[],,0.68
+insurance_claims.claims_submissions.allowed_amount@primary,[],,0.68
+insurance_claims.policy_holders.status@primary,[],,0.69
+hospital_operations.staff_schedule.shift_end@primary,[],,0.7
+hospital_operations.equipment_inventory.serial_number@primary,[],,0.7
+life_insurance.policy_contracts.beneficiary_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.69
+life_insurance.policy_contracts.annual_premium@primary,[],,0.69
+life_insurance.policy_contracts.agent_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.55
+auto_insurance.vehicle_policies.customer_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Physical address""}]",1.58
+auto_insurance.accident_reports.location@primary,[],,0.68
+court_records.hearing_schedule.judge_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.22
+court_records.judgment_entries.judgment_amount@primary,[],,0.7
+compliance_tracking.regulatory_filings.due_date@primary,[],,0.68
+compliance_tracking.ethics_complaints.resolution_date@primary,[],,0.69
+shipping_operations.shipment_tracking.actual_delivery@primary,[],,0.7
+shipping_operations.warehouse_locations.state@primary,[],,0.69
+supply_chain_management.vendor_contracts.product_category@primary,[],,0.69
+production_floor.employee_shifts.shift_end@primary,[],,0.73
+production_floor.employee_shifts.is_supervisor@primary,[],,0.69
+quality_control.equipment_maintenance.last_maintenance_date@primary,[],,0.69
+quality_control.equipment_maintenance.maintenance_vendor@primary,[],,0.68
+film_production.movie_catalog.genre@primary,[],,0.69
+artist_catalog.artists.manager_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.72
+artist_catalog.album_releases.duration_minutes@primary,[],,0.71
+artist_catalog.track_listings.track_id@primary,[],,0.69
+artist_catalog.track_listings.duration_seconds@primary,[],,0.73
+royalties.royalty_payments.artist_id@primary,[],,0.7
+royalties.royalty_payments.track_id@primary,[],,0.7
+royalties.royalty_payments.gross_royalty@primary,[],,0.72
+royalties.songwriting_credits.writer_role@primary,[],,0.71
+live_performances.concert_schedule.gross_revenue@primary,[],,0.7
+live_performances.tour_dates.total_shows@primary,[],,0.71
+inventory_management.medication_inventory.ndc_code@primary,[],,0.71
+property_listings.residential_listings.bedrooms@primary,[],,0.68
+property_listings.residential_listings.property_type@primary,[],,0.7
+property_listings.residential_listings.status@primary,[],,0.68
+property_listings.commercial_listings.zoning_type@primary,[],,0.7
+agent_directory.agent_profiles.license_expiry@primary,[],,0.7
+agent_directory.agent_profiles.specialization@primary,[],,0.68
+property_management.tenant_records.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number can identify a natural person""}]",1.75
+customer_analytics.purchase_history.purchase_date@primary,[],,0.68
+inventory_management.product_master.cost_price@primary,[],,0.7
+store_operations.store_locations.store_id@primary,[],,0.69
+store_operations.store_locations.store_type@primary,[],,0.68
+store_operations.employee_shifts.role@primary,[],,0.7
+store_operations.employee_shifts.hourly_rate@primary,[],,0.7
+store_operations.terminal_transactions.terminal_id@primary,[],,0.74
+store_operations.terminal_transactions.start_time@primary,[],,0.72
+professional_teams.player_roster.jersey_number@primary,[],,0.7
+professional_teams.player_roster.position@primary,[],,0.7
+professional_teams.player_roster.weight_pounds@primary,[],,0.72
+professional_teams.player_roster.salary@primary,[],,0.71
+professional_teams.game_schedule.away_team@primary,[],,0.69
+user_accounts.employee_directory.job_title@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Indirect identifier (occupation)""}]",1.41
+user_accounts.system_permissions.grant_date@primary,[],,0.71
+network_infrastructure.devices.manufacturer@primary,[],,0.69
+network_infrastructure.dns_records.target_ip@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""IP address is explicitly listed as a direct identifier under the provided PII definition.""}]",2.05
+software_licensing.installations.is_compliant@primary,[],,0.69
+helpdesk_tickets.ticket_records.reporter_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.72
+helpdesk_tickets.ticket_records.assigned_to@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column 'assigned_to' likely contains names or user identifiers of employees/natural persons, which constitutes direct or indirect identifiers under GDPR.""}]",2.26
+helpdesk_tickets.sla_metrics.first_response_at@primary,[],,0.7
+customer_accounts.subscriber_profiles.service_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - physical address""}]",1.73
+network_monitoring.signal_readings.reading_id@primary,[],,0.69
+fleet_management.vehicle_inventory.mileage@primary,[],,0.69
+fleet_management.driver_records.license_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Government-issued identification number used to identify a natural person""}]",2.01
+public_transit.ridership_data.record_id@primary,[],,0.69
+public_transit.ridership_data.boarding_count@primary,[],,0.7
+public_transit.ridership_data.alighting_count@primary,[],,0.7
+customer_bookings.passenger_details.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.72
+customer_bookings.passenger_details.nationality@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Ethnic origin/Nationality can be used to identify or infer sensitive characteristics of a natural person""}]",2.12
+airline_operations.flight_schedule.origin_airport@primary,[],,0.69
+airline_operations.flight_schedule.scheduled_departure@primary,[],,0.7
+airline_operations.crew_assignments.employee_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name""}]",1.71
+hotel_operations.room_inventory.hotel_id@primary,[],,0.68
+hotel_operations.room_inventory.beds_count@primary,[],,0.7
+student_enrollment.student_master.student_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""student_id is a unique identifier that can be used to distinguish and identify a natural person within the student_master table.""}]",2.15
+student_enrollment.student_master.academic_level@primary,[],,0.69
+faculty_hr.faculty_directory.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.69
+faculty_hr.faculty_directory.title@primary,[],,0.68
+faculty_hr.faculty_directory.phone_extension@primary,[],,0.69
+faculty_hr.faculty_directory.education_degree@primary,[],,0.7
+academic_operations.degree_programs.description@primary,[],,0.69
+academic_operations.library_inventory.book_id@primary,[],,0.72
+academic_operations.library_inventory.author@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.24
+aircraft_missions.spacecraft_registry.launch_date@primary,[],,0.71
+aircraft_missions.launch_operations.launch_date@primary,[],,0.69
+aviation_fleet.airplane_inventory.registration@primary,[],,0.69
+aviation_fleet.airplane_inventory.manufacturer@primary,[],,0.7
+aviation_fleet.airplane_inventory.cycles@primary,[],,0.7
+aviation_fleet.airplane_inventory.last_inspection@primary,[],,0.75
+aviation_fleet.pilot_certifications.pilot_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.26
+aviation_fleet.pilot_certifications.license_type@primary,[],,0.69
+aviation_fleet.pilot_certifications.medical_class@primary,[],,0.69
+aviation_fleet.pilot_certifications.is_active@primary,[],,0.69
+aircraft_missions.spacecraft_registry.orbit_type@primary,[],,0.71
+aircraft_missions.spacecraft_registry.expected_lifetime_years@primary,[],,0.7
+farm_operations.field_inventory.acres@primary,[],,0.69
+aircraft_missions.launch_operations.rocket_type@primary,[],,0.7
+farm_operations.harvest_records.harvest_id@primary,[],,0.7
+farm_operations.field_inventory.expected_harvest@primary,[],,0.71
+farm_operations.harvest_records.field_id@primary,[],,0.68
+livestock_management.animal_herd.current_pasture@primary,[],,0.71
+livestock_management.feeding_schedules.feed_type@primary,[],,0.7
+livestock_management.feeding_schedules.feeding_method@primary,[],,0.69
+agricultural_inventory.equipment_registry.is_functional@primary,[],,0.7
+agricultural_inventory.chemical_storage.quantity_gallons@primary,[],,0.71
+agricultural_inventory.equipment_registry.model_number@primary,[],,0.7
+celestial_catalog.star_systems.discovered_by@primary,[],,0.71
+agricultural_inventory.equipment_registry.current_value@primary,[],,0.7
+observation_logs.telescope_sessions.end_time@primary,[],,0.71
+observation_logs.image_archive.image_id@primary,[],,0.67
+observation_logs.image_archive.target_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.71
+celestial_catalog.star_systems.discovery_year@primary,[],,0.71
+vehicle_sales.dealer_inventory.is_sold@primary,[],,0.69
+celestial_catalog.exoplanets.discovery_year@primary,[],,0.7
+vehicle_sales.customer_leads.lead_source@primary,[],,0.69
+celestial_catalog.moon_catalog.moon_id@primary,[],,0.69
+service_department.parts_inventory.part_name@primary,[],,0.69
+celestial_catalog.moon_catalog.diameter_km@primary,[],,0.71
+service_department.parts_inventory.reorder_point@primary,[],,0.71
+medical_research.patient_records.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Unique ID used to identify a natural person within a medical database""}]",1.88
+vehicle_sales.dealer_inventory.vehicle_id@primary,[],,0.69
+medical_research.genetic_samples.sample_id@primary,[],,0.68
+vehicle_sales.dealer_inventory.vin@primary,[],,0.69
+ecology.species_catalog.genus@primary,[],,0.7
+service_department.service_tickets.actual_cost@primary,[],,0.7
+service_department.service_tickets.warranty_work@primary,[],,0.7
+ecology.fauna_records.habitat@primary,[],,0.71
+ecology.fauna_records.migration_pattern@primary,[],,0.69
+medical_research.patient_records.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.22
+medical_research.genetic_samples.researcher_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.69
+genetics_research.gene_sequences.gene_symbol@primary,[],,0.68
+genetics_research.genetic_variants.alternate_allele@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Genetic data""}]",1.66
+ecology.ecosystem_surveys.species_name@primary,[],,0.69
+publishing_catalog.book_titles.author_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Last name of a natural person""}]",1.7
+ecology.ecosystem_surveys.survey_date@primary,[],,0.68
+genetics_research.genetic_variants.research_study_id@primary,[],,0.69
+publishing_catalog.book_titles.book_id@primary,[],,0.68
+library_management.catalog_entries.author@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.22
+publishing_catalog.sales_records.royalty_amount@primary,[],,0.69
+library_management.loan_transactions.checkout_date@primary,[],,0.69
+element_properties.periodic_table.element_id@primary,[],,0.7
+library_management.borrower_accounts.borrower_id@primary,[],,0.68
+element_properties.periodic_table.symbol@primary,[],,0.68
+element_properties.periodic_table.melting_point_celsius@primary,[],,0.69
+element_properties.periodic_table.element_name@primary,[],,0.69
+laboratory_operations.chemical_inventory.expiration_date@primary,[],,0.69
+laboratory_operations.chemical_inventory.chemical_name@primary,[],,0.7
+wallet_management.transaction_history.status@primary,[],,0.68
+wallet_management.wallet_addresses.crypto_currency@primary,[],,0.69
+exchange_operations.order_book.order_status@primary,[],,0.68
+wallet_management.wallet_addresses.balance@primary,[],,0.7
+exchange_operations.user_accounts_crypto.withdrawal_enabled@primary,[],,0.69
+wallet_management.wallet_addresses.is_active@primary,[],,0.76
+k12_schools.student_enrollment.home_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - physical address""}]",1.74
+wallet_management.transaction_history.wallet_id@primary,[],,0.68
+wallet_management.transaction_history.timestamp@primary,[],,0.69
+aircraft_missions.spacecraft_registry.craft_id@primary,[],,0.69
+educational_resources.technology_assets.serial_number@primary,[],,0.7
+wallet_management.transaction_history.confirmations@primary,[],,0.69
+aircraft_missions.spacecraft_registry.craft_name@primary,[],,0.7
+educational_resources.technology_assets.warranty_expiry@primary,[],,0.69
+exchange_operations.trading_pairs.volume_24h@primary,[],,0.69
+exchange_operations.trading_pairs.change_24h@primary,[],,0.71
+aircraft_missions.launch_operations.payload_name@primary,[],,0.7
+aircraft_missions.launch_operations.mission_success@primary,[],,0.73
+infrastructure.transmission_lines.line_name@primary,[],,0.69
+exchange_operations.order_book.price@primary,[],,0.71
+infrastructure.transmission_lines.is_operational@primary,[],,0.68
+exchange_operations.order_book.created_time@primary,[],,0.69
+aviation_fleet.airplane_inventory.next_inspection_due@primary,[],,0.71
+product_catalog.apparel_items.brand_name@primary,[],,0.69
+exchange_operations.user_accounts_crypto.deposit_enabled@primary,[],,0.68
+aviation_fleet.flight_plans.destination_airport@primary,[],,0.68
+product_catalog.apparel_items.category@primary,[],,0.68
+aviation_fleet.pilot_certifications.license_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""license_number is a direct identifier that can be used to identify a natural person (pilot) in conjunction with other data.""}]",2.17
+k12_schools.student_enrollment.student_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Unique ID used to identify a specific natural person (student) within the dataset.""}]",1.96
+product_catalog.designer_profiles.brand_name@primary,[],,0.68
+k12_schools.grade_records.percent_score@primary,[],,0.7
+farm_operations.field_inventory.field_id@primary,[],,0.68
+tutoring_services.student_tutors.student_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.72
+farm_operations.field_inventory.planting_date@primary,[],,0.69
+investment_accounts.client_portfolios.account_opened_date@primary,[],,0.68
+tutoring_services.student_tutors.subject@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column 'subject' in a 'student_tutors' table likely contains information related to the identity or specific academic profile of an identifiable natural person (student or tutor) within the context of the service.""}]",2.82
+farm_operations.field_inventory.is_organic@primary,[],,0.69
+investment_accounts.client_portfolios.current_balance@primary,[],,0.7
+investment_accounts.trade_execution.trade_id@primary,[],,0.68
+tutoring_services.session_logs.student_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - Unique ID used to link to an identifiable natural person within the tutoring services system""}]",1.97
+farm_operations.harvest_records.moisture_percent@primary,[],,0.73
+corporate_accounting.accounts_payable.due_date@primary,[],,0.68
+tutoring_services.session_logs.tutor_id@primary,[],,0.69
+livestock_management.animal_herd.animal_id@primary,[],,0.7
+regulatory_reporting.sec_filings.form_type@primary,[],,0.69
+educational_resources.textbook_inventory.grade_level@primary,[],,0.7
+livestock_management.animal_herd.breed@primary,[],,0.71
+regulatory_reporting.audit_records.record_id@primary,[],,0.7
+livestock_management.animal_herd.vaccinations_current@primary,[],,0.72
+agricultural_inventory.equipment_registry.manufacturer@primary,[],,0.69
+agricultural_inventory.equipment_registry.purchase_price@primary,[],,0.69
+restaurant_operations.employee_schedule.employee_id@primary,[],,0.71
+agricultural_inventory.chemical_storage.chemical_id@primary,[],,0.7
+restaurant_operations.employee_schedule.hourly_rate@primary,[],,0.69
+utility_accounts.consumption_records.total_charge@primary,[],,0.7
+agricultural_inventory.chemical_storage.chemical_name@primary,[],,0.7
+agricultural_inventory.chemical_storage.storage_location@primary,[],,0.7
+infrastructure.substation_monitoring.is_online@primary,[],,0.71
+nutrition_database.food_nutrients.calories@primary,[],,0.7
+product_catalog.apparel_items.color_options@primary,[],,0.7
+fashion_sales.customer_measurements.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.73
+player_profiles.player_accounts.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - date of birth can be used to identify a natural person""}]",2.03
+fashion_sales.customer_measurements.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.22
+celestial_catalog.star_systems.system_id@primary,[],,0.7
+player_profiles.player_accounts.account_status@primary,[],,0.68
+investment_accounts.client_portfolios.portfolio_id@primary,[],,0.7
+celestial_catalog.star_systems.system_name@primary,[],,0.72
+investment_accounts.client_portfolios.risk_tolerance@primary,[],,0.69
+celestial_catalog.star_systems.declination@primary,[],,0.71
+player_profiles.player_stats.player_id@primary,[],,0.69
+investment_accounts.trade_execution.security_name@primary,[],,0.7
+celestial_catalog.exoplanets.host_star@primary,[],,0.69
+player_profiles.player_stats.hours_played@primary,[],,0.7
+investment_accounts.dividend_payments.total_amount@primary,[],,0.68
+observation_logs.telescope_sessions.session_id@primary,[],,0.69
+game_development.game_titles.developer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.2
+observation_logs.telescope_sessions.start_time@primary,[],,0.71
+game_development.game_titles.peak_players@primary,[],,0.69
+corporate_accounting.general_ledger.transaction_date@primary,[],,0.7
+observation_logs.telescope_sessions.target_object@primary,[],,0.7
+game_development.patch_notes.patch_id@primary,[],,0.69
+observation_logs.image_archive.session_id@primary,[],,0.7
+esports_operations.tournament_records.game_title@primary,[],,0.7
+observation_logs.image_archive.exposure_seconds@primary,[],,0.69
+food_distribution.supplier_inventory.contact_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.75
+observation_logs.image_archive.file_size_mb@primary,[],,0.69
+citizen_registry.civil_registry.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.22
+food_distribution.supplier_inventory.product_category@primary,[],,0.7
+observation_logs.image_archive.is_calibrated@primary,[],,0.68
+citizen_registry.civil_registry.ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Social Security Number (SSN)""}]",1.72
+food_distribution.quality_inspections.inspection_id@primary,[],,0.69
+vehicle_sales.dealer_inventory.make@primary,[],,0.69
+citizen_registry.civil_registry.home_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - physical address""}]",1.76
+vehicle_sales.dealer_inventory.model@primary,[],,0.68
+citizen_registry.civil_registry.voter_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Unique identification number used to identify a natural person within a registry""}]",2.04
+vehicle_sales.dealer_inventory.year@primary,[],,0.68
+vehicle_sales.dealer_inventory.mileage@primary,[],,0.7
+citizen_registry.property_tax_records.payment_status@primary,[],,0.72
+player_profiles.player_stats.stats_id@primary,[],,0.74
+vehicle_sales.customer_leads.salesperson_id@primary,[],,0.7
+player_profiles.achievement_records.achievement_id@primary,[],,0.68
+public_safety.incident_reports.incident_date@primary,[],,0.68
+public_safety.vehicle_registrations.owner_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Last name can be used to identify a natural person""}]",1.96
+service_department.service_tickets.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.73
+public_safety.vehicle_registrations.plate_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier: A vehicle plate number can be linked to a natural person through registration databases, making the individual identifiable.""}]",2.09
+service_department.service_tickets.mileage@primary,[],,0.69
+game_development.bug_tracking.reporter_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.23
+service_department.parts_inventory.vehicle_model_fit@primary,[],,0.7
+service_department.parts_inventory.list_price@primary,[],,0.71
+municipal_services.service_requests.citizen_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.53
+game_development.patch_notes.release_date@primary,[],,0.69
+esports_operations.tournament_records.tournament_id@primary,[],,0.69
+medical_research.patient_records.primary_diagnosis@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special categories of personal data (health data)""}]",1.84
+esports_operations.tournament_records.format@primary,[],,0.68
+patient_records.patient_master.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Unique ID used to identify a natural person within a healthcare context""}]",1.87
+medical_research.genetic_samples.collection_date@primary,[],,0.7
+patient_records.patient_master.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - date of birth can be used to identify a natural person""}]",1.97
+medical_research.genetic_samples.institution@primary,[],,0.69
+patient_records.medical_history.treating_physician_id@primary,[],,0.68
+citizen_registry.property_tax_records.tax_rate@primary,[],,0.69
+medical_research.genetic_samples.storage_location@primary,[],,0.68
+patient_records.medical_history.prescribed_medications@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special categories of personal data (Health data)""}]",2.0
+citizen_registry.property_tax_records.annual_tax@primary,[],,0.7
+medical_research.genetic_samples.consent_obtained@primary,[],,0.7
+patient_records.medical_history.lab_results_summary@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special categories of personal data (Health data)""}]",1.84
+public_safety.incident_reports.incident_id@primary,[],,0.69
+ecology.species_catalog.species_id@primary,[],,0.68
+patient_records.billing_records.payment_status@primary,[],,0.69
+public_safety.incident_reports.incident_type@primary,[],,0.74
+ecology.ecosystem_surveys.population_estimate@primary,[],,0.68
+ecology.fauna_records.animal_id@primary,[],,0.67
+public_safety.vehicle_registrations.owner_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.69
+ecology.fauna_records.scientific_name@primary,[],,0.69
+medical_services.appointment_schedule.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - Unique ID linked to a natural person's health records""}]",1.84
+medical_services.appointment_schedule.appointment_type@primary,[],,0.68
+municipal_services.service_requests.citizen_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.57
+medical_services.prescription_records.dosage@primary,[],,0.72
+municipal_services.service_requests.status@primary,[],,0.73
+genetics_research.gene_sequences.gene_name@primary,[],,0.7
+medical_services.prescription_records.quantity@primary,[],,0.68
+genetics_research.gene_sequences.end_position@primary,[],,0.68
+medical_services.lab_test_results.test_code@primary,[],,0.71
+municipal_services.business_licenses.business_name@primary,[],,0.69
+medical_services.lab_test_results.reference_range@primary,[],,0.68
+genetics_research.genetic_variants.variant_id@primary,[],,0.69
+municipal_services.building_permits.applicant_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.56
+genetics_research.genetic_variants.position@primary,[],,0.68
+hospital_operations.staff_schedule.employee_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name""}]",1.54
+municipal_services.building_permits.permit_type@primary,[],,0.68
+genetics_research.genetic_variants.population_frequency@primary,[],,0.71
+hospital_operations.staff_schedule.is_supervisor@primary,[],,0.68
+hospital_operations.room_availability.current_patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 4 - Indirect identifier (Patient ID can be used to identify a natural person in conjunction with other data)""}]",2.17
+patient_records.patient_master.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.56
+patient_records.patient_master.primary_insurance_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Health data (Insurance identifiers are linked to health status and medical records)""}]",2.27
+life_insurance.policy_contracts.insured_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name (Last Name)""}]",2.0
+publishing_catalog.book_titles.author_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name (First Name)""}]",1.66
+life_insurance.policy_contracts.insured_dob@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - Date of birth""}]",2.05
+publishing_catalog.book_titles.isbn@primary,[],,1.0
+life_insurance.policy_contracts.relationship@primary,[],,0.72
+publishing_catalog.book_titles.publisher@primary,[],,0.73
+life_insurance.policy_contracts.issue_date@primary,[],,0.72
+medical_services.appointment_schedule.appointment_date@primary,[],,0.73
+publishing_catalog.book_titles.is_bestseller@primary,[],,0.7
+life_insurance.policy_contracts.expiration_date@primary,[],,0.69
+medical_services.lab_test_results.unit@primary,[],,0.74
+life_insurance.policy_contracts.agent_id@primary,[],,0.74
+medical_services.lab_test_results.results_reported_date@primary,[],,0.81
+publishing_catalog.sales_records.sale_id@primary,[],,0.71
+auto_insurance.vehicle_policies.year@primary,[],,0.74
+insurance_claims.claims_submissions.provider_id@primary,[],,0.71
+publishing_catalog.sales_records.book_id@primary,[],,0.7
+auto_insurance.vehicle_policies.deductible@primary,[],,0.75
+insurance_claims.claims_submissions.diagnosis_codes@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special categories of personal data (health data)""}]",1.87
+publishing_catalog.sales_records.retailer@primary,[],,0.7
+insurance_claims.claims_submissions.procedure_codes@primary,[],,0.68
+library_management.catalog_entries.title@primary,[],,0.71
+insurance_claims.claims_submissions.paid_amount@primary,[],,0.68
+insurance_claims.policy_holders.policy_id@primary,[],,0.69
+client_cases.client_matter.case_type@primary,[],,0.69
+insurance_claims.policy_holders.holder_dob@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - Date of birth can be used to identify a natural person""}]",2.01
+insurance_claims.policy_holders.premium_amount@primary,[],,0.7
+client_cases.legal_documents.version_number@primary,[],,0.69
+hospital_operations.staff_schedule.employee_id@primary,[],,0.69
+element_properties.periodic_table.period@primary,[],,0.7
+hospital_operations.staff_schedule.department@primary,[],,0.68
+court_records.judgment_entries.prevailing_party@primary,[],,0.7
+hospital_operations.staff_schedule.role@primary,[],,0.68
+compliance_tracking.ethics_complaints.subject@primary,[],,0.7
+element_properties.compound_database.formula@primary,[],,0.69
+shipping_operations.route_optimization.distance_miles@primary,[],,0.69
+supply_chain_management.vendor_contracts.start_date@primary,[],,0.68
+life_insurance.claims_history.claim_filed_date@primary,[],,0.69
+supply_chain_management.delivery_schedules.delivery_status@primary,[],,0.69
+life_insurance.claims_history.status@primary,[],,0.7
+laboratory_operations.chemical_inventory.cas_number@primary,[],,0.69
+production_floor.assembly_lines.status@primary,[],,0.69
+auto_insurance.vehicle_policies.model@primary,[],,0.69
+laboratory_operations.chemical_inventory.storage_location@primary,[],,0.7
+wallet_management.wallet_addresses.wallet_address@primary,[],,0.7
+property_insurance.home_policies.coverage_limit@primary,[],,0.7
+quality_control.inspection_records.inspection_date@primary,[],,0.7
+property_insurance.home_policies.annual_premium@primary,[],,0.69
+wallet_management.transaction_history.amount@primary,[],,0.71
+supply_chain.warehouse_inventory.warehouse_id@primary,[],,0.69
+property_insurance.home_policies.policy_end@primary,[],,0.69
+exchange_operations.trading_pairs.high_24h@primary,[],,0.7
+supply_chain.warehouse_inventory.product_sku@primary,[],,0.7
+exchange_operations.trading_pairs.last_updated@primary,[],,0.68
+film_production.movie_catalog.runtime_minutes@primary,[],,0.69
+client_cases.client_matter.matter_id@primary,[],,0.71
+film_production.crew_staff.crew_id@primary,[],,0.7
+client_cases.client_matter.attorney_id@primary,[],,0.69
+client_cases.billing_entries.attorney_id@primary,[],,0.69
+exchange_operations.order_book.side@primary,[],,0.69
+cinema_operations.screen_schedule.show_date@primary,[],,0.7
+client_cases.billing_entries.hours_worked@primary,[],,0.7
+cinema_operations.ticket_sales.ticket_id@primary,[],,0.71
+client_cases.billing_entries.hourly_rate@primary,[],,0.72
+exchange_operations.user_accounts_crypto.kyc_level@primary,[],,0.72
+cinema_operations.ticket_sales.email_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.76
+exchange_operations.user_accounts_crypto.trading_enabled@primary,[],,0.68
+court_records.hearing_schedule.attorney_present@primary,[],,0.68
+artist_catalog.album_releases.release_date@primary,[],,0.69
+k12_schools.student_enrollment.school_name@primary,[],,0.7
+royalties.songwriting_credits.publisher_name@primary,[],,0.69
+shipping_operations.shipment_tracking.carrier@primary,[],,0.71
+shipping_operations.warehouse_locations.city@primary,[],,0.69
+live_performances.concert_schedule.ticket_price_min@primary,[],,0.71
+shipping_operations.warehouse_locations.manager_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.79
+k12_schools.grade_records.student_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""student_id is a unique identifier that can be used to identify a natural person (student) within the context of the database.""}]",2.23
+live_performances.venue_master.venue_name@primary,[],,0.8
+live_performances.venue_master.address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - physical address""}]",1.57
+shipping_operations.route_optimization.start_location@primary,[],,0.7
+k12_schools.class_schedule.student_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""student_id is a unique identifier that can be used to identify a natural person (student) within the k12_schools database.""}]",2.26
+veterinary_clinic.appointment_schedule.appointment_id@primary,[],,0.68
+supply_chain_management.vendor_contracts.contract_id@primary,[],,0.69
+veterinary_clinic.appointment_schedule.pet_id@primary,[],,0.68
+tutoring_services.student_tutors.record_id@primary,[],,0.68
+tutoring_services.student_tutors.session_count@primary,[],,0.69
+prescription_management.prescriptions.refills_remaining@primary,[],,0.69
+tutoring_services.session_logs.session_id@primary,[],,0.72
+quality_control.inspection_records.inspection_id@primary,[],,0.69
+property_listings.residential_listings.property_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - physical address""}]",1.71
+educational_resources.textbook_inventory.copies_available@primary,[],,0.72
+agent_directory.agent_profiles.brokerage_name@primary,[],,0.69
+supply_chain.warehouse_inventory.last_received_date@primary,[],,0.7
+agent_directory.transaction_history.agent_id@primary,[],,0.69
+educational_resources.technology_assets.purchase_date@primary,[],,0.7
+educational_resources.course_materials.material_id@primary,[],,0.68
+film_production.movie_catalog.director@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name of a natural person (Director)""}]",1.72
+educational_resources.course_materials.course_id@primary,[],,0.68
+customer_analytics.purchase_history.register_number@primary,[],,0.68
+film_production.movie_catalog.budget_millions@primary,[],,0.7
+educational_resources.course_materials.title@primary,[],,0.69
+customer_analytics.returns_exchanges.processed_by@primary,[],,0.68
+educational_resources.course_materials.file_path@primary,[],,0.71
+inventory_management.product_master.product_id@primary,[],,0.68
+educational_resources.course_materials.is_required@primary,[],,0.69
+inventory_management.product_master.brand_name@primary,[],,0.69
+cinema_operations.screen_schedule.showtime_id@primary,[],,0.7
+utility_accounts.customer_accounts.account_type@primary,[],,0.7
+utility_accounts.customer_accounts.account_open_date@primary,[],,0.69
+store_operations.employee_shifts.shift_date@primary,[],,0.69
+cinema_operations.ticket_sales.seat_number@primary,[],,0.71
+store_operations.employee_shifts.shift_start@primary,[],,0.69
+artist_catalog.artists.real_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.2
+utility_accounts.consumption_records.reading_id@primary,[],,0.68
+artist_catalog.artists.genre@primary,[],,0.69
+artist_catalog.album_releases.album_title@primary,[],,0.69
+user_profiles.account_holder.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - date of birth can be used to identify a natural person in combination with other data""}]",2.19
+royalties.royalty_payments.status@primary,[],,0.69
+user_profiles.account_holder.account_created@primary,[],,0.69
+live_performances.venue_master.seating_capacity@primary,[],,0.73
+infrastructure.transmission_lines.line_id@primary,[],,0.69
+advertising_platform.advertisers.company_name@primary,[],,0.68
+live_performances.tour_dates.total_revenue@primary,[],,0.7
+product_catalog.apparel_items.retail_price@primary,[],,0.69
+professional_teams.player_roster.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name (last_name)""}]",1.66
+product_catalog.apparel_items.season@primary,[],,0.68
+professional_teams.player_roster.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - date of birth can be used to identify a natural person in combination with other data""}]",2.17
+pet_owners.owner_registration.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.56
+product_catalog.apparel_items.is_active@primary,[],,0.69
+sports_betting.betting_lines.line_id@primary,[],,0.7
+pet_owners.pet_records.microchip_id@primary,[],,0.69
+sports_betting.wager_records.wager_id@primary,[],,0.7
+pet_owners.pet_records.spayed_neutered@primary,[],,0.69
+product_catalog.designer_profiles.designer_id@primary,[],,0.68
+fashion_sales.customer_measurements.customer_id@primary,[],,0.7
+user_accounts.system_permissions.resource_type@primary,[],,0.69
+veterinary_clinic.appointment_schedule.status@primary,[],,0.68
+fashion_sales.customer_measurements.hip_inches@primary,[],,0.7
+user_accounts.system_permissions.granted_by@primary,[],,0.69
+user_accounts.system_permissions.is_revoked@primary,[],,0.69
+fashion_sales.order_history.order_id@primary,[],,0.68
+network_infrastructure.devices.warranty_expiry@primary,[],,0.68
+prescription_management.prescriptions.patient_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.55
+fashion_sales.order_history.unit_price@primary,[],,0.69
+network_infrastructure.devices.is_production@primary,[],,0.68
+prescription_management.prescriptions.patient_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.55
+fashion_sales.order_history.total_amount@primary,[],,0.7
+prescription_management.patient_allergies.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name""}]",1.55
+network_infrastructure.dns_records.record_type@primary,[],,0.68
+inventory_management.medication_inventory.form@primary,[],,0.7
+network_infrastructure.dns_records.created_date@primary,[],,0.71
+inventory_management.medication_inventory.is_controlled@primary,[],,0.68
+investment_accounts.client_portfolios.client_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name""}]",1.69
+investment_accounts.client_portfolios.advisor_id@primary,[],,0.68
+software_licensing.software_licenses.license_id@primary,[],,0.68
+investment_accounts.trade_execution.total_amount@primary,[],,0.71
+software_licensing.software_licenses.seats_total@primary,[],,0.7
+investment_accounts.trade_execution.trader_id@primary,[],,0.68
+software_licensing.software_licenses.seats_used@primary,[],,0.7
+software_licensing.software_licenses.purchase_date@primary,[],,0.69
+agent_directory.agent_profiles.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.22
+corporate_accounting.general_ledger.debit_amount@primary,[],,0.68
+software_licensing.installations.installed_version@primary,[],,0.69
+agent_directory.agent_profiles.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.72
+corporate_accounting.general_ledger.posted_by@primary,[],,0.68
+helpdesk_tickets.ticket_records.priority@primary,[],,0.68
+agent_directory.transaction_history.sale_date@primary,[],,0.69
+corporate_accounting.general_ledger.project_code@primary,[],,0.7
+helpdesk_tickets.ticket_records.subject@primary,[],,0.67
+property_management.tenant_records.tenant_id@primary,[],,0.67
+development_teams.developer_profiles.years_experience@primary,[],,0.69
+property_management.tenant_records.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.69
+corporate_accounting.accounts_payable.invoice_id@primary,[],,0.67
+property_management.tenant_records.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.2
+corporate_accounting.accounts_payable.vendor_name@primary,[],,0.68
+fleet_management.vehicle_inventory.assigned_driver_id@primary,[],,0.69
+property_management.tenant_records.lease_start@primary,[],,0.72
+corporate_accounting.accounts_payable.amount_paid@primary,[],,0.69
+public_transit.ridership_data.route_id@primary,[],,0.69
+property_management.tenant_records.lease_end@primary,[],,0.7
+corporate_accounting.accounts_payable.payment_method@primary,[],,0.7
+customer_bookings.reservation_records.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.56
+property_management.tenant_records.balance_due@primary,[],,0.72
+customer_bookings.reservation_records.destination@primary,[],,0.69
+customer_analytics.shopper_profiles.loyalty_tier@primary,[],,0.7
+customer_analytics.purchase_history.tax_amount@primary,[],,0.68
+airline_operations.flight_schedule.flight_id@primary,[],,0.72
+customer_analytics.purchase_history.discount_applied@primary,[],,0.69
+regulatory_reporting.sec_filings.ticker_symbol@primary,[],,0.69
+airline_operations.flight_schedule.destination_airport@primary,[],,0.7
+customer_analytics.purchase_history.items_count@primary,[],,0.69
+airline_operations.flight_schedule.scheduled_arrival@primary,[],,0.7
+regulatory_reporting.audit_records.user_id@primary,[],,0.69
+airline_operations.crew_assignments.role@primary,[],,0.68
+customer_analytics.returns_exchanges.original_transaction_id@primary,[],,0.7
+restaurant_operations.menu_items.description@primary,[],,0.7
+hotel_operations.room_inventory.room_id@primary,[],,0.69
+customer_analytics.returns_exchanges.refund_method@primary,[],,0.7
+restaurant_operations.menu_items.prep_time_minutes@primary,[],,0.71
+hotel_operations.guest_checkin.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.71
+inventory_management.product_master.retail_price@primary,[],,0.69
+restaurant_operations.menu_items.is_vegetarian@primary,[],,0.68
+student_enrollment.student_master.home_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - home address can identify a natural person""}]",1.89
+inventory_management.product_master.is_hazmat@primary,[],,0.74
+inventory_management.stock_levels.warehouse_id@primary,[],,0.69
+restaurant_operations.employee_schedule.employee_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name""}]",1.55
+student_enrollment.transcript_records.credits@primary,[],,0.7
+inventory_management.stock_levels.quantity_available@primary,[],,0.69
+restaurant_operations.employee_schedule.shift_start@primary,[],,0.7
+academic_operations.course_catalog.department_code@primary,[],,0.7
+restaurant_operations.daily_sales.server_id@primary,[],,0.69
+store_operations.terminal_transactions.transaction_id@primary,[],,0.68
+restaurant_operations.daily_sales.table_number@primary,[],,0.69
+academic_operations.building_rooms.capacity@primary,[],,0.7
+store_operations.terminal_transactions.tax@primary,[],,0.72
+academic_operations.degree_programs.program_id@primary,[],,0.69
+store_operations.terminal_transactions.total@primary,[],,0.69
+food_distribution.quality_inspections.supplier_id@primary,[],,0.69
+user_profiles.account_holder.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.6
+user_profiles.account_holder.bio@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The 'bio' column may contain indirect identifiers such as occupation, political opinions, or ethnic origin, which constitute personal data under GDPR.""}]",2.21
+nutrition_database.food_nutrients.carbohydrates_grams@primary,[],,0.7
+nutrition_database.diet_plans.plan_id@primary,[],,0.7
+nutrition_database.diet_plans.protein_grams@primary,[],,0.72
+advertising_platform.campaign_records.daily_budget@primary,[],,0.7
+nutrition_database.diet_plans.is_vegan@primary,[],,0.7
+professional_teams.player_roster.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.71
+player_profiles.player_accounts.registration_date@primary,[],,0.68
+professional_teams.game_schedule.game_id@primary,[],,0.68
+player_profiles.player_accounts.lifetime_spend@primary,[],,0.69
+player_profiles.player_stats.game_title@primary,[],,0.72
+user_accounts.employee_directory.department@primary,[],,0.69
+player_profiles.player_stats.games_lost@primary,[],,0.69
+player_profiles.player_stats.current_level@primary,[],,0.68
+user_accounts.system_permissions.resource_name@primary,[],,0.69
+user_accounts.system_permissions.access_level@primary,[],,0.68
+player_profiles.achievement_records.player_id@primary,[],,0.68
+player_profiles.achievement_records.unlocked_date@primary,[],,0.68
+network_infrastructure.devices.os_version@primary,[],,0.69
+network_infrastructure.devices.last_patch_date@primary,[],,0.69
+game_development.game_titles.release_date@primary,[],,0.7
+network_infrastructure.dns_records.ttl@primary,[],,0.68
+game_development.game_titles.content_rating@primary,[],,0.7
+software_licensing.installations.install_date@primary,[],,0.68
+helpdesk_tickets.ticket_records.ticket_id@primary,[],,0.69
+game_development.bug_tracking.bug_id@primary,[],,0.68
+helpdesk_tickets.ticket_records.created_date@primary,[],,0.69
+game_development.patch_notes.patch_version@primary,[],,0.69
+esports_operations.tournament_records.winning_team@primary,[],,0.69
+esports_operations.player_contracts.is_active@primary,[],,0.69
+customer_accounts.subscriber_profiles.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - date of birth can be used to identify a natural person in combination with other data""}]",2.13
+customer_accounts.billing_history.invoice_id@primary,[],,0.69
+customer_accounts.billing_history.total_amount@primary,[],,0.69
+citizen_registry.civil_registry.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.19
+network_monitoring.tower_sites.site_id@primary,[],,0.68
+network_monitoring.tower_sites.site_name@primary,[],,0.69
+citizen_registry.property_tax_records.parcel_id@primary,[],,0.68
+network_monitoring.tower_sites.longitude@primary,[],,0.68
+citizen_registry.property_tax_records.owner_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name""}]",1.7
+citizen_registry.property_tax_records.owner_ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Social Security Number (SSN)""}]",1.9
+fleet_management.driver_records.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.69
+citizen_registry.property_tax_records.property_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Physical address""}]",1.75
+fleet_management.driver_records.license_class@primary,[],,0.68
+fleet_management.driver_records.hire_date@primary,[],,0.69
+customer_bookings.reservation_records.travel_date@primary,[],,0.69
+public_safety.incident_reports.reporting_officer_id@primary,[],,0.7
+airline_operations.crew_assignments.assignment_id@primary,[],,0.7
+public_safety.incident_reports.suspect_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name""}]",1.71
+hotel_operations.room_inventory.room_type@primary,[],,0.71
+public_safety.incident_reports.description@primary,[],,0.69
+public_safety.vehicle_registrations.ssn_last_four@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Partial Social Security Number (ssn_last_four) is a direct identifier that can be used to identify a natural person when combined with other data.""}]",2.55
+student_enrollment.transcript_records.transcript_id@primary,[],,0.69
+student_enrollment.transcript_records.year@primary,[],,0.69
+municipal_services.service_requests.request_id@primary,[],,0.69
+student_enrollment.financial_aid.award_id@primary,[],,0.7
+municipal_services.business_licenses.owner_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name""}]",1.69
+student_enrollment.financial_aid.student_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""student_id is a unique identifier that can be used to identify a natural person (student) within the context of the student_enrollment database.""}]",2.31
+municipal_services.business_licenses.issue_date@primary,[],,0.69
+patient_records.patient_master.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.55
+patient_records.patient_master.allergies@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special categories of personal data (Health data)""}]",2.03
+patient_records.medical_history.treatment_plan@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special categories of personal data (Health data)""}]",2.0
+academic_operations.course_catalog.credits@primary,[],,0.7
+patient_records.medical_history.hospital_name@primary,[],,0.7
+academic_operations.degree_programs.is_accredited@primary,[],,0.7
+patient_records.billing_records.procedure_description@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Health data (contains information regarding medical procedures/health status)""}]",1.96
+patient_records.billing_records.billed_amount@primary,[],,0.71
+academic_operations.library_inventory.isbn@primary,[],,0.69
+medical_services.appointment_schedule.department@primary,[],,0.68
+academic_operations.library_inventory.call_number@primary,[],,0.69
+medical_services.appointment_schedule.room_number@primary,[],,0.68
+medical_services.appointment_schedule.status@primary,[],,0.7
+medical_services.appointment_schedule.check_in_time@primary,[],,0.7
+medical_services.prescription_records.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - Unique ID linked to health/medical records (GDPR Article 4/9)""}]",2.0
+medical_services.prescription_records.prescribing_physician_id@primary,[],,0.68
+medical_services.lab_test_results.test_id@primary,[],,0.68
+medical_services.lab_test_results.ordered_by@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column 'ordered_by' in a 'lab_test_results' table likely contains names or identifiers of healthcare professionals or patients, which can be linked to identifiable natural persons in the context of medical processing.""}]",2.73
+insurance_claims.claims_submissions.status@primary,[],,0.69
+insurance_claims.policy_holders.termination_date@primary,[],,0.68
+hospital_operations.equipment_inventory.equipment_id@primary,[],,0.69
+hospital_operations.room_availability.building@primary,[],,0.72
+life_insurance.policy_contracts.policy_type@primary,[],,0.68
+life_insurance.claims_history.claim_id@primary,[],,0.69
+life_insurance.claims_history.incident_date@primary,[],,0.69
+life_insurance.claims_history.claim_amount@primary,[],,0.71
+life_insurance.claims_history.investigator_id@primary,[],,0.7
+life_insurance.claims_history.decision_date@primary,[],,0.72
+auto_insurance.vehicle_policies.policy_id@primary,[],,0.7
+auto_insurance.vehicle_policies.status@primary,[],,0.72
+auto_insurance.accident_reports.other_party_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.74
+auto_insurance.accident_reports.injury_description@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special categories of personal data (Health data)""}]",1.87
+property_insurance.home_policies.owner_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.71
+property_insurance.home_policies.owner_ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Social Security Number (SSN)""}]",1.86
+property_insurance.home_policies.deductible@primary,[],,0.71
+client_cases.client_matter.case_status@primary,[],,0.68
+client_cases.legal_documents.author_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.7
+client_cases.legal_documents.file_path@primary,[],,0.68
+client_cases.billing_entries.invoice_id@primary,[],,0.69
+client_cases.billing_entries.description@primary,[],,0.7
+client_cases.billing_entries.status@primary,[],,0.69
+court_records.hearing_schedule.hearing_id@primary,[],,0.69
+court_records.hearing_schedule.hearing_type@primary,[],,0.71
+court_records.judgment_entries.judgment_date@primary,[],,0.7
+compliance_tracking.regulatory_filings.filing_type@primary,[],,0.71
+compliance_tracking.regulatory_filings.status@primary,[],,0.71
+compliance_tracking.regulatory_filings.reviewer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.71
+compliance_tracking.ethics_complaints.reporter_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.73
+shipping_operations.shipment_tracking.shipment_id@primary,[],,0.69
+shipping_operations.shipment_tracking.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.21
+shipping_operations.warehouse_locations.capacity_sqft@primary,[],,0.7
+shipping_operations.route_optimization.route_id@primary,[],,0.7
+shipping_operations.route_optimization.end_location@primary,[],,0.69
+shipping_operations.route_optimization.estimated_time_minutes@primary,[],,0.73
+supply_chain_management.vendor_contracts.contact_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.2
+supply_chain_management.vendor_contracts.contact_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.73
+supply_chain_management.vendor_contracts.end_date@primary,[],,0.71
+supply_chain_management.inventory_transfers.from_warehouse_id@primary,[],,0.73
+supply_chain_management.inventory_transfers.product_sku@primary,[],,0.69
+supply_chain_management.inventory_transfers.transfer_date@primary,[],,0.7
+production_floor.assembly_lines.shift_schedule@primary,[],,0.72
+production_floor.assembly_lines.hourly_capacity@primary,[],,0.69
+supply_chain.purchase_orders.po_id@primary,[],,0.71
+film_production.cast_members.cast_id@primary,[],,0.71
+film_production.cast_members.movie_id@primary,[],,0.71
+film_production.cast_members.actor_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.55
+film_production.crew_staff.movie_id@primary,[],,0.71
+cinema_operations.ticket_sales.seat_row@primary,[],,0.69
+artist_catalog.artists.artist_id@primary,[],,0.71
+artist_catalog.artists.real_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Last name is a direct identifier for a natural person""}]",1.81
+artist_catalog.artists.is_active@primary,[],,0.68
+artist_catalog.album_releases.label@primary,[],,0.68
+artist_catalog.track_listings.album_id@primary,[],,0.7
+artist_catalog.track_listings.writer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.24
+artist_catalog.track_listings.is_single@primary,[],,0.68
+royalties.royalty_payments.royalty_period@primary,[],,0.7
+royalties.royalty_payments.streams@primary,[],,0.7
+royalties.royalty_payments.payment_date@primary,[],,0.69
+royalties.songwriting_credits.writer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.74
+royalties.songwriting_credits.ownership_percentage@primary,[],,0.74
+live_performances.concert_schedule.artist_id@primary,[],,0.75
+live_performances.concert_schedule.tickets_sold@primary,[],,0.7
+live_performances.venue_master.venue_id@primary,[],,0.7
+live_performances.venue_master.city@primary,[],,0.71
+live_performances.venue_master.contact_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.72
+live_performances.venue_master.contact_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.77
+live_performances.tour_dates.artist_id@primary,[],,0.71
+live_performances.tour_dates.start_date@primary,[],,0.7
+pet_owners.owner_registration.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.71
+pet_owners.owner_registration.license_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Driver's license number is a unique identifier that can be used to identify a natural person.""}]",2.22
+pet_owners.pet_records.species@primary,[],,0.72
+pet_owners.pet_records.breed@primary,[],,0.7
+veterinary_clinic.medical_history.pet_id@primary,[],,0.71
+veterinary_clinic.medical_history.total_charge@primary,[],,0.74
+prescription_management.prescriptions.dosage@primary,[],,0.69
+inventory_management.medication_inventory.drug_id@primary,[],,0.7
+inventory_management.medication_inventory.strength@primary,[],,0.7
+property_listings.residential_listings.state@primary,[],,0.7
+property_listings.commercial_listings.property_name@primary,[],,0.7
+property_listings.commercial_listings.address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - address""}]",1.23
+agent_directory.agent_profiles.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.2
+agent_directory.transaction_history.property_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - physical address""}]",1.75
+property_management.tenant_records.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.25
+property_management.maintenance_requests.issue_type@primary,[],,0.71
+property_management.maintenance_requests.description@primary,[],,0.74
+property_management.maintenance_requests.priority@primary,[],,0.71
+customer_analytics.shopper_profiles.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.57
+customer_analytics.shopper_profiles.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.7
+customer_analytics.shopper_profiles.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.55
+customer_analytics.shopper_profiles.state@primary,[],,0.68
+customer_analytics.purchase_history.customer_id@primary,[],,0.7
+customer_analytics.returns_exchanges.customer_id@primary,[],,0.68
+customer_analytics.returns_exchanges.original_amount@primary,[],,0.7
+customer_analytics.returns_exchanges.refund_amount@primary,[],,0.7
+inventory_management.product_master.product_name@primary,[],,0.7
+inventory_management.purchase_orders.po_number@primary,[],,0.68
+inventory_management.purchase_orders.supplier_id@primary,[],,0.68
+inventory_management.purchase_orders.order_date@primary,[],,0.71
+inventory_management.purchase_orders.expected_delivery@primary,[],,0.7
+inventory_management.purchase_orders.status@primary,[],,0.7
+inventory_management.purchase_orders.total_cost@primary,[],,0.71
+store_operations.store_locations.city@primary,[],,0.7
+store_operations.store_locations.manager_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.7
+store_operations.store_locations.opening_date@primary,[],,0.71
+store_operations.store_locations.square_footage@primary,[],,0.69
+user_profiles.account_holder.username@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - username can be used to identify or single out a natural person within a system.""}]",1.98
+user_profiles.follower_connections.followed_date@primary,[],,0.7
+content_posts.posts.post_id@primary,[],,0.7
+content_posts.posts.likes_count@primary,[],,0.68
+advertising_platform.advertisers.advertiser_id@primary,[],,0.69
+advertising_platform.advertisers.contact_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.73
+advertising_platform.advertisers.credit_limit@primary,[],,0.7
+advertising_platform.campaign_records.campaign_id@primary,[],,0.68
+advertising_platform.campaign_records.campaign_name@primary,[],,0.7
+advertising_platform.campaign_records.impressions@primary,[],,0.69
+professional_teams.game_schedule.home_team@primary,[],,0.69
+professional_teams.game_schedule.sport_type@primary,[],,0.72
+sports_betting.betting_lines.game_id@primary,[],,0.7
+sports_betting.betting_lines.line_value@primary,[],,0.71
+sports_betting.wager_records.customer_id@primary,[],,0.73
+sports_betting.wager_records.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.24
+sports_betting.wager_records.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.74
+user_accounts.employee_directory.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.56
+user_accounts.employee_directory.email_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.58
+user_accounts.employee_directory.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.6
+user_accounts.system_permissions.expiration_date@primary,[],,0.71
+user_accounts.password_history.user_id@primary,[],,0.69
+network_infrastructure.devices.ip_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""IP address is explicitly listed as a direct identifier under the provided PII definition.""}]",2.05
+network_infrastructure.devices.serial_number@primary,[],,0.7
+network_infrastructure.dns_records.zone_name@primary,[],,0.7
+network_infrastructure.dns_records.modified_date@primary,[],,0.69
+software_licensing.software_licenses.software_name@primary,[],,0.71
+software_licensing.software_licenses.annual_cost@primary,[],,0.7
+software_licensing.installations.install_id@primary,[],,0.69
+software_licensing.installations.device_id@primary,[],,0.68
+helpdesk_tickets.ticket_records.status@primary,[],,0.7
+development_teams.developer_profiles.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.74
+development_teams.developer_profiles.team_name@primary,[],,0.71
+development_teams.project_assignments.developer_id@primary,[],,0.69
+development_teams.project_assignments.role_on_project@primary,[],,0.7
+development_teams.project_assignments.estimated_hours@primary,[],,0.7
+development_teams.project_assignments.actual_hours@primary,[],,0.7
+customer_accounts.subscriber_profiles.subscriber_id@primary,[],,0.69
+customer_accounts.subscriber_profiles.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.72
+customer_accounts.billing_history.billing_period@primary,[],,0.7
+customer_accounts.billing_history.amount_paid@primary,[],,0.7
+network_monitoring.tower_sites.tower_height_ft@primary,[],,0.7
+network_monitoring.signal_readings.signal_strength_dbm@primary,[],,0.74
+network_monitoring.signal_readings.connected_users@primary,[],,0.69
+network_monitoring.signal_readings.latency_ms@primary,[],,0.7
+fleet_management.vehicle_inventory.vehicle_type@primary,[],,0.69
+fleet_management.vehicle_inventory.status@primary,[],,0.69
+fleet_management.driver_records.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.28
+public_transit.transit_routes.end_stop@primary,[],,0.7
+customer_bookings.reservation_records.booking_id@primary,[],,0.72
+customer_bookings.reservation_records.email_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.72
+customer_bookings.reservation_records.booking_date@primary,[],,0.69
+airline_operations.flight_schedule.available_seats@primary,[],,0.71
+hotel_operations.guest_checkin.guest_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.71
+hotel_operations.guest_checkin.checkout_date@primary,[],,0.69
+student_enrollment.student_master.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.55
+student_enrollment.student_master.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - date of birth can be used to identify a natural person in combination with other data""}]",2.18
+student_enrollment.student_master.ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Social Security Number (SSN)""}]",1.69
+student_enrollment.student_master.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.27
+student_enrollment.transcript_records.course_id@primary,[],,0.68
+student_enrollment.transcript_records.course_name@primary,[],,0.71
+student_enrollment.financial_aid.state_award@primary,[],,0.71
+student_enrollment.financial_aid.institutional_award@primary,[],,0.71
+student_enrollment.financial_aid.disbursement_date@primary,[],,0.71
+faculty_hr.faculty_directory.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.73
+faculty_hr.payroll_records.pay_period@primary,[],,0.71
+faculty_hr.payroll_records.summer_salary@primary,[],,0.71
+academic_operations.degree_programs.degree_type@primary,[],,0.7
+academic_operations.degree_programs.department@primary,[],,0.72
+academic_operations.library_inventory.subject_area@primary,[],,0.7
+aircraft_missions.spacecraft_registry.operator_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.21
+aircraft_missions.spacecraft_registry.mission_objectives@primary,[],,0.72
+aircraft_missions.launch_operations.launch_id@primary,[],,0.72
+aviation_fleet.airplane_inventory.model_name@primary,[],,0.68
+aviation_fleet.flight_plans.flight_id@primary,[],,0.7
+aviation_fleet.flight_plans.origin_airport@primary,[],,0.69
+aviation_fleet.flight_plans.scheduled_departure@primary,[],,0.7
+aviation_fleet.flight_plans.fuel_needed_lbs@primary,[],,0.7
+aviation_fleet.pilot_certifications.medical_expiry@primary,[],,0.69
+aviation_fleet.pilot_certifications.total_flight_hours@primary,[],,0.75
+farm_operations.field_inventory.irrigation_type@primary,[],,0.7
+farm_operations.harvest_records.total_revenue@primary,[],,0.7
+livestock_management.animal_herd.birth_date@primary,[],,0.69
+livestock_management.feeding_schedules.animal_id@primary,[],,0.72
+livestock_management.feeding_schedules.quantity_lbs@primary,[],,0.71
+livestock_management.feeding_schedules.feeding_time@primary,[],,0.7
+agricultural_inventory.equipment_registry.equipment_type@primary,[],,0.7
+agricultural_inventory.equipment_registry.year_purchased@primary,[],,0.72
+agricultural_inventory.chemical_storage.requires_special_handling@primary,[],,0.7
+celestial_catalog.star_systems.galaxy@primary,[],,0.69
+celestial_catalog.star_systems.distance_light_years@primary,[],,0.71
+celestial_catalog.star_systems.number_of_planets@primary,[],,0.71
+celestial_catalog.exoplanets.planet_id@primary,[],,0.72
+celestial_catalog.exoplanets.planet_name@primary,[],,0.69
+celestial_catalog.exoplanets.is_habitable@primary,[],,0.7
+celestial_catalog.moon_catalog.planet_id@primary,[],,0.73
+observation_logs.telescope_sessions.observation_date@primary,[],,0.7
+observation_logs.telescope_sessions.weather_conditions@primary,[],,0.7
+observation_logs.image_archive.filter_used@primary,[],,0.7
+vehicle_sales.customer_leads.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.27
+vehicle_sales.customer_leads.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.75
+vehicle_sales.customer_leads.trade_in_vin@primary,[],,0.7
+service_department.service_tickets.ticket_id@primary,[],,0.71
+service_department.service_tickets.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.24
+service_department.parts_inventory.part_id@primary,[],,0.72
+service_department.parts_inventory.quantity_on_hand@primary,[],,0.72
+service_department.parts_inventory.supplier_name@primary,[],,0.7
+medical_research.patient_records.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.71
+medical_research.patient_records.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.57
+medical_research.genetic_samples.source_organism@primary,[],,0.71
+ecology.species_catalog.scientific_name@primary,[],,0.7
+ecology.species_catalog.family@primary,[],,0.73
+ecology.species_catalog.is_endangered@primary,[],,0.72
+ecology.ecosystem_surveys.park_id@primary,[],,0.7
+ecology.ecosystem_surveys.observer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.72
+ecology.ecosystem_surveys.habitat_type@primary,[],,0.71
+ecology.fauna_records.class@primary,[],,0.7
+ecology.fauna_records.avg_lifespan_years@primary,[],,0.71
+ecology.fauna_records.is_endangered@primary,[],,0.72
+genetics_research.gene_sequences.chromosome@primary,[],,0.69
+genetics_research.gene_sequences.start_position@primary,[],,0.7
+genetics_research.gene_sequences.function_description@primary,[],,0.73
+genetics_research.gene_sequences.related_diseases@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special categories of personal data (Health data)""}]",1.88
+genetics_research.genetic_variants.gene_id@primary,[],,0.69
+publishing_catalog.sales_records.sale_date@primary,[],,0.72
+publishing_catalog.sales_records.units_sold@primary,[],,0.69
+library_management.catalog_entries.isbn@primary,[],,0.7
+library_management.catalog_entries.call_number@primary,[],,0.71
+library_management.catalog_entries.total_copies@primary,[],,0.69
+library_management.borrower_accounts.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.74
+library_management.loan_transactions.loan_id@primary,[],,0.68
+library_management.loan_transactions.late_days@primary,[],,0.69
+element_properties.compound_database.compound_id@primary,[],,0.71
+element_properties.compound_database.state_at_room_temp@primary,[],,0.76
+laboratory_operations.chemical_inventory.purity_percent@primary,[],,0.72
+wallet_management.wallet_addresses.created_date@primary,[],,0.69
+wallet_management.transaction_history.tx_hash@primary,[],,0.69
+wallet_management.transaction_history.direction@primary,[],,0.7
+wallet_management.transaction_history.counterparty_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Physical address""}]",1.76
+exchange_operations.trading_pairs.pair_id@primary,[],,0.7
+exchange_operations.trading_pairs.base_currency@primary,[],,0.72
+exchange_operations.order_book.quantity@primary,[],,0.69
+exchange_operations.user_accounts_crypto.user_id@primary,[],,0.72
+k12_schools.student_enrollment.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.22
+k12_schools.student_enrollment.guardian_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Email address""}]",1.77
+k12_schools.class_schedule.schedule_id@primary,[],,0.69
+k12_schools.class_schedule.course_name@primary,[],,0.7
+tutoring_services.student_tutors.student_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.21
+tutoring_services.student_tutors.tutor_id@primary,[],,0.71
+tutoring_services.student_tutors.status@primary,[],,0.7
+tutoring_services.session_logs.session_date@primary,[],,0.7
+educational_resources.textbook_inventory.book_id@primary,[],,0.7
+educational_resources.textbook_inventory.author@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name of a natural person""}]",1.37
+educational_resources.textbook_inventory.isbn@primary,[],,0.7
+educational_resources.textbook_inventory.subject@primary,[],,0.7
+educational_resources.textbook_inventory.copies_owned@primary,[],,0.72
+educational_resources.technology_assets.assigned_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.25
+utility_accounts.customer_accounts.service_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - physical address""}]",1.74
+utility_accounts.consumption_records.meter_read_date@primary,[],,0.7
+infrastructure.power_plants.plant_type@primary,[],,0.7
+infrastructure.power_plants.capacity_mw@primary,[],,0.7
+infrastructure.substation_monitoring.substation_name@primary,[],,0.7
+infrastructure.substation_monitoring.load_percent@primary,[],,0.7
+product_catalog.designer_profiles.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.25
+fashion_sales.customer_measurements.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.23
+fashion_sales.order_history.customer_id@primary,[],,0.69
+fashion_sales.order_history.color@primary,[],,0.71
+investment_accounts.client_portfolios.account_type@primary,[],,0.69
+investment_accounts.trade_execution.portfolio_id@primary,[],,0.7
+investment_accounts.trade_execution.security_symbol@primary,[],,0.7
+investment_accounts.trade_execution.transaction_type@primary,[],,0.7
+investment_accounts.trade_execution.quantity@primary,[],,0.7
+investment_accounts.trade_execution.price_per_share@primary,[],,0.73
+investment_accounts.trade_execution.execution_venue@primary,[],,0.69
+investment_accounts.dividend_payments.reinvestment_flag@primary,[],,0.71
+corporate_accounting.general_ledger.account_name@primary,[],,0.69
+corporate_accounting.general_ledger.credit_amount@primary,[],,0.69
+corporate_accounting.general_ledger.journal_entry_id@primary,[],,0.7
+corporate_accounting.general_ledger.approval_status@primary,[],,0.7
+corporate_accounting.accounts_payable.invoice_amount@primary,[],,0.7
+regulatory_reporting.sec_filings.filing_id@primary,[],,0.7
+regulatory_reporting.sec_filings.company_name@primary,[],,0.69
+regulatory_reporting.sec_filings.fiscal_year@primary,[],,0.68
+regulatory_reporting.sec_filings.filing_date@primary,[],,0.71
+regulatory_reporting.sec_filings.filed_by_user@primary,[],,0.69
+regulatory_reporting.audit_records.audit_id@primary,[],,0.69
+regulatory_reporting.audit_records.action_type@primary,[],,0.7
+regulatory_reporting.audit_records.ip_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""IP address is explicitly listed as a direct identifier under the provided PII definition.""}]",2.05
+restaurant_operations.menu_items.allergens@primary,[],,0.73
+restaurant_operations.employee_schedule.schedule_id@primary,[],,0.7
+restaurant_operations.employee_schedule.role@primary,[],,0.69
+restaurant_operations.employee_schedule.shift_date@primary,[],,0.7
+restaurant_operations.employee_schedule.shift_end@primary,[],,0.71
+restaurant_operations.daily_sales.transaction_date@primary,[],,0.69
+restaurant_operations.daily_sales.unit_price@primary,[],,0.68
+food_distribution.supplier_inventory.contact_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.71
+food_distribution.supplier_inventory.lead_time_days@primary,[],,0.7
+nutrition_database.food_nutrients.food_id@primary,[],,0.7
+nutrition_database.food_nutrients.fat_grams@primary,[],,0.71
+nutrition_database.food_nutrients.sugar_grams@primary,[],,0.7
+nutrition_database.diet_plans.plan_name@primary,[],,0.69
+nutrition_database.diet_plans.carbs_grams@primary,[],,0.69
+nutrition_database.diet_plans.is_keto@primary,[],,0.7
+player_profiles.player_accounts.username@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Username can be used as an indirect identifier to single out a natural person within a dataset.""}]",1.96
+player_profiles.player_accounts.email_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.61
+player_profiles.player_stats.games_won@primary,[],,0.7
+player_profiles.player_stats.achievement_count@primary,[],,0.71
+player_profiles.achievement_records.game_title@primary,[],,0.71
+player_profiles.achievement_records.points_value@primary,[],,0.7
+player_profiles.achievement_records.rarity_percent@primary,[],,0.7
+game_development.game_titles.game_id@primary,[],,0.69
+game_development.game_titles.game_title@primary,[],,0.7
+game_development.game_titles.genre@primary,[],,0.71
+game_development.game_titles.platforms@primary,[],,0.69
+game_development.bug_tracking.assigned_developer@primary,[],,0.7
+game_development.patch_notes.game_id@primary,[],,0.69
+game_development.patch_notes.fixes@primary,[],,0.68
+esports_operations.tournament_records.tournament_name@primary,[],,0.71
+esports_operations.tournament_records.start_date@primary,[],,0.71
+esports_operations.tournament_records.prize_pool@primary,[],,0.72
+esports_operations.player_contracts.contract_id@primary,[],,0.7
+esports_operations.player_contracts.start_date@primary,[],,0.74
+esports_operations.player_contracts.agent_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.72
+citizen_registry.civil_registry.state@primary,[],,0.7
+citizen_registry.civil_registry.zip_code@primary,[],,0.69
+citizen_registry.civil_registry.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.61
+citizen_registry.property_tax_records.due_date@primary,[],,0.71
+public_safety.vehicle_registrations.registration_id@primary,[],,0.69
+public_safety.vehicle_registrations.model@primary,[],,0.69
+public_safety.vehicle_registrations.expiration_date@primary,[],,0.71
+municipal_services.service_requests.citizen_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Government-issued identification number (citizen_id) used to identify a natural person.""}]",2.2
+municipal_services.service_requests.service_type@primary,[],,0.7
+municipal_services.service_requests.location@primary,[],,0.7
+municipal_services.service_requests.description@primary,[],,0.69
+municipal_services.service_requests.priority@primary,[],,0.71
+municipal_services.business_licenses.license_id@primary,[],,0.7
+municipal_services.business_licenses.is_active@primary,[],,0.68
+municipal_services.building_permits.permit_id@primary,[],,0.71
+municipal_services.building_permits.applicant_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: name""}]",1.71
+municipal_services.building_permits.estimated_cost@primary,[],,0.71
+municipal_services.building_permits.application_date@primary,[],,0.68
+municipal_services.building_permits.approval_date@primary,[],,0.69
+patient_records.patient_master.home_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - physical address""}]",1.75
+patient_records.patient_master.emergency_contact_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name of an identifiable natural person""}]",1.87
+patient_records.medical_history.record_id@primary,[],,0.7
+patient_records.medical_history.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - Unique ID used to link to a natural person's medical records""}]",1.91
+patient_records.billing_records.procedure_code@primary,[],,0.72
+medical_services.prescription_records.medication_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Special categories of personal data (Health data)""}]",1.84
+medical_services.prescription_records.pharmacy_id@primary,[],,0.7
+medical_services.prescription_records.date_prescribed@primary,[],,0.71
+medical_services.prescription_records.expiration_date@primary,[],,0.72
+medical_services.lab_test_results.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - Unique ID linked to health/medical records (GDPR Article 4/9)""}]",2.03
+medical_services.lab_test_results.test_type@primary,[],,0.71
+medical_services.lab_test_results.is_abnormal@primary,[],,0.72
+insurance_claims.claims_submissions.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - Unique ID used to link to a natural person's health records""}]",1.96
+insurance_claims.claims_submissions.submission_date@primary,[],,0.71
+insurance_claims.claims_submissions.patient_copay@primary,[],,0.72
+insurance_claims.claims_submissions.denial_reason@primary,[],,0.7
+insurance_claims.policy_holders.holder_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.59
+insurance_claims.policy_holders.holder_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name (Last Name)""}]",1.68
+insurance_claims.policy_holders.holder_ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Social Security Number (SSN)""}]",1.89
+insurance_claims.policy_holders.group_number@primary,[],,0.7
+insurance_claims.policy_holders.deductible_remaining@primary,[],,0.69
+hospital_operations.staff_schedule.shift_id@primary,[],,0.7
+hospital_operations.equipment_inventory.status@primary,[],,0.7
+hospital_operations.room_availability.room_id@primary,[],,0.71
+hospital_operations.room_availability.room_type@primary,[],,0.71
+hospital_operations.room_availability.floor@primary,[],,0.7
+hospital_operations.room_availability.is_occupied@primary,[],,0.71
+life_insurance.policy_contracts.policy_number@primary,[],,0.7
+life_insurance.policy_contracts.insured_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.74
+life_insurance.policy_contracts.coverage_amount@primary,[],,0.7
+life_insurance.claims_history.policy_number@primary,[],,0.71
+life_insurance.claims_history.claimant_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.73
+auto_insurance.vehicle_policies.customer_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.61
+auto_insurance.vehicle_policies.coverage_type@primary,[],,0.69
+auto_insurance.vehicle_policies.effective_date@primary,[],,0.69
+auto_insurance.accident_reports.report_id@primary,[],,0.7
+auto_insurance.accident_reports.policy_id@primary,[],,0.71
+auto_insurance.accident_reports.police_report_number@primary,[],,0.7
+property_insurance.home_policies.policy_id@primary,[],,0.7
+property_insurance.home_policies.property_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - physical address""}]",1.75
+property_insurance.home_policies.property_value@primary,[],,0.7
+property_insurance.home_policies.home_features@primary,[],,0.69
+client_cases.client_matter.jurisdiction@primary,[],,0.72
+client_cases.client_matter.case_description@primary,[],,0.7
+client_cases.legal_documents.matter_id@primary,[],,0.69
+client_cases.billing_entries.total_amount@primary,[],,0.69
+court_records.hearing_schedule.case_number@primary,[],,0.71
+court_records.hearing_schedule.court_name@primary,[],,0.69
+court_records.hearing_schedule.scheduled_date@primary,[],,0.69
+compliance_tracking.regulatory_filings.entity_name@primary,[],,0.69
+compliance_tracking.ethics_complaints.description@primary,[],,0.72
+shipping_operations.shipment_tracking.order_number@primary,[],,0.69
+shipping_operations.shipment_tracking.customer_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - physical address""}]",1.6
+shipping_operations.shipment_tracking.status@primary,[],,0.7
+shipping_operations.shipment_tracking.ship_date@primary,[],,0.72
+shipping_operations.warehouse_locations.address@primary,[],,0.69
+supply_chain_management.vendor_contracts.contact_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.61
+supply_chain_management.inventory_transfers.status@primary,[],,0.73
+supply_chain_management.delivery_schedules.shipment_id@primary,[],,0.7
+supply_chain_management.delivery_schedules.delivery_date@primary,[],,0.71
+supply_chain_management.delivery_schedules.time_slot@primary,[],,0.71
+supply_chain_management.delivery_schedules.driver_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.58
+production_floor.assembly_lines.line_id@primary,[],,0.71
+production_floor.assembly_lines.line_name@primary,[],,0.71
+production_floor.assembly_lines.location@primary,[],,0.7
+production_floor.employee_shifts.employee_id@primary,[],,0.68
+production_floor.employee_shifts.line_id@primary,[],,0.7
+quality_control.inspection_records.quantity_inspected@primary,[],,0.69
+quality_control.inspection_records.quantity_failed@primary,[],,0.69
+quality_control.inspection_records.defect_types@primary,[],,0.71
+quality_control.inspection_records.result@primary,[],,0.72
+quality_control.equipment_maintenance.equipment_id@primary,[],,0.69
+quality_control.equipment_maintenance.equipment_name@primary,[],,0.71
+quality_control.equipment_maintenance.serial_number@primary,[],,0.7
+quality_control.equipment_maintenance.maintenance_cost@primary,[],,0.7
+supply_chain.purchase_orders.status@primary,[],,0.69
+supply_chain.warehouse_inventory.quantity_reserved@primary,[],,0.73
+film_production.cast_members.role_name@primary,[],,0.69
+film_production.cast_members.salary@primary,[],,0.72
+film_production.crew_staff.role@primary,[],,0.7
+cinema_operations.screen_schedule.show_time@primary,[],,0.71
+cinema_operations.screen_schedule.ticket_price@primary,[],,0.72
+cinema_operations.ticket_sales.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.23
+cinema_operations.ticket_sales.amount_paid@primary,[],,0.7
+artist_catalog.album_releases.genre@primary,[],,0.72
+royalties.royalty_payments.payment_id@primary,[],,0.7
+royalties.royalty_payments.rate_per_stream@primary,[],,0.69
+royalties.royalty_payments.agency_fee@primary,[],,0.69
+royalties.royalty_payments.net_payment@primary,[],,0.71
+royalties.songwriting_credits.credit_id@primary,[],,0.68
+live_performances.concert_schedule.venue_name@primary,[],,0.69
+live_performances.concert_schedule.capacity@primary,[],,0.7
+live_performances.tour_dates.tour_name@primary,[],,0.7
+live_performances.tour_dates.end_date@primary,[],,0.7
+pet_owners.owner_registration.address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - address""}]",1.75
+pet_owners.pet_records.pet_name@primary,[],,0.71
+veterinary_clinic.appointment_schedule.owner_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.61
+veterinary_clinic.appointment_schedule.doctor_name@primary,[],,0.72
+veterinary_clinic.medical_history.record_id@primary,[],,0.71
+veterinary_clinic.medical_history.treatment@primary,[],,0.69
+prescription_management.prescriptions.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - date of birth""}]",1.79
+prescription_management.prescriptions.medication_name@primary,[],,0.72
+prescription_management.prescriptions.ndc_code@primary,[],,0.69
+prescription_management.prescriptions.date_written@primary,[],,0.69
+property_listings.commercial_listings.square_feet@primary,[],,0.69
+property_listings.commercial_listings.is_available@primary,[],,0.69
+agent_directory.transaction_history.commission_amount@primary,[],,0.72
+property_management.tenant_records.unit_number@primary,[],,0.79
+property_management.maintenance_requests.request_id@primary,[],,0.7
+property_management.maintenance_requests.unit_number@primary,[],,0.7
+property_management.maintenance_requests.status@primary,[],,0.73
+customer_analytics.shopper_profiles.customer_id@primary,[],,0.69
+customer_analytics.shopper_profiles.loyalty_points@primary,[],,0.71
+customer_analytics.shopper_profiles.signup_date@primary,[],,0.69
+customer_analytics.shopper_profiles.total_lifetime_value@primary,[],,0.7
+customer_analytics.shopper_profiles.preferred_store_id@primary,[],,0.7
+customer_analytics.purchase_history.cashier_id@primary,[],,0.7
+customer_analytics.returns_exchanges.return_id@primary,[],,0.69
+inventory_management.product_master.upc_code@primary,[],,0.7
+inventory_management.product_master.category@primary,[],,0.7
+inventory_management.stock_levels.stock_id@primary,[],,0.69
+inventory_management.stock_levels.quantity_on_hand@primary,[],,0.71
+inventory_management.stock_levels.quantity_reserved@primary,[],,0.68
+inventory_management.stock_levels.last_sale_date@primary,[],,0.69
+store_operations.store_locations.store_name@primary,[],,0.72
+store_operations.store_locations.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.76
+store_operations.employee_shifts.employee_id@primary,[],,0.7
+store_operations.employee_shifts.employee_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - name""}]",1.74
+store_operations.employee_shifts.shift_end@primary,[],,0.72
+store_operations.terminal_transactions.subtotal@primary,[],,0.69
+store_operations.terminal_transactions.tender_type@primary,[],,0.7
+user_profiles.account_holder.user_id@primary,[],,0.7
+user_profiles.account_holder.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - email address""}]",1.57
+user_profiles.account_holder.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.23
+user_profiles.account_holder.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.57
+user_profiles.follower_connections.connection_id@primary,[],,0.69
+user_profiles.follower_connections.user_id@primary,[],,0.71
+content_posts.posts.user_id@primary,[],,0.7
+content_posts.posts.post_type@primary,[],,0.69
+advertising_platform.campaign_records.start_date@primary,[],,0.74
+advertising_platform.campaign_records.clicks@primary,[],,0.71
+professional_teams.player_roster.status@primary,[],,0.7
+professional_teams.game_schedule.game_date@primary,[],,0.73
+professional_teams.game_schedule.tv_network@primary,[],,0.7
+sports_betting.betting_lines.payout_odds@primary,[],,0.74
+user_accounts.employee_directory.manager_id@primary,[],,0.7
+user_accounts.employee_directory.ad_username@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Username is an indirect identifier that can be used to identify a natural person within a specific system or context.""}]",2.06
+user_accounts.employee_directory.is_active@primary,[],,0.69
+user_accounts.system_permissions.permission_id@primary,[],,0.69
+user_accounts.password_history.record_id@primary,[],,0.68
+user_accounts.password_history.password_hash@primary,[],,0.73
+user_accounts.password_history.created_date@primary,[],,0.7
+network_infrastructure.devices.device_id@primary,[],,0.7
+network_infrastructure.devices.device_name@primary,[],,0.69
+network_infrastructure.devices.mac_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""MAC addresses are considered online identifiers that can be used to identify a specific device and, by extension, a natural person through network activity tracking.""}]",2.27
+network_infrastructure.devices.model@primary,[],,0.69
+software_licensing.software_licenses.vendor@primary,[],,0.72
+software_licensing.installations.license_id@primary,[],,0.7
+software_licensing.installations.last_use_date@primary,[],,0.7
+helpdesk_tickets.ticket_records.resolved_date@primary,[],,0.72
+helpdesk_tickets.sla_metrics.response_due@primary,[],,0.72
+helpdesk_tickets.sla_metrics.resolution_due@primary,[],,0.72
+development_teams.developer_profiles.role@primary,[],,0.7
+development_teams.developer_profiles.hire_date@primary,[],,0.73
+development_teams.project_assignments.status@primary,[],,0.69
+customer_accounts.subscriber_profiles.plan_name@primary,[],,0.68
+customer_accounts.subscriber_profiles.monthly_rate@primary,[],,0.69
+customer_accounts.billing_history.status@primary,[],,0.69
+network_monitoring.tower_sites.latitude@primary,[],,0.7
+fleet_management.vehicle_inventory.year@primary,[],,0.72
+fleet_management.driver_records.driver_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Unique ID used to identify a natural person""}]",1.46
+public_transit.ridership_data.date@primary,[],,0.72
+customer_bookings.reservation_records.confirmation_number@primary,[],,0.7
+customer_bookings.passenger_details.passenger_id@primary,[],,0.73
+customer_bookings.passenger_details.booking_id@primary,[],,0.71
+customer_bookings.passenger_details.passport_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Passport number is a direct identifier used to uniquely identify a natural person.""}]",2.05
+airline_operations.flight_schedule.base_fare@primary,[],,0.73
+airline_operations.crew_assignments.duty_start@primary,[],,0.71
+hotel_operations.room_inventory.base_rate@primary,[],,0.72
+student_enrollment.student_master.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - Name""}]",1.57
+student_enrollment.student_master.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier - phone number""}]",1.25
+student_enrollment.student_master.gpa@primary,[],,0.72
+student_enrollment.transcript_records.semester@primary,[],,0.7
+student_enrollment.transcript_records.grade_points@primary,[],,0.71
+student_enrollment.financial_aid.award_year@primary,[],,0.7
+student_enrollment.financial_aid.award_type@primary,[],,0.7
+student_enrollment.financial_aid.federal_award@primary,[],,0.71
+student_enrollment.financial_aid.total_award@primary,[],,0.72
+faculty_hr.faculty_directory.faculty_id@primary,[],,0.71
+faculty_hr.faculty_directory.office_location@primary,[],,0.71
+faculty_hr.course_assignments.faculty_id@primary,[],,0.68
+faculty_hr.course_assignments.course_id@primary,[],,0.7
+faculty_hr.course_assignments.year@primary,[],,0.7
+faculty_hr.course_assignments.current_enrollment@primary,[],,0.7
+faculty_hr.course_assignments.delivery_format@primary,[],,0.7
+faculty_hr.payroll_records.faculty_id@primary,[],,0.71
+faculty_hr.payroll_records.benefits_deduction@primary,[],,0.72
+faculty_hr.payroll_records.net_pay@primary,[],,0.7
+academic_operations.course_catalog.course_title@primary,[],,0.71
+academic_operations.course_catalog.catalog_number@primary,[],,0.7
+academic_operations.course_catalog.prerequisites@primary,[],,0.7
+academic_operations.course_catalog.is_active@primary,[],,0.74
+academic_operations.building_rooms.room_id@primary,[],,0.69
+academic_operations.building_rooms.floor@primary,[],,0.7
+academic_operations.building_rooms.room_number@primary,[],,0.69
+academic_operations.building_rooms.has_whiteboard@primary,[],,0.71
+academic_operations.degree_programs.program_name@primary,[],,0.72
+academic_operations.library_inventory.total_copies@primary,[],,0.7

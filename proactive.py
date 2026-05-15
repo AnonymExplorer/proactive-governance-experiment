@@ -1,8 +1,12 @@
 import requests
 import json
+import re
+import logging
 
-def get_atlas_assets_by_type(asset_type, atlas_host, auth, limit=2000):
-    print(f"Fetching assets of type: {asset_type}...")
+def get_atlas_assets_by_type(asset_type, atlas_host, auth, limit=2000, logger=None):
+    if logger is None:
+        logger = logging.getLogger(__name__)
+    logger.info(f"Fetching assets of type: {asset_type}...")
     search_url = f"{atlas_host}/api/atlas/v2/search/basic"
     params = {
         "typeName": asset_type,
@@ -16,68 +20,97 @@ def get_atlas_assets_by_type(asset_type, atlas_host, auth, limit=2000):
         response.raise_for_status()
         return response.json().get('entities', [])
     except requests.exceptions.RequestException as e:
-        print(f"    ERROR fetching assets of type '{asset_type}': {e}")
+        logger.error(f"ERROR fetching assets of type '{asset_type}': {e}")
         return []
 
-def classify_asset_with_llm(asset, tags, client, llm_model):
-    asset_name = asset['displayText']
-    asset_type = asset['typeName']
 
-    system_prompt = "You are a data governance expert specializing in GDPR."
+def parse_json_response(content, logger):
+    """Parse LLM response and extract JSON. Returns (structured_response, error)."""
+    try:
+        return json.loads(content), None
+    except json.JSONDecodeError:
+        logger.debug(f"Initial JSON parsing failed. Attempting repair...")
+        match = re.search(r'\[.*\]', content, re.DOTALL)
+        if match:
+            try:
+                return json.loads(match.group(0)), None
+            except json.JSONDecodeError:
+                return None, f"JSON repair failed: '{match.group(0)}'"
+        return None, f"No JSON found in response: '{content}'"
+
+
+def classify_asset_with_llm(asset, tags, client, llm_model, reasoning_effort="none", logger=None):
+    """Single LLM classification attempt. Returns (tags, evidence) or raises exception."""
+    if logger is None:
+        logger = logging.getLogger(__name__)
+    qualified_name = asset['attributes'].get('qualifiedName', '')
+    asset_type = asset.get('typeName', '')
+
+    # Parse qualifiedName: db.table.column@namespace
+    parts = qualified_name.split('.')
+    if len(parts) >= 2:
+        db = parts[0].split('@')[0]
+        table = parts[1]
+        column = parts[2].split('@')[0] if len(parts) > 2 else ''
+    else:
+        db, table, column = '', '', qualified_name
+
+    system_prompt = "You are a data governance expert specializing in GDPR and personal data classification. Your task is to identify sensitive data attributes (PII) in database columns. Classify ONLY if the column contains data that could identify a natural person. Respond ONLY with valid JSON - no explanations outside the JSON structure."
     user_prompt = f"""
-    Classify the following data asset.
-    For each sensitive classification you identify, you MUST provide the relevant GDPR article as evidence.
-    Your response MUST be a valid JSON list of objects, where each object has a "tag" and an "evidence" key.
-    Use tags from the following options: {tags}.
-    If no tags apply, respond with an empty list: [].
+    Classify the following database column for PII sensitivity.
 
-    Asset Metadata to Classify:
-    - Name: {asset_name}
+    COLUMN TO CLASSIFY:
+    - Column: {column}
+    - Table: {table}
+    - Database: {db}
     - Type: {asset_type}
-    - Description: {asset.get('description', 'N/A')}
+
+    PII DEFINITION:
+    Personal Data includes any information relating to an identified or identifiable natural person:
+    - Direct identifiers: name, SSN, email, phone, address, IP address
+    - Indirect identifiers: date of birth, gender, occupation
+    - Special categories: health, biometric, genetic, ethnic origin, political opinions
+
+    RESPONSE FORMAT:
+    Return a JSON array. Each object must have "tag" and "evidence" keys.
+    Example: [{{"tag": "PII", "evidence": "GDPR Article 9 - Health data"}}]
+    If no PII found, return: []
+
+    TAGS AVAILABLE: {tags}
+
+
+    IMPORTANT: Respond with ONLY valid JSON.
     """
 
-    try:
-        response = client.chat.completions.create(
-            model=llm_model,
-            messages=[
-                {"role": "system", "content": system_prompt},
-                {"role": "user", "content": user_prompt}
-            ],
-            temperature=0.1,
-            max_tokens=400,
-            tool_choice="none"
-        )
+    logger.debug(f"Classifying: {db}.{table}.{column}")
 
-        content = response.choices[0].message.content.strip()
-        structured_response = None
-            
-        try:
-            structured_response = json.loads(content)
-        except json.JSONDecodeError:
-            print(f"    -> Initial JSON parsing failed. Attempting to repair...")
-            match = re.search(r'\[.*\]', content, re.DOTALL)
-            if match:
-                repaired_json_str = match.group(0)
-                try:
-                    structured_response = json.loads(repaired_json_str)
-                    print(f"    -> JSON repair successful.")
+    response = client.chat.completions.create(
+        model=llm_model,
+        messages=[
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": user_prompt}
+        ],
+        temperature=0.1,
+        max_tokens=1024,
+        tool_choice="none",
+        reasoning_effort=reasoning_effort
+    )
 
-                except json.JSONDecodeError:
-                    print(f"    -> JSON repair failed. Invalid JSON: '{repaired_json_str}'")
-            else:
-                print(f"    -> Could not find a JSON list in the LLM response: '{content}'")
-        if structured_response is not None:
-            if structured_response:
-                tags_to_apply = [item['tag'] for item in structured_response if 'tag' in item and isinstance(item, dict)]
-                evidence_string = json.dumps(structured_response)
-                
-                return tags_to_apply, evidence_string
-            else:
-                return [], None
-    except Exception as e:
-        print(f"    -> An unexpected error occurred in the LLM call: {e}")
+    content = response.choices[0].message.content.strip()
+    logger.debug(f"LLM raw response: {content}")
+
+    structured_response, error = parse_json_response(content, logger)
+    if error:
+        logger.error(error)
+        raise ValueError(error)
+
+    if structured_response:
+        tags_to_apply = [item['tag'] for item in structured_response if 'tag' in item and isinstance(item, dict)]
+        evidence_string = json.dumps(structured_response)
+        return tags_to_apply, evidence_string
+    else:
         return [], None
+
 
 def apply_tags_to_atlas(asset_guid, tags, atlas_host, auth):
     for tag in tags:

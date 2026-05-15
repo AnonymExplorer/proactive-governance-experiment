@@ -1,0 +1,1777 @@
+asset_name,tags,evidence,processing_time_sec
+aircraft_missions.launch_operations.contract_value@primary,[],,6.62
+aviation_fleet.airplane_inventory.airplane_id@primary,[],,5.97
+aviation_fleet.airplane_inventory.total_hours@primary,[],,6.0
+aviation_fleet.flight_plans.airplane_id@primary,[],,4.75
+aviation_fleet.flight_plans.copilot_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.92
+farm_operations.field_inventory.yield_estimate_bushels@primary,[],,5.38
+farm_operations.harvest_records.crop_type@primary,[],,6.56
+farm_operations.harvest_records.harvest_date@primary,[],,6.43
+farm_operations.harvest_records.quality_grade@primary,[],,5.25
+farm_operations.harvest_records.buyer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.91
+livestock_management.animal_herd.gender@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Gender is an indirect identifier of a natural person.""}]",8.73
+agricultural_inventory.equipment_registry.equipment_id@primary,[],,5.61
+agricultural_inventory.equipment_registry.equipment_name@primary,[],,5.57
+celestial_catalog.exoplanets.discovery_method@primary,[],,4.78
+celestial_catalog.exoplanets.planet_radius_earth@primary,[],,4.55
+celestial_catalog.moon_catalog.moon_name@primary,[],,4.98
+celestial_catalog.moon_catalog.surface_temp_celsius@primary,[],,4.85
+vehicle_sales.dealer_inventory.color@primary,[],,5.41
+vehicle_sales.dealer_inventory.condition@primary,[],,6.65
+vehicle_sales.customer_leads.vehicle_interest@primary,[],,7.51
+vehicle_sales.customer_leads.preferred_contact_method@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column relates to customer leads and defines preferred contact methods, which often includes direct identifiers (like email addresses or phone numbers) or indirect identifiers linked to an identifiable natural person.""}]",12.75
+medical_research.patient_records.blood_type@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special category under GDPR)""}]",6.95
+medical_research.genetic_samples.quality_score@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The data is in the 'genetic_samples' table and relates to genetic information, which is classified as a special category of personal data under GDPR (Article 9).""}]",10.5
+ecology.species_catalog.average_lifespan_years@primary,[],,5.96
+ecology.fauna_records.common_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column 'common_name' contains a name, which is a direct identifier of a natural person.""}]",7.33
+genetics_research.gene_sequences.gene_id@primary,[],,10.22
+genetics_research.genetic_variants.variant_type@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains genetic variants, which falls under the category of special category data (genetic data) relating to an identified or identifiable natural person (health data).""}]",7.77
+genetics_research.genetic_variants.clinical_significance@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column relates to genetic variants and their clinical significance, which constitutes health and genetic data, falling under the category of Special Categories of Personal Data (GDPR Article 9).""}]",8.05
+publishing_catalog.sales_records.format@primary,[],,8.23
+library_management.loan_transactions.catalog_id@primary,[],,5.81
+library_management.loan_transactions.due_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date information linked to financial transactions can be used to identify an individual.""}]",11.06
+element_properties.periodic_table.category@primary,[],,5.36
+laboratory_operations.chemical_inventory.quantity_grams@primary,[],,4.93
+wallet_management.wallet_addresses.wallet_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The wallet_id is a unique identifier within a wallet management system and can serve as an indirect identifier linking to personal financial data of an identifiable natural person.""}]",10.0
+wallet_management.transaction_history.fees_paid@primary,[],,5.91
+exchange_operations.trading_pairs.quote_currency@primary,[],,4.47
+exchange_operations.user_accounts_crypto.username@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Username functions as an identifier linking to a specific user account.""}]",11.73
+k12_schools.student_enrollment.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier (Date of Birth)""}]",7.39
+k12_schools.student_enrollment.grade_level@primary,[],,7.9
+k12_schools.grade_records.grade_letter@primary,[],,7.47
+k12_schools.class_schedule.period_number@primary,[],,7.14
+tutoring_services.student_tutors.student_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""student_id is a unique identifier that can be used to identify or link to a specific natural person (student).""}]",9.46
+tutoring_services.session_logs.duration_minutes@primary,[],,5.12
+educational_resources.textbook_inventory.title@primary,[],,4.26
+educational_resources.technology_assets.asset_type@primary,[],,5.17
+educational_resources.technology_assets.status@primary,[],,5.1
+educational_resources.course_materials.material_type@primary,[],,5.85
+infrastructure.power_plants.location@primary,[],,7.81
+infrastructure.power_plants.commission_date@primary,[],,6.15
+infrastructure.transmission_lines.destination_substation@primary,[],,6.02
+infrastructure.transmission_lines.length_km@primary,[],,4.51
+infrastructure.substation_monitoring.location@primary,[],,8.51
+fashion_sales.customer_measurements.waist_inches@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Physical measurements (waist_inches) can be used for identification and profiling, potentially falling under special categories like health or biometric data when linked to an individual.""}]",10.71
+fashion_sales.order_history.size@primary,[],,7.19
+investment_accounts.client_portfolios.client_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier (email address)""}]",6.95
+investment_accounts.client_portfolios.total_contributions@primary,[],,6.83
+investment_accounts.client_portfolios.total_withdrawals@primary,[],,6.78
+corporate_accounting.accounts_payable.status@primary,[],,6.05
+restaurant_operations.menu_items.category@primary,[],,6.21
+restaurant_operations.menu_items.base_cost@primary,[],,4.71
+restaurant_operations.menu_items.calories@primary,[],,4.89
+restaurant_operations.daily_sales.item_id@primary,[],,4.77
+restaurant_operations.daily_sales.total_amount@primary,[],,7.32
+food_distribution.supplier_inventory.supplier_id@primary,[],,6.18
+food_distribution.quality_inspections.inspector_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",5.75
+nutrition_database.food_nutrients.food_name@primary,[],,4.73
+nutrition_database.food_nutrients.serving_size@primary,[],,7.0
+nutrition_database.food_nutrients.protein_grams@primary,[],,5.26
+player_profiles.player_accounts.player_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column player_id is a unique identifier used to identify a natural person (a player), making it an identifier.""}]",12.63
+game_development.game_titles.publisher_name@primary,[],,5.05
+game_development.bug_tracking.description@primary,[],,10.98
+esports_operations.player_contracts.player_id@primary,[],,7.24
+citizen_registry.civil_registry.email_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an email address, which is a direct identifier for an identifiable natural person.""}]",6.55
+citizen_registry.civil_registry.is_active@primary,[],,6.84
+public_safety.incident_reports.report_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The report_number functions as an indirect identifier, linking an incident record to an identifiable event or potential natural person within the public safety context.""}]",10.26
+public_safety.incident_reports.location@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The location field can constitute personal data, specifically an address or precise geospatial data, which qualifies as an indirect identifier.""}]",11.17
+public_safety.vehicle_registrations.address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an address, which is a direct identifier under the definition of Personal Data (PII).""}]",6.48
+public_safety.vehicle_registrations.make@primary,[],,7.01
+municipal_services.building_permits.applicant_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a phone number, which is a direct identifier under GDPR.""}]",6.84
+patient_records.medical_history.notes@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR)""}]",7.48
+patient_records.billing_records.patient_responsibility@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The data is located in billing records within a patient record system, making it highly likely to be linked to an identifiable natural person.""}]",13.01
+medical_services.appointment_schedule.appointment_id@primary,[],,8.12
+medical_services.appointment_schedule.notes@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Contextual sensitivity: The column is part of an appointment schedule for medical services, implying the notes likely contain health data, which is a special category of personal data under GDPR (Article 9).""}]",9.77
+medical_services.prescription_records.prescription_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column is an identifier within a medical services context, linking directly to health records, which constitutes special category data (Health data).""}]",10.81
+medical_services.lab_test_results.result_value@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR Article 9)""}]",7.79
+insurance_claims.claims_submissions.claim_id@primary,[],,8.39
+insurance_claims.claims_submissions.service_date@primary,[],,13.52
+hospital_operations.equipment_inventory.location@primary,[],,8.2
+life_insurance.claims_history.approved_amount@primary,[],,7.28
+auto_insurance.vehicle_policies.customer_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The customer_id is a unique identifier that can be used to identify or link to an identifiable natural person (indirect identifier).""}]",10.45
+auto_insurance.vehicle_policies.make@primary,[],,6.35
+auto_insurance.accident_reports.other_party_insurance@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column relates to insurance information, which, when linked to accident reports, constitutes sensitive personal data (indirect identifiers related to financial status and personal events).""}]",8.83
+client_cases.client_matter.client_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a phone number, which is a direct identifier for a natural person.""}]",6.55
+client_cases.client_matter.client_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an address, which is a direct identifier under GDPR.""}]",6.81
+client_cases.client_matter.case_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The case_number is an identifier linking to a specific client matter, which is used to identify or track data related to an identifiable natural person (indirect identifier).""}]",9.6
+client_cases.billing_entries.matter_id@primary,[],,8.5
+client_cases.billing_entries.billing_date@primary,[],,5.8
+court_records.hearing_schedule.courtroom@primary,[],,6.6
+compliance_tracking.regulatory_filings.regulatory_body@primary,[],,6.42
+compliance_tracking.regulatory_filings.preparer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column name 'preparer_name' contains a direct identifier (name) of a natural person.""}]",6.81
+compliance_tracking.ethics_complaints.reporter_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.67
+compliance_tracking.ethics_complaints.assigned_investigator@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains information (the assigned investigator) that can identify a natural person.""}]",7.86
+shipping_operations.route_optimization.fuel_cost@primary,[],,5.26
+supply_chain_management.vendor_contracts.vendor_name@primary,[],,6.38
+supply_chain_management.vendor_contracts.payment_terms@primary,[],,5.42
+supply_chain_management.vendor_contracts.status@primary,[],,4.83
+supply_chain_management.inventory_transfers.transfer_id@primary,[],,6.71
+production_floor.employee_shifts.shift_start@primary,[],,10.5
+production_floor.employee_shifts.position@primary,[],,10.31
+quality_control.inspection_records.inspector_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",7.09
+supply_chain.purchase_orders.order_date@primary,[],,8.13
+supply_chain.purchase_orders.total_amount@primary,[],,5.44
+supply_chain.warehouse_inventory.quantity_on_hand@primary,[],,4.51
+film_production.movie_catalog.title@primary,[],,6.32
+film_production.movie_catalog.studio@primary,[],,4.4
+film_production.crew_staff.name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.76
+cinema_operations.screen_schedule.screen_number@primary,[],,5.88
+artist_catalog.artists.artist_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier relating to an identified or identifiable natural person (the artist).""}]",7.32
+artist_catalog.artists.country_of_origin@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Country of origin is demographic data linked to an individual (artist).""}]",11.09
+artist_catalog.album_releases.album_id@primary,[],,6.08
+artist_catalog.album_releases.artist_id@primary,[],,7.0
+artist_catalog.album_releases.total_tracks@primary,[],,5.18
+artist_catalog.album_releases.producer@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column 'producer' often contains names or identifiers of individuals (direct identifiers) related to the creation of the album release.""}]",11.83
+artist_catalog.track_listings.chart_position@primary,[],,5.14
+live_performances.concert_schedule.venue_city@primary,[],,5.69
+pet_owners.owner_registration.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a first name, which is a direct identifier of a natural person.""}]",7.27
+pet_owners.owner_registration.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Phone numbers are direct identifiers under the definition of Personal Data (e.g., Direct identifiers: phone).""}]",6.81
+pet_owners.pet_records.pet_id@primary,[],,5.12
+pet_owners.pet_records.owner_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The owner_id is an identifier that links directly to an identified or identifiable natural person (the owner).""}]",9.12
+prescription_management.patient_allergies.allergy_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column relates to patient allergies, which constitutes health data, a special category of personal data under GDPR.""}]",9.06
+property_listings.residential_listings.listing_price@primary,[],,4.66
+property_listings.residential_listings.listing_agent_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an identifier (listing_agent_id) which, when linked to other data, can identify a natural person (the listing agent).""}]",9.39
+property_listings.commercial_listings.listing_id@primary,[],,7.59
+property_listings.commercial_listings.property_type@primary,[],,4.96
+property_listings.commercial_listings.lease_rate@primary,[],,4.78
+agent_directory.transaction_history.sale_price@primary,[],,6.35
+property_management.maintenance_requests.tenant_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains the name of a tenant, which is a direct identifier of a natural person.""}]",6.26
+customer_analytics.shopper_profiles.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains email addresses, which are direct identifiers of natural persons.""}]",6.45
+customer_analytics.shopper_profiles.zip_code@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The zip_code is an indirect identifier that can be used to identify or locate a natural person, especially when combined with other profile information (address).""}]",10.78
+customer_analytics.returns_exchanges.reason_code@primary,[],,7.76
+inventory_management.product_master.supplier_id@primary,[],,7.08
+store_operations.store_locations.zip_code@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Location data (zip code) can be used as an indirect identifier when linked to other personal data.""}]",12.83
+store_operations.terminal_transactions.employee_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Employee ID is an identifier that can be used to directly or indirectly identify a natural person (an employee).""}]",8.84
+user_profiles.follower_connections.follower_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The follower_id is an identifier linking to an identifiable natural person (a follower).""}]",9.56
+content_posts.posts.content@primary,[],,11.1
+advertising_platform.campaign_records.end_date@primary,[],,13.25
+professional_teams.player_roster.height_inches@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier (physical measurement linked to an individual)""}]",13.32
+sports_betting.betting_lines.bet_type@primary,[],,5.2
+sports_betting.wager_records.potential_payout@primary,[],,4.79
+user_accounts.employee_directory.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is a direct identifier (name) relating to an identified or identifiable natural person.""}]",7.67
+user_accounts.password_history.expires_date@primary,[],,8.95
+network_infrastructure.devices.device_type@primary,[],,5.44
+network_infrastructure.devices.purchase_date@primary,[],,7.16
+software_licensing.software_licenses.license_key@primary,[],,7.47
+software_licensing.software_licenses.license_type@primary,[],,4.79
+software_licensing.software_licenses.expiration_date@primary,[],,7.95
+helpdesk_tickets.ticket_records.reporter_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The reporter_id is an identifier that links the ticket record to an identified natural person (the reporter), making it an indirect identifier.""}]",8.87
+development_teams.developer_profiles.primary_language@primary,[],,7.42
+development_teams.project_assignments.project_name@primary,[],,4.87
+customer_accounts.subscriber_profiles.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers of natural persons.""}]",6.5
+customer_accounts.billing_history.subscriber_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The subscriber_id is an identifier that can be used to directly or indirectly identify a natural person (a subscriber).""}]",9.34
+network_monitoring.tower_sites.is_active@primary,[],,5.27
+network_monitoring.signal_readings.site_id@primary,[],,6.54
+fleet_management.vehicle_inventory.vehicle_id@primary,[],,6.06
+fleet_management.driver_records.accident_count@primary,[],,5.37
+public_transit.transit_routes.start_stop@primary,[],,7.87
+public_transit.transit_routes.stops_count@primary,[],,5.01
+airline_operations.flight_schedule.status@primary,[],,6.16
+hotel_operations.room_inventory.is_smoking@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR, Article 9)""}]",7.31
+hotel_operations.guest_checkin.checkin_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of check-in is an indirect identifier when linked to a specific guest record.""}]",9.51
+student_enrollment.transcript_records.grade@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Academic records (grades) are personal data when linked to an identifiable student record.""}]",11.48
+student_enrollment.transcript_records.instructor_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",5.91
+faculty_hr.course_assignments.semester@primary,[],,6.04
+academic_operations.course_catalog.description@primary,[],,9.58
+academic_operations.building_rooms.room_type@primary,[],,6.18
+aircraft_missions.spacecraft_registry.craft_type@primary,[],,5.26
+aircraft_missions.spacecraft_registry.altitude_km@primary,[],,5.5
+aircraft_missions.launch_operations.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a customer name, which is a direct identifier of a natural person.""}]",6.85
+aircraft_missions.launch_operations.launch_site@primary,[],,7.23
+farm_operations.field_inventory.crop_current@primary,[],,5.02
+aircraft_missions.launch_operations.apogee_km@primary,[],,5.23
+aviation_fleet.flight_plans.scheduled_arrival@primary,[],,7.31
+agricultural_inventory.chemical_storage.purchase_date@primary,[],,6.75
+celestial_catalog.star_systems.primary_star_type@primary,[],,4.53
+livestock_management.feeding_schedules.cost_per_feeding@primary,[],,4.92
+celestial_catalog.exoplanets.equilibrium_temp_k@primary,[],,4.69
+agricultural_inventory.equipment_registry.hours_used@primary,[],,5.84
+celestial_catalog.moon_catalog.has_atmosphere@primary,[],,4.85
+agricultural_inventory.chemical_storage.chemical_type@primary,[],,4.8
+vehicle_sales.dealer_inventory.selling_price@primary,[],,5.42
+observation_logs.telescope_sessions.location@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Location data can be used as an indirect identifier, especially when linked to specific telescope sessions, potentially revealing the physical location of an individual or their activities.""}]",11.93
+observation_logs.image_archive.file_path@primary,[],,8.7
+vehicle_sales.customer_leads.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The 'first_name' is a direct identifier (name) relating to an identified or identifiable natural person.""}]",6.57
+service_department.service_tickets.service_type@primary,[],,6.09
+vehicle_sales.dealer_inventory.trim_level@primary,[],,5.27
+service_department.service_tickets.estimated_cost@primary,[],,5.03
+vehicle_sales.dealer_inventory.msrp@primary,[],,4.79
+service_department.service_tickets.technician_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The technician_id is an identifier that can be used to indirectly identify a natural person (the technician).""}]",9.1
+service_department.parts_inventory.part_number_oem@primary,[],,4.94
+vehicle_sales.customer_leads.lead_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column 'lead_id' is a unique identifier used to track a customer lead, which functions as an identifier linking to personal data.""}]",12.37
+vehicle_sales.customer_leads.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a last name, which is a direct identifier of a natural person.""}]",6.95
+medical_research.patient_records.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of birth is an indirect identifier and highly sensitive personal data, often linked to health information (Special Category data).""}]",8.79
+vehicle_sales.customer_leads.lead_date@primary,[],,6.15
+medical_research.patient_records.gender@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier (gender)""}]",7.72
+service_department.parts_inventory.cost@primary,[],,4.81
+ecology.species_catalog.common_name@primary,[],,6.46
+medical_research.patient_records.home_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a home address, which is a direct identifier under GDPR definitions.""}]",7.1
+ecology.species_catalog.habitat_type@primary,[],,4.73
+medical_research.patient_records.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The phone number is listed as a direct identifier under the PII definition.""}]",6.71
+ecology.species_catalog.region@primary,[],,5.01
+medical_research.genetic_samples.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The patient_id is an identifier that links genetic samples to an identified or identifiable natural person, making it a key component for identifying an individual, especially in a medical context.""}]",10.37
+medical_research.genetic_samples.tissue_type@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column relates to genetic samples, which falls under the category of genetic data, a special category of personal data under GDPR (Article 9).""}]",9.21
+ecology.fauna_records.avg_weight_kg@primary,[],,4.61
+ecology.ecosystem_surveys.survey_id@primary,[],,5.52
+ecology.fauna_records.population_trend@primary,[],,5.48
+ecology.fauna_records.diet_type@primary,[],,5.23
+genetics_research.genetic_variants.associated_phenotype@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains genetic variants/phenotypes, which falls under the special category of health data (GDPR Article 9).""}]",8.39
+publishing_catalog.book_titles.publication_date@primary,[],,4.74
+publishing_catalog.book_titles.title@primary,[],,4.96
+publishing_catalog.book_titles.genre@primary,[],,5.7
+library_management.catalog_entries.available_copies@primary,[],,4.87
+library_management.catalog_entries.catalog_id@primary,[],,4.76
+library_management.borrower_accounts.email_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers for natural persons.""}]",6.83
+library_management.borrower_accounts.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The 'first_name' is a direct identifier (name) relating to an identified or identifiable natural person.""}]",6.77
+library_management.loan_transactions.borrower_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The borrower_id is an identifier used to uniquely identify a natural person (the borrower).""}]",10.58
+library_management.borrower_accounts.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is a direct identifier (name) relating to an identified or identifiable natural person.""}]",7.23
+library_management.borrower_accounts.fines_owed@primary,[],,5.18
+wallet_management.wallet_addresses.owner_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.65
+wallet_management.wallet_addresses.risk_score@primary,[],,7.5
+exchange_operations.order_book.order_id@primary,[],,7.04
+exchange_operations.order_book.order_type@primary,[],,6.18
+element_properties.compound_database.molecular_weight@primary,[],,4.13
+exchange_operations.user_accounts_crypto.country@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Location data (country) linked to user accounts, which can contribute to the identification of a natural person.""}]",10.58
+element_properties.compound_database.hazard_class@primary,[],,6.81
+k12_schools.student_enrollment.guardian_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.22
+k12_schools.student_enrollment.guardian_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a phone number, which is a direct identifier.""}]",7.12
+wallet_management.wallet_addresses.last_activity@primary,[],,11.91
+tutoring_services.student_tutors.hourly_rate@primary,[],,7.83
+exchange_operations.trading_pairs.low_24h@primary,[],,5.94
+educational_resources.technology_assets.asset_id@primary,[],,5.32
+utility_accounts.customer_accounts.meter_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier (Account/Consumption data linked to an identifiable natural person)""}]",9.5
+k12_schools.grade_records.record_id@primary,[],,7.92
+utility_accounts.consumption_records.account_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The account_id is a unique identifier that links consumption records to a specific utility account holder, allowing for the identification of a natural person.""}]",9.82
+k12_schools.grade_records.teacher_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.55
+utility_accounts.consumption_records.usage_kwh@primary,[],,8.58
+k12_schools.grade_records.semester@primary,[],,7.88
+infrastructure.power_plants.plant_id@primary,[],,4.76
+tutoring_services.student_tutors.tutor_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.18
+infrastructure.power_plants.is_active@primary,[],,5.27
+tutoring_services.session_logs.payment_status@primary,[],,6.85
+infrastructure.substation_monitoring.substation_id@primary,[],,11.01
+utility_accounts.customer_accounts.account_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The account_id functions as a unique identifier linking to an identifiable natural person's account, making it an indirect identifier.""}]",10.88
+utility_accounts.customer_accounts.city@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Location data (city) linked to customer accounts, which can be used for indirect identification.""}]",11.3
+product_catalog.apparel_items.wholesale_cost@primary,[],,4.61
+utility_accounts.customer_accounts.rate_tier@primary,[],,7.28
+product_catalog.designer_profiles.designer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.87
+utility_accounts.customer_accounts.balance_owed@primary,[],,11.91
+infrastructure.power_plants.plant_name@primary,[],,5.39
+investment_accounts.client_portfolios.client_ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a Social Security Number (SSN), which is a direct identifier of a natural person.""}]",6.73
+investment_accounts.trade_execution.commission@primary,[],,7.35
+product_catalog.apparel_items.item_id@primary,[],,4.74
+investment_accounts.dividend_payments.payment_id@primary,[],,7.66
+product_catalog.apparel_items.item_name@primary,[],,4.85
+investment_accounts.dividend_payments.payment_date@primary,[],,8.52
+investment_accounts.dividend_payments.dividend_per_share@primary,[],,6.83
+fashion_sales.customer_measurements.measurement_id@primary,[],,7.09
+fashion_sales.order_history.item_id@primary,[],,7.43
+corporate_accounting.general_ledger.account_number@primary,[],,7.85
+corporate_accounting.general_ledger.account_type@primary,[],,7.29
+corporate_accounting.general_ledger.department_code@primary,[],,4.85
+corporate_accounting.accounts_payable.vendor_id@primary,[],,6.06
+regulatory_reporting.sec_filings.fiscal_quarter@primary,[],,4.8
+investment_accounts.trade_execution.trade_date@primary,[],,6.15
+regulatory_reporting.sec_filings.revenue@primary,[],,4.78
+investment_accounts.dividend_payments.portfolio_id@primary,[],,8.2
+restaurant_operations.menu_items.item_id@primary,[],,6.19
+corporate_accounting.general_ledger.description@primary,[],,8.9
+restaurant_operations.menu_items.ingredients@primary,[],,5.66
+corporate_accounting.accounts_payable.vendor_tax_id@primary,[],,6.63
+restaurant_operations.menu_items.selling_price@primary,[],,5.1
+corporate_accounting.accounts_payable.invoice_date@primary,[],,7.66
+corporate_accounting.accounts_payable.check_number@primary,[],,6.44
+regulatory_reporting.sec_filings.net_income@primary,[],,6.23
+food_distribution.quality_inspections.grade@primary,[],,5.91
+regulatory_reporting.audit_records.description@primary,[],,8.79
+nutrition_database.diet_plans.daily_calories@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special category under GDPR Article 9)""}]",12.1
+nutrition_database.diet_plans.meal_count@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The data relates to health information (meal count), which falls under the Special Categories of personal data (health data).""}]",11.56
+restaurant_operations.daily_sales.quantity@primary,[],,4.82
+player_profiles.player_accounts.country@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Country information, when linked to a player account, can be used for profiling and is considered indirect identifying data.""}]",9.87
+food_distribution.supplier_inventory.supplier_name@primary,[],,9.53
+food_distribution.supplier_inventory.contact_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a contact phone number, which is a direct identifier of a natural person.""}]",6.83
+food_distribution.supplier_inventory.minimum_order@primary,[],,5.57
+game_development.patch_notes.new_features@primary,[],,6.17
+esports_operations.player_contracts.team_name@primary,[],,5.99
+food_distribution.quality_inspections.product_name@primary,[],,4.27
+citizen_registry.property_tax_records.assessed_value@primary,[],,8.14
+public_safety.incident_reports.status@primary,[],,7.79
+nutrition_database.food_nutrients.sodium_mg@primary,[],,4.39
+public_safety.vehicle_registrations.vin@primary,[],,8.74
+public_safety.vehicle_registrations.year@primary,[],,6.63
+player_profiles.player_stats.win_rate@primary,[],,7.08
+player_profiles.achievement_records.achievement_name@primary,[],,7.82
+municipal_services.business_licenses.business_type@primary,[],,5.47
+municipal_services.business_licenses.address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier: address""}]",7.79
+game_development.bug_tracking.game_id@primary,[],,4.37
+game_development.bug_tracking.severity@primary,[],,5.25
+patient_records.patient_master.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier (phone number)""}]",6.93
+game_development.bug_tracking.status@primary,[],,7.64
+patient_records.patient_master.primary_physician_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The ID links to a specific individual (a physician), which is an identifier, and is linked within patient records (health data).""}]",10.08
+game_development.patch_notes.balance_changes@primary,[],,8.36
+patient_records.medical_history.date_diagnosed@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special category under GDPR)""}]",7.93
+patient_records.medical_history.follow_up_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR), as it relates to an identifiable natural person's medical history.""}]",8.82
+esports_operations.tournament_records.end_date@primary,[],,6.18
+patient_records.billing_records.service_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The service date, when linked to patient billing records, serves as an indirect identifier for an identifiable natural person.""}]",12.12
+citizen_registry.civil_registry.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of birth is an indirect identifier that can be used to identify a natural person.""}]",7.15
+citizen_registry.property_tax_records.amount_paid@primary,[],,7.84
+public_safety.incident_reports.officer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.72
+insurance_claims.policy_holders.plan_type@primary,[],,10.72
+public_safety.incident_reports.victim_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.35
+insurance_claims.policy_holders.effective_date@primary,[],,7.6
+public_safety.vehicle_registrations.registration_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The registration date, when linked to a vehicle registration record, can serve as an indirect identifier for the natural person associated with that registration.""}]",13.06
+municipal_services.service_requests.citizen_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a phone number, which is a direct identifier.""}]",6.38
+hospital_operations.staff_schedule.shift_start@primary,[],,11.16
+municipal_services.building_permits.property_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The property_address is a direct identifier as it relates to a specific physical location, which can identify a natural person or household.""}]",7.55
+hospital_operations.equipment_inventory.equipment_name@primary,[],,5.46
+municipal_services.building_permits.status@primary,[],,5.26
+life_insurance.policy_contracts.status@primary,[],,7.52
+life_insurance.claims_history.claim_type@primary,[],,9.31
+patient_records.patient_master.blood_type@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special category under GDPR Article 9)""}]",7.27
+auto_insurance.vehicle_policies.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a customer's name, which is a direct identifier of a natural person.""}]",6.13
+auto_insurance.accident_reports.accident_date@primary,[],,11.99
+patient_records.billing_records.invoice_id@primary,[],,9.02
+auto_insurance.accident_reports.damage_estimate@primary,[],,4.91
+patient_records.billing_records.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The patient_id is a direct identifier used to uniquely identify a natural person (the patient).""}]",7.94
+auto_insurance.accident_reports.claim_filed@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Contextual sensitivity. Claim filing details in an insurance context are highly likely to be linked to an identifiable natural person (the claimant), potentially falling under indirect identifiers (e.g., linking to dates or associated policyholders).""}]",13.88
+patient_records.billing_records.insurance_coverage@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Insurance coverage is highly sensitive indirect data, often linked directly to health status and financial standing, falling under Special Categories of Personal Data (Health data).""}]",8.86
+property_insurance.home_policies.policy_start@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier (Date of policy start linked to an identifiable natural person via the home_policies table)""}]",11.77
+client_cases.client_matter.client_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers of natural persons.""}]",6.7
+medical_services.prescription_records.frequency@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column relates to prescription records, which constitutes health data, a special category of personal data under GDPR.""}]",10.25
+client_cases.client_matter.closed_date@primary,[],,6.88
+medical_services.lab_test_results.collected_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column relates to medical lab test results, which constitutes health data (a special category of personal data under GDPR).""}]",9.18
+client_cases.legal_documents.doc_id@primary,[],,8.75
+client_cases.legal_documents.doc_title@primary,[],,11.31
+client_cases.legal_documents.created_date@primary,[],,8.62
+hospital_operations.equipment_inventory.purchase_date@primary,[],,7.99
+client_cases.legal_documents.is_confidential@primary,[],,5.93
+hospital_operations.equipment_inventory.maintenance_due_date@primary,[],,6.87
+auto_insurance.vehicle_policies.vin_number@primary,[],,8.2
+auto_insurance.vehicle_policies.premium_amount@primary,[],,7.68
+auto_insurance.vehicle_policies.expiration_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of expiration for a vehicle policy, which can be used as an indirect identifier when linked to a specific policyholder.""}]",10.34
+court_records.judgment_entries.case_number@primary,[],,11.27
+auto_insurance.accident_reports.status@primary,[],,7.01
+court_records.judgment_entries.judgment_type@primary,[],,8.14
+property_insurance.home_policies.construction_type@primary,[],,4.92
+property_insurance.home_policies.year_built@primary,[],,5.59
+compliance_tracking.ethics_complaints.complaint_id@primary,[],,11.79
+client_cases.client_matter.client_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.63
+shipping_operations.shipment_tracking.tracking_number@primary,[],,9.46
+client_cases.client_matter.opened_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of event, which can serve as an indirect identifier when linked to a client matter record.""}]",13.82
+shipping_operations.shipment_tracking.shipping_cost@primary,[],,4.55
+client_cases.legal_documents.doc_type@primary,[],,6.94
+shipping_operations.warehouse_locations.warehouse_id@primary,[],,5.3
+shipping_operations.warehouse_locations.warehouse_name@primary,[],,4.85
+shipping_operations.warehouse_locations.contact_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a contact phone number, which is a direct identifier relating to an identifiable natural person.""}]",6.66
+court_records.hearing_schedule.notes@primary,[],,9.99
+supply_chain_management.inventory_transfers.to_warehouse_id@primary,[],,4.91
+court_records.judgment_entries.judgment_id@primary,[],,7.47
+supply_chain_management.inventory_transfers.quantity@primary,[],,4.39
+court_records.judgment_entries.status@primary,[],,7.72
+supply_chain_management.delivery_schedules.customer_signature@primary,[],,8.58
+compliance_tracking.regulatory_filings.filing_id@primary,[],,7.92
+production_floor.assembly_lines.last_maintenance@primary,[],,6.67
+compliance_tracking.regulatory_filings.submitted_date@primary,[],,8.2
+production_floor.employee_shifts.shift_date@primary,[],,6.45
+compliance_tracking.ethics_complaints.complaint_date@primary,[],,6.93
+compliance_tracking.ethics_complaints.status@primary,[],,7.57
+quality_control.inspection_records.product_id@primary,[],,4.3
+quality_control.inspection_records.quantity_passed@primary,[],,4.39
+shipping_operations.shipment_tracking.estimated_delivery@primary,[],,5.84
+shipping_operations.route_optimization.vehicle_id@primary,[],,5.62
+supply_chain.purchase_orders.supplier_name@primary,[],,6.51
+supply_chain_management.vendor_contracts.contract_value@primary,[],,4.49
+supply_chain.purchase_orders.expected_delivery@primary,[],,6.94
+supply_chain.warehouse_inventory.warehouse_location@primary,[],,8.17
+supply_chain_management.inventory_transfers.received_date@primary,[],,4.87
+supply_chain.warehouse_inventory.product_name@primary,[],,4.62
+film_production.movie_catalog.box_office_millions@primary,[],,4.91
+cinema_operations.screen_schedule.seats_available@primary,[],,5.3
+supply_chain_management.delivery_schedules.schedule_id@primary,[],,6.72
+cinema_operations.ticket_sales.showtime_id@primary,[],,4.71
+production_floor.assembly_lines.product_type@primary,[],,5.11
+production_floor.employee_shifts.shift_id@primary,[],,7.69
+production_floor.employee_shifts.employee_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains employee names, which are direct identifiers of natural persons.""}]",6.09
+quality_control.inspection_records.batch_number@primary,[],,4.89
+artist_catalog.album_releases.is_platinum@primary,[],,7.07
+quality_control.equipment_maintenance.location@primary,[],,9.69
+artist_catalog.track_listings.track_title@primary,[],,5.96
+quality_control.equipment_maintenance.next_maintenance_date@primary,[],,4.88
+supply_chain.warehouse_inventory.reorder_point@primary,[],,5.21
+royalties.songwriting_credits.track_id@primary,[],,6.79
+film_production.movie_catalog.movie_id@primary,[],,5.16
+film_production.movie_catalog.release_year@primary,[],,4.42
+film_production.cast_members.actor_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is a direct identifier of a natural person (an actor).""}]",6.82
+live_performances.concert_schedule.concert_id@primary,[],,4.87
+film_production.crew_staff.department@primary,[],,7.82
+cinema_operations.screen_schedule.movie_id@primary,[],,6.85
+live_performances.tour_dates.tour_id@primary,[],,5.57
+pet_owners.pet_records.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of birth is an indirect identifier that can be used to identify a natural person.""}]",7.26
+artist_catalog.artists.label_name@primary,[],,12.53
+veterinary_clinic.appointment_schedule.owner_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.46
+artist_catalog.artists.manager_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.64
+veterinary_clinic.medical_history.diagnosis@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR Article 9)""}]",7.67
+artist_catalog.artists.formed_year@primary,[],,6.23
+prescription_management.prescriptions.prescribing_physician@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The prescribing physician's identity is information that can identify a natural person (indirect identifier/professional identity).""}]",7.96
+prescription_management.prescriptions.is_controlled@primary,[],,5.26
+artist_catalog.track_listings.track_number@primary,[],,6.37
+live_performances.concert_schedule.event_date@primary,[],,8.22
+prescription_management.patient_allergies.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is a direct identifier relating to an identified or identifiable natural person.""}]",6.98
+property_listings.residential_listings.listing_id@primary,[],,7.05
+property_listings.residential_listings.mls_number@primary,[],,6.43
+pet_owners.owner_registration.owner_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column owner_id is a unique identifier used to link records to an identifiable natural person (the pet owner), making it an indirect identifier.""}]",10.6
+agent_directory.agent_profiles.agent_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The agent_id is an identifier used to link to a specific agent profile, which relates to an identified or identifiable natural person.""}]",10.5
+agent_directory.agent_profiles.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a first name, which is a direct identifier of a natural person.""}]",6.96
+pet_owners.pet_records.vaccinations_current@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR)""}]",7.51
+agent_directory.agent_profiles.license_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""License numbers, when linked to agent profiles, function as unique identifiers that can be used to identify a natural person.""}]",10.12
+prescription_management.prescriptions.rx_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column 'rx_id' is an identifier within a prescription management system, which, when linked to other records, can identify an individual, especially given the context of health data.""}]",11.48
+prescription_management.prescriptions.quantity@primary,[],,7.57
+prescription_management.patient_allergies.allergen@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category data under GDPR Article 9)""}]",6.99
+agent_directory.transaction_history.transaction_id@primary,[],,9.05
+inventory_management.medication_inventory.drug_name@primary,[],,7.58
+inventory_management.medication_inventory.quantity_on_hand@primary,[],,4.99
+property_management.tenant_records.monthly_rent@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Financial data linked to a tenant record, which is highly sensitive personal information.""}]",12.29
+property_listings.residential_listings.city@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Location data (city) in residential listings context""}]",12.32
+property_listings.residential_listings.bathrooms@primary,[],,5.64
+property_listings.residential_listings.square_feet@primary,[],,4.28
+property_listings.residential_listings.year_built@primary,[],,5.39
+customer_analytics.purchase_history.transaction_id@primary,[],,7.06
+customer_analytics.purchase_history.total_amount@primary,[],,5.88
+inventory_management.stock_levels.reorder_point@primary,[],,5.28
+customer_analytics.shopper_profiles.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of birth is an indirect identifier that can be used to identify a natural person.""}]",6.96
+store_operations.store_locations.state@primary,[],,8.97
+customer_analytics.shopper_profiles.home_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a home address, which is a direct identifier of a natural person.""}]",7.14
+customer_analytics.shopper_profiles.city@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The city is location data, which, when combined with other shopper profile information, can contribute to the identification of a natural person (indirect identifier).""}]",10.36
+customer_analytics.purchase_history.store_id@primary,[],,7.23
+user_profiles.account_holder.is_verified@primary,[],,5.25
+customer_analytics.purchase_history.payment_method@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Payment methods are highly sensitive financial data and, when linked to a purchase history, can directly identify or indirectly identify a natural person.""}]",9.07
+content_posts.posts.comments_count@primary,[],,5.07
+customer_analytics.returns_exchanges.return_date@primary,[],,10.45
+advertising_platform.advertisers.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers of natural persons.""}]",6.42
+inventory_management.product_master.sub_category@primary,[],,4.81
+inventory_management.product_master.weight_pounds@primary,[],,4.58
+inventory_management.product_master.is_active@primary,[],,5.5
+inventory_management.stock_levels.product_id@primary,[],,4.86
+professional_teams.player_roster.player_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""player_id is an identifier linking to an identifiable natural person (a player).""}]",10.7
+inventory_management.stock_levels.last_receipt_date@primary,[],,5.91
+professional_teams.game_schedule.venue@primary,[],,4.96
+store_operations.store_locations.address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier (address)""}]",7.05
+store_operations.employee_shifts.shift_id@primary,[],,7.8
+store_operations.employee_shifts.store_id@primary,[],,6.04
+store_operations.employee_shifts.break_duration_minutes@primary,[],,7.96
+user_accounts.employee_directory.employee_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The employee_id is a unique identifier that can be used to directly identify an individual (a natural person) within the organization.""}]",7.62
+store_operations.terminal_transactions.end_time@primary,[],,7.32
+user_accounts.employee_directory.start_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The start_date, in the context of an employee directory, is an indirect identifier that can be used to identify a natural person when linked with other employee data.""}]",10.43
+user_accounts.system_permissions.user_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The user_id is a unique identifier that can be used to identify or link to an identifiable natural person.""}]",9.35
+network_infrastructure.devices.location@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Location data can be used as an indirect identifier to pinpoint the physical location of an individual or device owner.""}]",8.37
+content_posts.posts.shares_count@primary,[],,4.77
+helpdesk_tickets.ticket_records.category@primary,[],,7.5
+helpdesk_tickets.ticket_records.description@primary,[],,10.2
+professional_teams.player_roster.college@primary,[],,6.06
+helpdesk_tickets.sla_metrics.resolved_at@primary,[],,7.33
+sports_betting.wager_records.wager_amount@primary,[],,4.62
+helpdesk_tickets.sla_metrics.met_sla@primary,[],,5.28
+sports_betting.wager_records.status@primary,[],,5.75
+development_teams.developer_profiles.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The 'first_name' is a direct identifier (name) relating to an identified or identifiable natural person.""}]",8.88
+development_teams.developer_profiles.is_active@primary,[],,5.74
+development_teams.project_assignments.assignment_id@primary,[],,8.24
+network_infrastructure.dns_records.record_id@primary,[],,7.54
+fleet_management.vehicle_inventory.vin_number@primary,[],,8.33
+network_infrastructure.dns_records.hostname@primary,[],,6.93
+fleet_management.vehicle_inventory.make@primary,[],,6.72
+fleet_management.vehicle_inventory.model@primary,[],,6.34
+software_licensing.software_licenses.owner_department@primary,[],,6.29
+fleet_management.vehicle_inventory.purchase_date@primary,[],,6.61
+software_licensing.installations.device_name@primary,[],,5.1
+helpdesk_tickets.ticket_records.reporter_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an email address, which is a direct identifier of a natural person.""}]",6.2
+fleet_management.driver_records.license_expiry@primary,[],,8.4
+fleet_management.driver_records.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier (phone number)""}]",5.85
+helpdesk_tickets.sla_metrics.metric_id@primary,[],,7.39
+helpdesk_tickets.sla_metrics.ticket_id@primary,[],,6.8
+public_transit.transit_routes.mode@primary,[],,6.95
+helpdesk_tickets.sla_metrics.sla_level@primary,[],,5.93
+public_transit.transit_routes.operator@primary,[],,5.77
+customer_bookings.reservation_records.customer_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a first name, which is a direct identifier (name) relating to an identified or identifiable natural person.""}]",6.85
+development_teams.developer_profiles.developer_id@primary,[],,8.27
+customer_bookings.passenger_details.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier (date of birth)""}]",7.07
+development_teams.developer_profiles.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last_name is a direct identifier component of a natural person's name.""}]",6.48
+customer_bookings.passenger_details.meal_preference@primary,[],,6.47
+customer_accounts.subscriber_profiles.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The 'first_name' is a direct identifier (name) relating to an identified or identifiable natural person, as defined by GDPR.""}]",7.24
+customer_accounts.subscriber_profiles.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a phone number, which is a direct identifier for a natural person.""}]",7.01
+airline_operations.crew_assignments.flight_id@primary,[],,7.12
+customer_accounts.subscriber_profiles.is_active@primary,[],,6.44
+airline_operations.crew_assignments.duty_end@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The duty_end date, when linked to a crew assignment record, serves as an indirect identifier of a natural person's employment history.""}]",12.25
+hotel_operations.room_inventory.floor@primary,[],,6.72
+faculty_hr.faculty_directory.department@primary,[],,6.71
+public_transit.transit_routes.route_id@primary,[],,5.3
+faculty_hr.faculty_directory.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers relating to an identified or identifiable natural person.""}]",6.16
+public_transit.transit_routes.route_name@primary,[],,6.13
+faculty_hr.faculty_directory.hire_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of employment (indirect identifier)""}]",10.09
+customer_bookings.reservation_records.customer_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is a direct identifier component of a natural person's name.""}]",7.53
+faculty_hr.faculty_directory.research_interests@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier (occupation/professional context) linked within a faculty directory.""}]",9.62
+customer_bookings.reservation_records.total_cost@primary,[],,5.34
+customer_bookings.passenger_details.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The 'first_name' is a direct identifier (name) relating to an identified or identifiable natural person.""}]",6.5
+faculty_hr.course_assignments.assignment_id@primary,[],,6.28
+faculty_hr.payroll_records.tax_withholding@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Financial data linked to payroll records, which can identify an individual.""}]",10.88
+academic_operations.building_rooms.has_projector@primary,[],,5.28
+academic_operations.degree_programs.total_credits_required@primary,[],,6.59
+hotel_operations.guest_checkin.checkin_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The checkin_id is a unique identifier linked to a guest record, which allows for the identification of the natural person (the guest).""}]",11.75
+academic_operations.library_inventory.available_copies@primary,[],,4.65
+hotel_operations.guest_checkin.guest_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is a direct identifier component of a natural person's name.""}]",7.71
+hotel_operations.guest_checkin.room_id@primary,[],,5.35
+student_enrollment.student_master.enrollment_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of enrollment is an indirect identifier that can be linked to an identifiable natural person (a student).""}]",8.36
+student_enrollment.student_master.major@primary,[],,8.24
+student_enrollment.student_master.enrollment_status@primary,[],,9.39
+student_enrollment.transcript_records.student_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""student_id is a unique identifier used to identify a natural person (student).""}]",9.18
+student_enrollment.financial_aid.status@primary,[],,7.55
+faculty_hr.course_assignments.enrollment_capacity@primary,[],,5.39
+faculty_hr.course_assignments.meeting_days@primary,[],,5.22
+faculty_hr.payroll_records.payroll_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The payroll_id is a unique identifier used to track an individual's employment and compensation, which allows for the identification of a natural person.""}]",11.4
+faculty_hr.payroll_records.base_salary@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Financial data linked to an individual (indirect identifier)""}]",11.11
+academic_operations.course_catalog.course_id@primary,[],,6.34
+academic_operations.building_rooms.building_name@primary,[],,6.08
+academic_operations.library_inventory.title@primary,[],,5.56
+aircraft_missions.spacecraft_registry.status@primary,[],,8.32
+aviation_fleet.airplane_inventory.year_built@primary,[],,4.39
+aviation_fleet.airplane_inventory.configuration@primary,[],,8.93
+aviation_fleet.airplane_inventory.operator@primary,[],,7.34
+aviation_fleet.flight_plans.pilot_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.8
+aviation_fleet.pilot_certifications.cert_id@primary,[],,7.93
+aviation_fleet.pilot_certifications.ratings@primary,[],,7.11
+farm_operations.field_inventory.field_name@primary,[],,7.21
+farm_operations.field_inventory.soil_type@primary,[],,4.73
+farm_operations.harvest_records.quantity_bushels@primary,[],,5.96
+farm_operations.harvest_records.sale_price_per_bushel@primary,[],,5.5
+livestock_management.animal_herd.species@primary,[],,5.05
+livestock_management.animal_herd.weight_lbs@primary,[],,6.8
+livestock_management.animal_herd.health_status@primary,[],,8.34
+livestock_management.feeding_schedules.schedule_id@primary,[],,6.34
+agricultural_inventory.chemical_storage.expiration_date@primary,[],,7.6
+celestial_catalog.star_systems.right_ascension@primary,[],,5.21
+celestial_catalog.exoplanets.orbital_period_days@primary,[],,6.04
+celestial_catalog.exoplanets.planet_mass_earth@primary,[],,5.02
+celestial_catalog.moon_catalog.orbital_period_hours@primary,[],,4.77
+observation_logs.telescope_sessions.telescope_name@primary,[],,4.7
+observation_logs.telescope_sessions.observer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.77
+vehicle_sales.dealer_inventory.dealership_id@primary,[],,7.07
+service_department.service_tickets.vehicle_vin@primary,[],,9.7
+service_department.service_tickets.description@primary,[],,8.68
+service_department.service_tickets.service_date@primary,[],,10.74
+medical_research.patient_records.allergies@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special category under GDPR Article 9)""}]",6.9
+medical_research.patient_records.enrollment_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of enrollment in patient records is an indirect identifier linked to an identifiable natural person and relates to health data (Special Category).""}]",9.83
+medical_research.genetic_samples.dna_concentration@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Genetic data is classified as a special category of personal data under GDPR Article 9 (Special Categories of Personal Data).""}]",7.64
+ecology.species_catalog.conservation_status@primary,[],,4.65
+ecology.ecosystem_surveys.weather_conditions@primary,[],,5.0
+ecology.ecosystem_surveys.notes@primary,[],,8.72
+ecology.fauna_records.order_name@primary,[],,7.97
+genetics_research.gene_sequences.organism@primary,[],,5.93
+genetics_research.genetic_variants.reference_allele@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Genetic data falls under the special category of health/genetic data (GDPR Article 9).""}]",8.54
+publishing_catalog.book_titles.page_count@primary,[],,5.19
+library_management.loan_transactions.return_date@primary,[],,9.71
+element_properties.periodic_table.atomic_mass@primary,[],,4.26
+element_properties.periodic_table.group_number@primary,[],,8.42
+element_properties.compound_database.compound_name@primary,[],,4.97
+wallet_management.wallet_addresses.owner_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an email address, which is a direct identifier for a natural person.""}]",6.88
+wallet_management.wallet_addresses.wallet_type@primary,[],,6.95
+wallet_management.transaction_history.tx_id@primary,[],,8.04
+exchange_operations.trading_pairs.current_price@primary,[],,4.91
+exchange_operations.order_book.trading_pair@primary,[],,5.24
+exchange_operations.order_book.filled_quantity@primary,[],,5.01
+exchange_operations.user_accounts_crypto.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers of natural persons.""}]",6.91
+exchange_operations.user_accounts_crypto.registered_date@primary,[],,8.19
+exchange_operations.user_accounts_crypto.is_verified@primary,[],,6.39
+k12_schools.student_enrollment.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is a direct identifier component of a natural person's name.""}]",6.69
+k12_schools.grade_records.course_name@primary,[],,6.92
+k12_schools.grade_records.year@primary,[],,6.1
+k12_schools.class_schedule.room_number@primary,[],,6.27
+tutoring_services.session_logs.topics_covered@primary,[],,10.54
+educational_resources.course_materials.upload_date@primary,[],,6.42
+utility_accounts.customer_accounts.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a customer name, which is a direct identifier of an identifiable natural person.""}]",6.45
+infrastructure.transmission_lines.voltage_kv@primary,[],,4.7
+infrastructure.transmission_lines.origin_substation@primary,[],,6.95
+product_catalog.apparel_items.size_range@primary,[],,6.18
+product_catalog.apparel_items.material@primary,[],,4.39
+product_catalog.designer_profiles.specialty@primary,[],,9.67
+fashion_sales.customer_measurements.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a phone number, which is a direct identifier for a natural person.""}]",6.89
+fashion_sales.customer_measurements.chest_inches@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Physical measurements linked to a customer record can be used for profiling and may relate to health or biometric data (indirect identifiers/special categories).""}]",9.98
+fashion_sales.customer_measurements.shoe_size@primary,[],,8.06
+fashion_sales.order_history.quantity@primary,[],,4.92
+investment_accounts.client_portfolios.client_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The client_id is a unique identifier that can be used to identify an identifiable natural person (the client).""}]",8.68
+corporate_accounting.general_ledger.entry_id@primary,[],,6.56
+corporate_accounting.accounts_payable.payment_terms@primary,[],,4.86
+regulatory_reporting.sec_filings.total_assets@primary,[],,5.53
+regulatory_reporting.audit_records.table_name@primary,[],,5.52
+regulatory_reporting.audit_records.timestamp@primary,[],,7.56
+restaurant_operations.menu_items.item_name@primary,[],,5.61
+restaurant_operations.menu_items.is_gluten_free@primary,[],,6.42
+restaurant_operations.daily_sales.sale_id@primary,[],,6.57
+player_profiles.player_stats.last_played_date@primary,[],,6.71
+game_development.bug_tracking.reporter_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column name 'reporter_name' indicates the presence of a name, which is a direct identifier of a natural person.""}]",6.18
+game_development.bug_tracking.resolution_date@primary,[],,6.38
+esports_operations.player_contracts.annual_salary@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Financial data linked to an identifiable natural person (player contracts)""}]",11.65
+esports_operations.player_contracts.expiration_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The expiration date, when linked to a player contract, serves as an indirect identifier relating to an identifiable natural person (the player).""}]",10.0
+citizen_registry.civil_registry.citizen_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The citizen_id is a direct identifier used to identify a natural person within the civil registry.""}]",7.38
+citizen_registry.civil_registry.city@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Location data (city) in a civil registry context is an indirect identifier relating to an identifiable natural person.""}]",8.28
+citizen_registry.civil_registry.registration_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column registration_date, stored in a civil_registry, functions as an indirect identifier, often used in conjunction with other data to identify a natural person.""}]",11.79
+municipal_services.business_licenses.owner_ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""SSN is a direct identifier of a natural person.""}]",6.24
+municipal_services.business_licenses.license_type@primary,[],,5.98
+municipal_services.business_licenses.expiration_date@primary,[],,7.54
+patient_records.patient_master.social_security_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier (Social Security Number)""}]",5.98
+patient_records.patient_master.emergency_contact_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a phone number, which is a direct identifier.""}]",8.53
+patient_records.medical_history.diagnosis_code@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""GDPR Article 9 - Health data (Diagnosis codes are sensitive health information)""}]",8.93
+patient_records.medical_history.diagnosis_description@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data, which is a special category of personal data under GDPR (Article 9)""}]",7.87
+medical_services.appointment_schedule.physician_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The physician_id is an identifier that, in the context of medical services, links to an identifiable natural person (the physician), classifying it as an indirect identifier.""}]",12.11
+medical_services.prescription_records.refills_remaining@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR) as it relates to medical prescription records.""}]",9.05
+insurance_claims.claims_submissions.total_charge@primary,[],,5.03
+insurance_claims.claims_submissions.allowed_amount@primary,[],,6.0
+insurance_claims.policy_holders.status@primary,[],,9.96
+hospital_operations.staff_schedule.shift_end@primary,[],,8.23
+hospital_operations.equipment_inventory.serial_number@primary,[],,7.0
+life_insurance.policy_contracts.beneficiary_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.36
+life_insurance.policy_contracts.annual_premium@primary,[],,7.69
+life_insurance.policy_contracts.agent_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.69
+auto_insurance.vehicle_policies.customer_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a customer address, which is a direct identifier of a natural person.""}]",6.76
+auto_insurance.accident_reports.location@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The 'location' column in an accident report context can contain address or precise geographical data, which can identify or indirectly identify a natural person.""}]",10.46
+court_records.hearing_schedule.judge_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.75
+court_records.judgment_entries.judgment_amount@primary,[],,8.71
+compliance_tracking.regulatory_filings.due_date@primary,[],,6.57
+compliance_tracking.ethics_complaints.resolution_date@primary,[],,9.11
+shipping_operations.shipment_tracking.actual_delivery@primary,[],,13.36
+shipping_operations.warehouse_locations.state@primary,[],,9.83
+supply_chain_management.vendor_contracts.product_category@primary,[],,5.09
+production_floor.employee_shifts.shift_end@primary,[],,7.0
+production_floor.employee_shifts.is_supervisor@primary,[],,8.9
+quality_control.equipment_maintenance.last_maintenance_date@primary,[],,4.98
+quality_control.equipment_maintenance.maintenance_vendor@primary,[],,7.34
+film_production.movie_catalog.genre@primary,[],,4.71
+artist_catalog.artists.manager_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an email address, which is a direct identifier for a natural person.""}]",7.02
+artist_catalog.album_releases.duration_minutes@primary,[],,5.02
+artist_catalog.track_listings.track_id@primary,[],,6.61
+artist_catalog.track_listings.duration_seconds@primary,[],,5.49
+royalties.royalty_payments.artist_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an identifier (artist_id) which can be used to identify or link to an identifiable natural person (an artist).""}]",8.37
+royalties.royalty_payments.track_id@primary,[],,8.11
+royalties.royalty_payments.gross_royalty@primary,[],,6.85
+royalties.songwriting_credits.writer_role@primary,[],,8.86
+live_performances.concert_schedule.gross_revenue@primary,[],,4.89
+live_performances.tour_dates.total_shows@primary,[],,4.39
+inventory_management.medication_inventory.ndc_code@primary,[],,7.44
+property_listings.residential_listings.bedrooms@primary,[],,5.14
+property_listings.residential_listings.property_type@primary,[],,6.93
+property_listings.residential_listings.status@primary,[],,7.82
+property_listings.commercial_listings.zoning_type@primary,[],,4.9
+agent_directory.agent_profiles.license_expiry@primary,[],,7.93
+agent_directory.agent_profiles.specialization@primary,[],,8.93
+property_management.tenant_records.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a phone number, which is a direct identifier under the definition of Personal Data.""}]",6.7
+customer_analytics.purchase_history.purchase_date@primary,[],,10.51
+inventory_management.product_master.cost_price@primary,[],,5.11
+store_operations.store_locations.store_id@primary,[],,5.54
+store_operations.store_locations.store_type@primary,[],,4.98
+store_operations.employee_shifts.role@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier (occupation/job role)""}]",10.28
+store_operations.employee_shifts.hourly_rate@primary,[],,8.63
+store_operations.terminal_transactions.terminal_id@primary,[],,7.37
+store_operations.terminal_transactions.start_time@primary,[],,9.38
+professional_teams.player_roster.jersey_number@primary,[],,7.99
+professional_teams.player_roster.position@primary,[],,7.78
+professional_teams.player_roster.weight_pounds@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Physical measurements (weight) can be used as an indirect identifier, especially when linked to an individual in a roster context, and relates to health/biometric data.""}]",10.65
+professional_teams.player_roster.salary@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Salary is specific financial data that can be used to identify or indirectly identify a natural person (related to occupation/financial status).""}]",10.08
+professional_teams.game_schedule.away_team@primary,[],,5.75
+user_accounts.employee_directory.job_title@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The job_title relates to the occupation, which is listed as an indirect identifier of a natural person under the PII definition.""}]",8.65
+user_accounts.system_permissions.grant_date@primary,[],,6.38
+network_infrastructure.devices.manufacturer@primary,[],,4.69
+network_infrastructure.dns_records.target_ip@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an IP address, which is explicitly listed as a direct identifier under the PII definition.""}]",8.75
+software_licensing.installations.is_compliant@primary,[],,5.25
+helpdesk_tickets.ticket_records.reporter_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.15
+helpdesk_tickets.ticket_records.assigned_to@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The 'assigned_to' column likely contains a direct identifier (name, user ID, or email) linking the ticket record to an identified or identifiable natural person.""}]",7.86
+helpdesk_tickets.sla_metrics.first_response_at@primary,[],,7.82
+customer_accounts.subscriber_profiles.service_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a service address, which is a direct identifier of a natural person.""}]",7.12
+network_monitoring.signal_readings.reading_id@primary,[],,8.43
+fleet_management.vehicle_inventory.mileage@primary,[],,5.41
+fleet_management.driver_records.license_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""License numbers are unique identifiers that can be used to directly or indirectly identify a natural person (the driver).""}]",8.15
+public_transit.ridership_data.record_id@primary,[],,7.72
+public_transit.ridership_data.boarding_count@primary,[],,5.5
+public_transit.ridership_data.alighting_count@primary,[],,5.04
+customer_bookings.passenger_details.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is a direct identifier component relating to an identified or identifiable natural person (name).""}]",7.66
+customer_bookings.passenger_details.nationality@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Nationality is an indirect identifier that can relate to the ethnic origin or national origin of an identified or identifiable natural person.""}]",8.02
+airline_operations.flight_schedule.origin_airport@primary,[],,7.48
+airline_operations.flight_schedule.scheduled_departure@primary,[],,6.88
+airline_operations.crew_assignments.employee_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an employee name, which is a direct identifier of a natural person.""}]",6.75
+hotel_operations.room_inventory.hotel_id@primary,[],,7.08
+hotel_operations.room_inventory.beds_count@primary,[],,5.36
+student_enrollment.student_master.student_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The student_id is a unique identifier that can be used to directly identify an individual (a student).""}]",7.98
+student_enrollment.student_master.academic_level@primary,[],,6.77
+faculty_hr.faculty_directory.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier (name)""}]",7.3
+faculty_hr.faculty_directory.title@primary,[],,7.83
+faculty_hr.faculty_directory.phone_extension@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier (contact information linked to an identified natural person in a faculty directory)""}]",9.41
+faculty_hr.faculty_directory.education_degree@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Education degree is an indirect identifier related to the natural person's personal history and occupation.""}]",10.53
+academic_operations.degree_programs.description@primary,[],,7.17
+academic_operations.library_inventory.book_id@primary,[],,4.62
+academic_operations.library_inventory.author@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column name 'author' strongly suggests it contains names, which are direct identifiers under GDPR.""}]",7.44
+aircraft_missions.spacecraft_registry.launch_date@primary,[],,4.91
+aircraft_missions.launch_operations.launch_date@primary,[],,4.99
+aviation_fleet.airplane_inventory.registration@primary,[],,8.18
+aviation_fleet.airplane_inventory.manufacturer@primary,[],,4.75
+aviation_fleet.airplane_inventory.cycles@primary,[],,5.23
+aviation_fleet.airplane_inventory.last_inspection@primary,[],,6.89
+aviation_fleet.pilot_certifications.pilot_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.65
+aviation_fleet.pilot_certifications.license_type@primary,[],,5.78
+aviation_fleet.pilot_certifications.medical_class@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR Article 9)""}]",8.09
+aviation_fleet.pilot_certifications.is_active@primary,[],,4.86
+aircraft_missions.spacecraft_registry.orbit_type@primary,[],,5.4
+aircraft_missions.spacecraft_registry.expected_lifetime_years@primary,[],,4.95
+farm_operations.field_inventory.acres@primary,[],,4.88
+aircraft_missions.launch_operations.rocket_type@primary,[],,5.21
+farm_operations.harvest_records.harvest_id@primary,[],,6.2
+farm_operations.field_inventory.expected_harvest@primary,[],,6.03
+farm_operations.harvest_records.field_id@primary,[],,4.87
+livestock_management.animal_herd.current_pasture@primary,[],,5.39
+livestock_management.feeding_schedules.feed_type@primary,[],,5.39
+livestock_management.feeding_schedules.feeding_method@primary,[],,5.33
+agricultural_inventory.equipment_registry.is_functional@primary,[],,4.68
+agricultural_inventory.chemical_storage.quantity_gallons@primary,[],,4.17
+agricultural_inventory.equipment_registry.model_number@primary,[],,5.21
+celestial_catalog.star_systems.discovered_by@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column 'discovered_by' likely contains the name or identifier of a natural person (the discoverer), which qualifies as personal data under GDPR.""}]",6.85
+agricultural_inventory.equipment_registry.current_value@primary,[],,8.26
+observation_logs.telescope_sessions.end_time@primary,[],,6.57
+observation_logs.image_archive.image_id@primary,[],,8.0
+observation_logs.image_archive.target_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.81
+celestial_catalog.star_systems.discovery_year@primary,[],,4.87
+vehicle_sales.dealer_inventory.is_sold@primary,[],,5.37
+celestial_catalog.exoplanets.discovery_year@primary,[],,5.24
+vehicle_sales.customer_leads.lead_source@primary,[],,6.61
+celestial_catalog.moon_catalog.moon_id@primary,[],,4.58
+service_department.parts_inventory.part_name@primary,[],,6.13
+celestial_catalog.moon_catalog.diameter_km@primary,[],,4.6
+service_department.parts_inventory.reorder_point@primary,[],,4.75
+medical_research.patient_records.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Patient ID is an identifier used to uniquely identify an individual, linking directly to personal health records (Special Category data).""}]",7.86
+vehicle_sales.dealer_inventory.vehicle_id@primary,[],,5.08
+medical_research.genetic_samples.sample_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Genetic samples constitute special category data under GDPR (Article 9), making the associated identifiers highly sensitive and potentially linking to an identifiable natural person.""}]",9.42
+vehicle_sales.dealer_inventory.vin@primary,[],,8.99
+ecology.species_catalog.genus@primary,[],,5.26
+service_department.service_tickets.actual_cost@primary,[],,6.06
+service_department.service_tickets.warranty_work@primary,[],,9.23
+ecology.fauna_records.habitat@primary,[],,5.95
+ecology.fauna_records.migration_pattern@primary,[],,4.94
+medical_research.patient_records.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers of natural persons.""}]",7.21
+medical_research.genetic_samples.researcher_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.61
+genetics_research.gene_sequences.gene_symbol@primary,[],,7.93
+genetics_research.genetic_variants.alternate_allele@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains genetic data, which falls under the category of 'genetic data,' a special category of personal data under GDPR (Article 9).""}]",8.69
+ecology.ecosystem_surveys.species_name@primary,[],,4.47
+publishing_catalog.book_titles.author_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is an indirect identifier that can be used to identify a natural person.""}]",7.45
+ecology.ecosystem_surveys.survey_date@primary,[],,12.75
+genetics_research.genetic_variants.research_study_id@primary,[],,7.76
+publishing_catalog.book_titles.book_id@primary,[],,5.36
+library_management.catalog_entries.author@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The 'author' column typically contains the name of an individual, which is a direct identifier under GDPR.""}]",7.7
+publishing_catalog.sales_records.royalty_amount@primary,[],,5.12
+library_management.loan_transactions.checkout_date@primary,[],,10.48
+element_properties.periodic_table.element_id@primary,[],,4.75
+library_management.borrower_accounts.borrower_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column borrower_id is a unique identifier linking to an identified natural person (a borrower), making it sensitive personal data.""}]",12.89
+element_properties.periodic_table.symbol@primary,[],,5.41
+element_properties.periodic_table.melting_point_celsius@primary,[],,4.31
+element_properties.periodic_table.element_name@primary,[],,6.23
+laboratory_operations.chemical_inventory.expiration_date@primary,[],,7.45
+laboratory_operations.chemical_inventory.chemical_name@primary,[],,6.6
+wallet_management.transaction_history.status@primary,[],,7.11
+wallet_management.wallet_addresses.crypto_currency@primary,[],,7.23
+exchange_operations.order_book.order_status@primary,[],,7.04
+wallet_management.wallet_addresses.balance@primary,[],,8.55
+exchange_operations.user_accounts_crypto.withdrawal_enabled@primary,[],,5.04
+wallet_management.wallet_addresses.is_active@primary,[],,6.24
+k12_schools.student_enrollment.home_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a home address, which is a direct identifier relating to an identifiable natural person.""}]",6.83
+wallet_management.transaction_history.wallet_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The wallet_id is a unique identifier used to track transactions, which can be linked to an identified natural person (the wallet owner), making it an indirect identifier.""}]",13.16
+wallet_management.transaction_history.timestamp@primary,[],,8.97
+aircraft_missions.spacecraft_registry.craft_id@primary,[],,5.9
+educational_resources.technology_assets.serial_number@primary,[],,6.49
+wallet_management.transaction_history.confirmations@primary,[],,8.28
+aircraft_missions.spacecraft_registry.craft_name@primary,[],,5.4
+educational_resources.technology_assets.warranty_expiry@primary,[],,5.96
+exchange_operations.trading_pairs.volume_24h@primary,[],,6.08
+exchange_operations.trading_pairs.change_24h@primary,[],,6.11
+aircraft_missions.launch_operations.payload_name@primary,[],,5.75
+aircraft_missions.launch_operations.mission_success@primary,[],,7.16
+infrastructure.transmission_lines.line_name@primary,[],,5.68
+exchange_operations.order_book.price@primary,[],,5.24
+infrastructure.transmission_lines.is_operational@primary,[],,6.23
+exchange_operations.order_book.created_time@primary,[],,5.85
+aviation_fleet.airplane_inventory.next_inspection_due@primary,[],,6.61
+product_catalog.apparel_items.brand_name@primary,[],,4.82
+exchange_operations.user_accounts_crypto.deposit_enabled@primary,[],,6.98
+aviation_fleet.flight_plans.destination_airport@primary,[],,7.01
+product_catalog.apparel_items.category@primary,[],,5.02
+aviation_fleet.pilot_certifications.license_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The license_number, when linked to the pilot certifications, functions as an indirect identifier, linking the data to an identifiable natural person (the pilot).""}]",7.74
+k12_schools.student_enrollment.student_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""student_id is a unique identifier that can be used to identify an individual (a student), thus constituting personal data.""}]",8.64
+product_catalog.designer_profiles.brand_name@primary,[],,4.61
+k12_schools.grade_records.percent_score@primary,[],,5.64
+farm_operations.field_inventory.field_id@primary,[],,5.61
+tutoring_services.student_tutors.student_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an email address, which is a direct identifier for a natural person.""}]",8.29
+farm_operations.field_inventory.planting_date@primary,[],,6.8
+investment_accounts.client_portfolios.account_opened_date@primary,[],,7.34
+tutoring_services.student_tutors.subject@primary,[],,13.62
+farm_operations.field_inventory.is_organic@primary,[],,4.91
+investment_accounts.client_portfolios.current_balance@primary,[],,5.7
+investment_accounts.trade_execution.trade_id@primary,[],,6.47
+tutoring_services.session_logs.student_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The student_id is a unique identifier that can be used to identify an identifiable natural person (student).""}]",8.18
+farm_operations.harvest_records.moisture_percent@primary,[],,5.86
+corporate_accounting.accounts_payable.due_date@primary,[],,6.76
+tutoring_services.session_logs.tutor_id@primary,[],,12.15
+livestock_management.animal_herd.animal_id@primary,[],,4.59
+regulatory_reporting.sec_filings.form_type@primary,[],,6.94
+educational_resources.textbook_inventory.grade_level@primary,[],,8.01
+livestock_management.animal_herd.breed@primary,[],,4.59
+regulatory_reporting.audit_records.record_id@primary,[],,8.35
+livestock_management.animal_herd.vaccinations_current@primary,[],,6.33
+agricultural_inventory.equipment_registry.manufacturer@primary,[],,4.28
+agricultural_inventory.equipment_registry.purchase_price@primary,[],,4.48
+restaurant_operations.employee_schedule.employee_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Employee ID is a unique identifier that can be used to directly or indirectly identify a natural person (the employee).""}]",8.32
+agricultural_inventory.chemical_storage.chemical_id@primary,[],,5.06
+restaurant_operations.employee_schedule.hourly_rate@primary,[],,8.53
+utility_accounts.consumption_records.total_charge@primary,[],,5.19
+agricultural_inventory.chemical_storage.chemical_name@primary,[],,4.71
+agricultural_inventory.chemical_storage.storage_location@primary,[],,8.1
+infrastructure.substation_monitoring.is_online@primary,[],,5.13
+nutrition_database.food_nutrients.calories@primary,[],,6.08
+product_catalog.apparel_items.color_options@primary,[],,5.97
+fashion_sales.customer_measurements.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is a direct identifier (name) of a natural person.""}]",8.11
+player_profiles.player_accounts.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of birth is an indirect identifier that can be used to identify a natural person.""}]",6.85
+fashion_sales.customer_measurements.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers of natural persons.""}]",6.98
+celestial_catalog.star_systems.system_id@primary,[],,5.47
+player_profiles.player_accounts.account_status@primary,[],,6.86
+investment_accounts.client_portfolios.portfolio_id@primary,[],,10.51
+celestial_catalog.star_systems.system_name@primary,[],,4.46
+investment_accounts.client_portfolios.risk_tolerance@primary,[],,5.55
+celestial_catalog.star_systems.declination@primary,[],,5.69
+player_profiles.player_stats.player_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The player_id is a unique identifier used to identify a specific natural person (player) within the system, making it an indirect identifier.""}]",10.9
+investment_accounts.trade_execution.security_name@primary,[],,6.69
+celestial_catalog.exoplanets.host_star@primary,[],,5.26
+player_profiles.player_stats.hours_played@primary,[],,9.03
+investment_accounts.dividend_payments.total_amount@primary,[],,5.28
+observation_logs.telescope_sessions.session_id@primary,[],,9.08
+game_development.game_titles.developer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.78
+observation_logs.telescope_sessions.start_time@primary,[],,7.99
+game_development.game_titles.peak_players@primary,[],,5.18
+corporate_accounting.general_ledger.transaction_date@primary,[],,5.55
+observation_logs.telescope_sessions.target_object@primary,[],,8.33
+game_development.patch_notes.patch_id@primary,[],,4.9
+observation_logs.image_archive.session_id@primary,[],,7.29
+esports_operations.tournament_records.game_title@primary,[],,4.6
+observation_logs.image_archive.exposure_seconds@primary,[],,6.09
+food_distribution.supplier_inventory.contact_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an email address, which is a direct identifier of a natural person.""}]",6.96
+observation_logs.image_archive.file_size_mb@primary,[],,5.35
+citizen_registry.civil_registry.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is a direct identifier of a natural person (name).""}]",7.56
+food_distribution.supplier_inventory.product_category@primary,[],,5.15
+observation_logs.image_archive.is_calibrated@primary,[],,4.92
+citizen_registry.civil_registry.ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""SSN is a direct identifier of a natural person.""}]",5.61
+food_distribution.quality_inspections.inspection_id@primary,[],,6.9
+vehicle_sales.dealer_inventory.make@primary,[],,5.43
+citizen_registry.civil_registry.home_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a home address, which is a direct identifier of a natural person.""}]",7.49
+vehicle_sales.dealer_inventory.model@primary,[],,6.53
+citizen_registry.civil_registry.voter_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The voter_id is a unique identifier used to identify a natural person, classifying it as a direct identifier.""}]",7.21
+vehicle_sales.dealer_inventory.year@primary,[],,6.09
+vehicle_sales.dealer_inventory.mileage@primary,[],,6.46
+citizen_registry.property_tax_records.payment_status@primary,[],,5.45
+player_profiles.player_stats.stats_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column name 'stats_id' is an identifier that links to specific player statistics, which can be used to identify an identifiable natural person (a player).""}]",11.88
+vehicle_sales.customer_leads.salesperson_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The salesperson_id is an identifier that can be used to identify a specific natural person (the salesperson).""}]",10.79
+player_profiles.achievement_records.achievement_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The achievement_id is likely an indirect identifier as it links to player profiles, which are records of identifiable natural persons.""}]",12.4
+public_safety.incident_reports.incident_date@primary,[],,9.08
+public_safety.vehicle_registrations.owner_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is a direct identifier component of a natural person's name.""}]",7.11
+service_department.service_tickets.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Phone numbers are direct identifiers of natural persons.""}]",6.58
+public_safety.vehicle_registrations.plate_number@primary,[],,8.6
+service_department.service_tickets.mileage@primary,[],,5.95
+game_development.bug_tracking.reporter_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an email address, which is a direct identifier for a natural person.""}]",7.04
+service_department.parts_inventory.vehicle_model_fit@primary,[],,5.96
+service_department.parts_inventory.list_price@primary,[],,5.25
+municipal_services.service_requests.citizen_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",7.25
+game_development.patch_notes.release_date@primary,[],,5.9
+esports_operations.tournament_records.tournament_id@primary,[],,4.74
+medical_research.patient_records.primary_diagnosis@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR Article 9)""}]",7.94
+esports_operations.tournament_records.format@primary,[],,6.05
+patient_records.patient_master.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The patient_id is a unique identifier that can be used to directly identify an individual (a natural person).""}]",9.07
+medical_research.genetic_samples.collection_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column relates to genetic samples within a medical research context, making the collection date highly likely to be linked to an identifiable natural person and falls under the category of genetic/health data (Special Categories).""}]",10.59
+patient_records.patient_master.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of birth is an indirect identifier that can be used to identify a natural person.""}]",8.35
+medical_research.genetic_samples.institution@primary,[],,9.21
+patient_records.medical_history.treating_physician_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The treating_physician_id is an identifier linking to an identifiable natural person (the physician).""}]",12.19
+citizen_registry.property_tax_records.tax_rate@primary,[],,4.54
+medical_research.genetic_samples.storage_location@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column relates to genetic samples within a medical research context, making the storage location highly sensitive and potentially linking to health or genetic data (Special Category data).""}]",10.31
+patient_records.medical_history.prescribed_medications@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special category PII) relating to an identified or identifiable natural person.""}]",7.34
+citizen_registry.property_tax_records.annual_tax@primary,[],,9.91
+medical_research.genetic_samples.consent_obtained@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column relates to consent obtained for genetic samples, which is highly sensitive health/genetic data and is linked to an identifiable natural person.""}]",9.5
+patient_records.medical_history.lab_results_summary@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR Article 9)""}]",7.9
+public_safety.incident_reports.incident_id@primary,[],,7.83
+ecology.species_catalog.species_id@primary,[],,6.17
+patient_records.billing_records.payment_status@primary,[],,7.88
+public_safety.incident_reports.incident_type@primary,[],,7.72
+ecology.ecosystem_surveys.population_estimate@primary,[],,5.01
+ecology.fauna_records.animal_id@primary,[],,4.36
+public_safety.vehicle_registrations.owner_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a first name, which is a direct identifier of a natural person.""}]",5.99
+ecology.fauna_records.scientific_name@primary,[],,4.73
+medical_services.appointment_schedule.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The patient_id is an identifier used to directly identify or link to an identifiable natural person (the patient), making it a personal data element, especially in a medical context.""}]",9.46
+medical_services.appointment_schedule.appointment_type@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier/Special Category - The data is linked to a medical services schedule, which constitutes health data (Special Category under GDPR Article 9) when linked to an individual.""}]",12.53
+municipal_services.service_requests.citizen_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers of a natural person.""}]",6.99
+medical_services.prescription_records.dosage@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR Article 9), as dosage is directly related to an individual's medical treatment and health status.""}]",9.35
+municipal_services.service_requests.status@primary,[],,5.14
+genetics_research.gene_sequences.gene_name@primary,[],,9.54
+medical_services.prescription_records.quantity@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column is part of prescription records in a medical services database, making the data directly related to health information (Special Category data).""}]",9.71
+genetics_research.gene_sequences.end_position@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Genetic data, which falls under the special category of health/genetic data (GDPR Article 9)""}]",9.56
+medical_services.lab_test_results.test_code@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR Article 9), as lab test results are inherently linked to an identifiable natural person.""}]",10.94
+municipal_services.business_licenses.business_name@primary,[],,7.1
+medical_services.lab_test_results.reference_range@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR Article 9), as this column is part of medical lab test results, which are directly linked to an identifiable natural person.""}]",10.66
+genetics_research.genetic_variants.variant_id@primary,[],,8.28
+municipal_services.building_permits.applicant_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an email address, which is a direct identifier of a natural person.""}]",6.72
+genetics_research.genetic_variants.position@primary,[],,10.23
+hospital_operations.staff_schedule.employee_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an employee name, which is a direct identifier of a natural person.""}]",6.49
+municipal_services.building_permits.permit_type@primary,[],,6.37
+genetics_research.genetic_variants.population_frequency@primary,[],,8.48
+hospital_operations.staff_schedule.is_supervisor@primary,[],,8.26
+hospital_operations.room_availability.current_patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a patient identifier, which is an indirect identifier that links to an identified natural person and relates to health data (Special Category).""}]",8.93
+patient_records.patient_master.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The 'first_name' is a direct identifier (name) of an identifiable natural person.""}]",7.05
+patient_records.patient_master.primary_insurance_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The primary insurance ID is a unique identifier that can be used to directly identify or link to an identifiable natural person, especially in the context of patient records (patient_master).""}]",9.29
+life_insurance.policy_contracts.insured_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a last name, which is a direct identifier component relating to an identified or identifiable natural person.""}]",7.35
+publishing_catalog.book_titles.author_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a first name, which is a direct identifier of a natural person.""}]",7.01
+life_insurance.policy_contracts.insured_dob@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of birth is an indirect identifier of a natural person.""}]",7.23
+publishing_catalog.book_titles.isbn@primary,[],,7.67
+life_insurance.policy_contracts.relationship@primary,[],,6.99
+publishing_catalog.book_titles.publisher@primary,[],,5.0
+life_insurance.policy_contracts.issue_date@primary,[],,9.9
+medical_services.appointment_schedule.appointment_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column relates to medical services, which falls under the Special Category of health data when linked to an individual.""}]",9.07
+publishing_catalog.book_titles.is_bestseller@primary,[],,4.66
+life_insurance.policy_contracts.expiration_date@primary,[],,8.08
+medical_services.lab_test_results.unit@primary,[],,8.34
+life_insurance.policy_contracts.agent_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The agent_id is an identifier that links to a specific agent, which is an identifiable natural person (indirect identifier).""}]",9.76
+medical_services.lab_test_results.results_reported_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR Article 9), as this date is linked to a medical service record.""}]",8.36
+publishing_catalog.sales_records.sale_id@primary,[],,6.93
+auto_insurance.vehicle_policies.year@primary,[],,5.92
+insurance_claims.claims_submissions.provider_id@primary,[],,9.8
+publishing_catalog.sales_records.book_id@primary,[],,4.71
+auto_insurance.vehicle_policies.deductible@primary,[],,5.02
+insurance_claims.claims_submissions.diagnosis_codes@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR Article 9)""}]",7.29
+publishing_catalog.sales_records.retailer@primary,[],,6.94
+insurance_claims.claims_submissions.procedure_codes@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Procedure codes are strongly indicative of health data, which falls under the special category of health data (GDPR Article 9), especially when linked to a claims submission.""}]",10.61
+library_management.catalog_entries.title@primary,[],,6.27
+insurance_claims.claims_submissions.paid_amount@primary,[],,6.57
+insurance_claims.policy_holders.policy_id@primary,[],,7.11
+client_cases.client_matter.case_type@primary,[],,8.64
+insurance_claims.policy_holders.holder_dob@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of birth is an indirect identifier of a natural person.""}]",6.71
+insurance_claims.policy_holders.premium_amount@primary,[],,8.26
+client_cases.legal_documents.version_number@primary,[],,4.78
+hospital_operations.staff_schedule.employee_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The employee_id is a unique identifier used to identify an individual (a natural person) within the organization, making it a personal identifier.""}]",10.2
+element_properties.periodic_table.period@primary,[],,7.71
+hospital_operations.staff_schedule.department@primary,[],,6.38
+court_records.judgment_entries.prevailing_party@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column relates to the 'prevailing party' in court records, which typically involves the names of natural persons (direct identifiers).""}]",9.19
+hospital_operations.staff_schedule.role@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The 'role' column relates to the occupation of an individual, which is an indirect identifier under GDPR.""}]",9.46
+compliance_tracking.ethics_complaints.subject@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Context of ethics complaints suggests the 'subject' likely refers to an identified or identifiable natural person.""}]",8.09
+element_properties.compound_database.formula@primary,[],,6.83
+shipping_operations.route_optimization.distance_miles@primary,[],,5.39
+supply_chain_management.vendor_contracts.start_date@primary,[],,7.98
+life_insurance.claims_history.claim_filed_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of filing a claim is an indirect identifier that can be linked to an identifiable natural person.""}]",12.52
+supply_chain_management.delivery_schedules.delivery_status@primary,[],,5.37
+life_insurance.claims_history.status@primary,[],,8.36
+laboratory_operations.chemical_inventory.cas_number@primary,[],,6.01
+production_floor.assembly_lines.status@primary,[],,7.06
+auto_insurance.vehicle_policies.model@primary,[],,6.35
+laboratory_operations.chemical_inventory.storage_location@primary,[],,6.54
+wallet_management.wallet_addresses.wallet_address@primary,[],,10.86
+property_insurance.home_policies.coverage_limit@primary,[],,6.66
+quality_control.inspection_records.inspection_date@primary,[],,5.37
+property_insurance.home_policies.annual_premium@primary,[],,7.1
+wallet_management.transaction_history.amount@primary,[],,9.5
+supply_chain.warehouse_inventory.warehouse_id@primary,[],,4.74
+property_insurance.home_policies.policy_end@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The policy end date is sensitive personal data linked to an individual's contractual status and can be used to identify or profile a natural person.""}]",12.72
+exchange_operations.trading_pairs.high_24h@primary,[],,7.14
+supply_chain.warehouse_inventory.product_sku@primary,[],,4.73
+exchange_operations.trading_pairs.last_updated@primary,[],,5.54
+film_production.movie_catalog.runtime_minutes@primary,[],,5.19
+client_cases.client_matter.matter_id@primary,[],,7.29
+film_production.crew_staff.crew_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The crew_id functions as an identifier linking a record to a specific crew member, making it an indirect identifier.""}]",11.21
+client_cases.client_matter.attorney_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The attorney_id is an identifier that can be used to identify a natural person (the attorney).""}]",11.18
+client_cases.billing_entries.attorney_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The attorney_id is an identifier that can link to an identifiable natural person (the attorney).""}]",9.45
+exchange_operations.order_book.side@primary,[],,5.61
+cinema_operations.screen_schedule.show_date@primary,[],,8.05
+client_cases.billing_entries.hours_worked@primary,[],,8.47
+cinema_operations.ticket_sales.ticket_id@primary,[],,5.5
+client_cases.billing_entries.hourly_rate@primary,[],,6.44
+exchange_operations.user_accounts_crypto.kyc_level@primary,[],,7.81
+cinema_operations.ticket_sales.email_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers for natural persons.""}]",6.85
+exchange_operations.user_accounts_crypto.trading_enabled@primary,[],,6.24
+court_records.hearing_schedule.attorney_present@primary,[],,7.47
+artist_catalog.album_releases.release_date@primary,[],,6.96
+k12_schools.student_enrollment.school_name@primary,[],,6.48
+royalties.songwriting_credits.publisher_name@primary,[],,6.16
+shipping_operations.shipment_tracking.carrier@primary,[],,5.94
+shipping_operations.warehouse_locations.city@primary,[],,8.49
+live_performances.concert_schedule.ticket_price_min@primary,[],,4.52
+shipping_operations.warehouse_locations.manager_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.37
+k12_schools.grade_records.student_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""student_id is a unique identifier used to identify a natural person (a student).""}]",8.43
+live_performances.venue_master.venue_name@primary,[],,4.8
+live_performances.venue_master.address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an address, which is a direct identifier of a natural person.""}]",6.98
+shipping_operations.route_optimization.start_location@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Location data (start_location) can be used as an indirect identifier when linked to other route or customer data, potentially identifying a natural person.""}]",13.73
+k12_schools.class_schedule.student_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""student_id is a unique identifier that can be used to identify a natural person (a student).""}]",8.41
+veterinary_clinic.appointment_schedule.appointment_id@primary,[],,7.33
+supply_chain_management.vendor_contracts.contract_id@primary,[],,5.57
+veterinary_clinic.appointment_schedule.pet_id@primary,[],,4.9
+tutoring_services.student_tutors.record_id@primary,[],,11.18
+tutoring_services.student_tutors.session_count@primary,[],,5.65
+prescription_management.prescriptions.refills_remaining@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category Data) as it relates to a medical prescription status.""}]",8.5
+tutoring_services.session_logs.session_id@primary,[],,9.06
+quality_control.inspection_records.inspection_id@primary,[],,6.72
+property_listings.residential_listings.property_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a property address, which is a direct identifier of a location associated with a natural person.""}]",8.43
+educational_resources.textbook_inventory.copies_available@primary,[],,4.74
+agent_directory.agent_profiles.brokerage_name@primary,[],,6.31
+supply_chain.warehouse_inventory.last_received_date@primary,[],,4.67
+agent_directory.transaction_history.agent_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column agent_id is an identifier within an agent_directory, which links to an identifiable natural person (an agent).""}]",12.4
+educational_resources.technology_assets.purchase_date@primary,[],,5.62
+educational_resources.course_materials.material_id@primary,[],,7.1
+film_production.movie_catalog.director@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains names of individuals (directors), which are direct identifiers.""}]",6.56
+educational_resources.course_materials.course_id@primary,[],,5.57
+customer_analytics.purchase_history.register_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The register_number functions as a unique identifier for a customer, which can be used to identify an identifiable natural person.""}]",7.94
+film_production.movie_catalog.budget_millions@primary,[],,5.66
+educational_resources.course_materials.title@primary,[],,7.1
+customer_analytics.returns_exchanges.processed_by@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column 'processed_by' typically stores an identifier (such as a name or employee ID) linking the action to an identified or identifiable natural person.""}]",9.73
+educational_resources.course_materials.file_path@primary,[],,7.27
+inventory_management.product_master.product_id@primary,[],,4.68
+educational_resources.course_materials.is_required@primary,[],,4.28
+inventory_management.product_master.brand_name@primary,[],,3.94
+cinema_operations.screen_schedule.showtime_id@primary,[],,5.81
+utility_accounts.customer_accounts.account_type@primary,[],,6.31
+utility_accounts.customer_accounts.account_open_date@primary,[],,8.36
+store_operations.employee_shifts.shift_date@primary,[],,6.76
+cinema_operations.ticket_sales.seat_number@primary,[],,6.9
+store_operations.employee_shifts.shift_start@primary,[],,9.26
+artist_catalog.artists.real_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a first name, which is a direct identifier of a natural person.""}]",7.14
+utility_accounts.consumption_records.reading_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column reading_id links consumption records to a specific utility account, which is an indirect identifier for an identifiable natural person.""}]",12.93
+artist_catalog.artists.genre@primary,[],,5.31
+artist_catalog.album_releases.album_title@primary,[],,4.51
+user_profiles.account_holder.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of birth is an indirect identifier that can be used to identify a natural person.""}]",7.84
+royalties.royalty_payments.status@primary,[],,6.7
+user_profiles.account_holder.account_created@primary,[],,7.81
+live_performances.venue_master.seating_capacity@primary,[],,4.7
+infrastructure.transmission_lines.line_id@primary,[],,6.13
+advertising_platform.advertisers.company_name@primary,[],,6.45
+live_performances.tour_dates.total_revenue@primary,[],,4.57
+product_catalog.apparel_items.retail_price@primary,[],,4.25
+professional_teams.player_roster.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a surname, which is a direct identifier of a natural person (name).""}]",6.82
+product_catalog.apparel_items.season@primary,[],,6.29
+professional_teams.player_roster.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of birth is an indirect identifier that can be used to identify a natural person.""}]",7.34
+pet_owners.owner_registration.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers of natural persons.""}]",7.33
+product_catalog.apparel_items.is_active@primary,[],,5.14
+sports_betting.betting_lines.line_id@primary,[],,6.27
+pet_owners.pet_records.microchip_id@primary,[],,8.77
+sports_betting.wager_records.wager_id@primary,[],,7.07
+pet_owners.pet_records.spayed_neutered@primary,[],,6.02
+product_catalog.designer_profiles.designer_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column 'designer_id' is an identifier used to link to a specific designer profile, which can be used to identify an identifiable natural person.""}]",9.66
+fashion_sales.customer_measurements.customer_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""customer_id is an identifier used to directly or indirectly identify a natural person.""}]",13.53
+user_accounts.system_permissions.resource_type@primary,[],,6.91
+veterinary_clinic.appointment_schedule.status@primary,[],,8.05
+fashion_sales.customer_measurements.hip_inches@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains physical measurements (hip size), which can be considered sensitive health data under GDPR Special Categories.""}]",8.62
+user_accounts.system_permissions.granted_by@primary,[],,13.44
+user_accounts.system_permissions.is_revoked@primary,[],,8.18
+fashion_sales.order_history.order_id@primary,[],,8.54
+network_infrastructure.devices.warranty_expiry@primary,[],,6.14
+prescription_management.prescriptions.patient_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a first name, which is a direct identifier of a natural person.""}]",7.39
+fashion_sales.order_history.unit_price@primary,[],,6.29
+network_infrastructure.devices.is_production@primary,[],,4.89
+prescription_management.prescriptions.patient_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is a direct identifier of a natural person (name).""}]",7.7
+fashion_sales.order_history.total_amount@primary,[],,5.53
+prescription_management.patient_allergies.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The 'first_name' is a direct identifier of a natural person.""}]",7.06
+network_infrastructure.dns_records.record_type@primary,[],,6.37
+inventory_management.medication_inventory.form@primary,[],,7.9
+network_infrastructure.dns_records.created_date@primary,[],,7.73
+inventory_management.medication_inventory.is_controlled@primary,[],,4.99
+investment_accounts.client_portfolios.client_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a client_name, which is a direct identifier of a natural person.""}]",6.6
+investment_accounts.client_portfolios.advisor_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The advisor_id is an identifier that can be used to indirectly identify a natural person (the advisor).""}]",8.44
+software_licensing.software_licenses.license_id@primary,[],,6.57
+investment_accounts.trade_execution.total_amount@primary,[],,6.43
+software_licensing.software_licenses.seats_total@primary,[],,4.82
+investment_accounts.trade_execution.trader_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The trader_id functions as an identifier linking specific trade executions to an identifiable natural person (the trader).""}]",8.13
+software_licensing.software_licenses.seats_used@primary,[],,5.23
+software_licensing.software_licenses.purchase_date@primary,[],,6.1
+agent_directory.agent_profiles.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier (email)""}]",6.02
+corporate_accounting.general_ledger.debit_amount@primary,[],,6.49
+software_licensing.installations.installed_version@primary,[],,4.75
+agent_directory.agent_profiles.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a phone number, which is a direct identifier for a natural person.""}]",6.9
+corporate_accounting.general_ledger.posted_by@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column 'posted_by' typically stores an identifier (such as a user ID, username, or employee ID) linking an action to an individual, which constitutes personal data.""}]",11.67
+helpdesk_tickets.ticket_records.priority@primary,[],,5.69
+agent_directory.transaction_history.sale_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of transaction, which can be used for indirect identification and profiling of an individual's activities.""}]",14.27
+corporate_accounting.general_ledger.project_code@primary,[],,5.1
+helpdesk_tickets.ticket_records.subject@primary,[],,14.23
+property_management.tenant_records.tenant_id@primary,[],,7.38
+development_teams.developer_profiles.years_experience@primary,[],,8.33
+property_management.tenant_records.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a first name, which is a direct identifier of a natural person.""}]",6.84
+corporate_accounting.accounts_payable.invoice_id@primary,[],,7.88
+property_management.tenant_records.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is a direct identifier (part of a name), falling under the definition of Personal Data.""}]",6.73
+corporate_accounting.accounts_payable.vendor_name@primary,[],,7.53
+fleet_management.vehicle_inventory.assigned_driver_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an identifier (driver ID) which, in the context of fleet management, can be used to identify or link to an identifiable natural person (the driver).""}]",10.2
+property_management.tenant_records.lease_start@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The lease_start date is linked to tenant records, making it an indirect identifier that can be used to identify an identifiable natural person (the tenant).""}]",9.42
+corporate_accounting.accounts_payable.amount_paid@primary,[],,4.92
+public_transit.ridership_data.route_id@primary,[],,6.66
+property_management.tenant_records.lease_end@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The lease end date is linked to a specific tenant record, serving as indirect personal data identifying the contractual status of an identifiable natural person.""}]",9.36
+corporate_accounting.accounts_payable.payment_method@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Payment methods are highly sensitive financial data that, when linked to an account, can identify an individual.""}]",11.23
+customer_bookings.reservation_records.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a phone number, which is a direct identifier under GDPR.""}]",6.81
+property_management.tenant_records.balance_due@primary,[],,5.6
+customer_bookings.reservation_records.destination@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Location data linked to a reservation record""}]",10.32
+customer_analytics.shopper_profiles.loyalty_tier@primary,[],,7.15
+customer_analytics.purchase_history.tax_amount@primary,[],,7.16
+airline_operations.flight_schedule.flight_id@primary,[],,6.42
+customer_analytics.purchase_history.discount_applied@primary,[],,7.54
+regulatory_reporting.sec_filings.ticker_symbol@primary,[],,5.34
+airline_operations.flight_schedule.destination_airport@primary,[],,6.91
+customer_analytics.purchase_history.items_count@primary,[],,5.35
+airline_operations.flight_schedule.scheduled_arrival@primary,[],,5.1
+regulatory_reporting.audit_records.user_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The user_id is a unique identifier that can be used to identify an individual (natural person) within the system.""}]",10.48
+airline_operations.crew_assignments.role@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier (occupation/role)""}]",13.31
+customer_analytics.returns_exchanges.original_transaction_id@primary,[],,6.46
+restaurant_operations.menu_items.description@primary,[],,5.99
+hotel_operations.room_inventory.room_id@primary,[],,6.8
+customer_analytics.returns_exchanges.refund_method@primary,[],,7.02
+restaurant_operations.menu_items.prep_time_minutes@primary,[],,5.26
+hotel_operations.guest_checkin.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a phone number, which is a direct identifier of a natural person.""}]",6.49
+inventory_management.product_master.retail_price@primary,[],,4.41
+restaurant_operations.menu_items.is_vegetarian@primary,[],,5.27
+student_enrollment.student_master.home_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a home address, which is a direct identifier of a natural person.""}]",6.73
+inventory_management.product_master.is_hazmat@primary,[],,5.79
+inventory_management.stock_levels.warehouse_id@primary,[],,5.55
+restaurant_operations.employee_schedule.employee_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an employee name, which is a direct identifier of a natural person.""}]",6.39
+student_enrollment.transcript_records.credits@primary,[],,6.71
+inventory_management.stock_levels.quantity_available@primary,[],,4.34
+restaurant_operations.employee_schedule.shift_start@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains information about an employee's schedule (shift start time), which is personal data and can be used to identify an individual (indirect identifier).""}]",9.96
+academic_operations.course_catalog.department_code@primary,[],,5.14
+restaurant_operations.daily_sales.server_id@primary,[],,8.27
+store_operations.terminal_transactions.transaction_id@primary,[],,5.74
+restaurant_operations.daily_sales.table_number@primary,[],,5.08
+academic_operations.building_rooms.capacity@primary,[],,4.98
+store_operations.terminal_transactions.tax@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Tax information can serve as an indirect identifier linking a transaction or entity to an identifiable natural person.""}]",8.93
+academic_operations.degree_programs.program_id@primary,[],,6.77
+store_operations.terminal_transactions.total@primary,[],,5.7
+food_distribution.quality_inspections.supplier_id@primary,[],,5.68
+user_profiles.account_holder.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a phone number, which is a direct identifier under GDPR.""}]",6.61
+user_profiles.account_holder.bio@primary,[],,12.5
+nutrition_database.food_nutrients.carbohydrates_grams@primary,[],,6.93
+nutrition_database.diet_plans.plan_id@primary,[],,7.65
+nutrition_database.diet_plans.protein_grams@primary,[],,7.18
+advertising_platform.campaign_records.daily_budget@primary,[],,5.83
+nutrition_database.diet_plans.is_vegan@primary,[],,8.26
+professional_teams.player_roster.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The first name is a direct identifier of a natural person.""}]",7.25
+player_profiles.player_accounts.registration_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of registration can be used as an indirect identifier when linked to a specific player account, allowing for the identification of a natural person.""}]",9.21
+professional_teams.game_schedule.game_id@primary,[],,4.7
+player_profiles.player_accounts.lifetime_spend@primary,[],,7.23
+player_profiles.player_stats.game_title@primary,[],,6.52
+user_accounts.employee_directory.department@primary,[],,6.74
+player_profiles.player_stats.games_lost@primary,[],,5.42
+player_profiles.player_stats.current_level@primary,[],,8.92
+user_accounts.system_permissions.resource_name@primary,[],,10.11
+user_accounts.system_permissions.access_level@primary,[],,7.85
+player_profiles.achievement_records.player_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The player_id is an identifier used to uniquely identify a natural person (a player).""}]",10.6
+player_profiles.achievement_records.unlocked_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The date of unlocking is linked to a player profile, serving as an indirect identifier.""}]",8.78
+network_infrastructure.devices.os_version@primary,[],,4.99
+network_infrastructure.devices.last_patch_date@primary,[],,6.21
+game_development.game_titles.release_date@primary,[],,6.51
+network_infrastructure.dns_records.ttl@primary,[],,6.0
+game_development.game_titles.content_rating@primary,[],,4.59
+software_licensing.installations.install_date@primary,[],,8.45
+helpdesk_tickets.ticket_records.ticket_id@primary,[],,8.93
+game_development.bug_tracking.bug_id@primary,[],,4.71
+helpdesk_tickets.ticket_records.created_date@primary,[],,7.59
+game_development.patch_notes.patch_version@primary,[],,5.34
+esports_operations.tournament_records.winning_team@primary,[],,5.31
+esports_operations.player_contracts.is_active@primary,[],,4.74
+customer_accounts.subscriber_profiles.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier (date of birth)""}]",7.7
+customer_accounts.billing_history.invoice_id@primary,[],,7.46
+customer_accounts.billing_history.total_amount@primary,[],,5.73
+citizen_registry.civil_registry.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The 'first_name' is a direct identifier (name) relating to an identified or identifiable natural person.""}]",8.04
+network_monitoring.tower_sites.site_id@primary,[],,7.03
+network_monitoring.tower_sites.site_name@primary,[],,5.05
+citizen_registry.property_tax_records.parcel_id@primary,[],,6.75
+network_monitoring.tower_sites.longitude@primary,[],,10.18
+citizen_registry.property_tax_records.owner_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.41
+citizen_registry.property_tax_records.owner_ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier (SSN)""}]",5.63
+fleet_management.driver_records.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a surname, which is a direct identifier (name).""}]",7.24
+citizen_registry.property_tax_records.property_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a physical address, which is a direct identifier under the GDPR definition of Personal Data.""}]",7.09
+fleet_management.driver_records.license_class@primary,[],,7.8
+fleet_management.driver_records.hire_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The hire_date is an indirect identifier as it relates to the employment history of an identifiable natural person.""}]",10.74
+customer_bookings.reservation_records.travel_date@primary,[],,9.13
+public_safety.incident_reports.reporting_officer_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an identifier (reporting_officer_id) that can be used to identify a specific natural person (a reporting officer).""}]",8.33
+airline_operations.crew_assignments.assignment_id@primary,[],,8.99
+public_safety.incident_reports.suspect_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.66
+hotel_operations.room_inventory.room_type@primary,[],,5.79
+public_safety.incident_reports.description@primary,[],,7.96
+public_safety.vehicle_registrations.ssn_last_four@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains the last four digits of a Social Security Number (SSN), which is a direct identifier relating to an identified natural person.""}]",7.59
+student_enrollment.transcript_records.transcript_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The transcript_id is an identifier within a student enrollment system, linking the record to an identifiable natural person (a student).""}]",10.31
+student_enrollment.transcript_records.year@primary,[],,6.69
+municipal_services.service_requests.request_id@primary,[],,5.95
+student_enrollment.financial_aid.award_id@primary,[],,6.9
+municipal_services.business_licenses.owner_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.48
+student_enrollment.financial_aid.student_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The student_id is a unique identifier used to identify a natural person (a student).""}]",8.5
+municipal_services.business_licenses.issue_date@primary,[],,9.6
+patient_records.patient_master.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is a direct identifier relating to an identified or identifiable natural person (name).""}]",6.91
+patient_records.patient_master.allergies@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR)""}]",7.15
+patient_records.medical_history.treatment_plan@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special category under GDPR Article 9)""}]",7.66
+academic_operations.course_catalog.credits@primary,[],,4.63
+patient_records.medical_history.hospital_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category data) when linked to a patient record.""}]",9.49
+academic_operations.degree_programs.is_accredited@primary,[],,6.15
+patient_records.billing_records.procedure_description@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR), as this column is part of patient records.""}]",10.29
+patient_records.billing_records.billed_amount@primary,[],,8.1
+academic_operations.library_inventory.isbn@primary,[],,6.22
+medical_services.appointment_schedule.department@primary,[],,8.28
+academic_operations.library_inventory.call_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a phone number, which is a direct identifier.""}]",6.63
+medical_services.appointment_schedule.room_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Contextual data within a medical services appointment schedule, potentially linking the room number to an identifiable patient (indirect identifier/location data).""}]",11.12
+medical_services.appointment_schedule.status@primary,[],,9.57
+medical_services.appointment_schedule.check_in_time@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Time of service linked to a medical appointment schedule, which constitutes health-related information (Special Category data).""}]",11.95
+medical_services.prescription_records.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Patient ID is a direct identifier used to identify an individual, especially when linked to medical records (Health data).""}]",8.25
+medical_services.prescription_records.prescribing_physician_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an identifier (prescribing_physician_id) that can identify a specific natural person (the prescribing physician).""}]",12.58
+medical_services.lab_test_results.test_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column is part of a medical services database (lab_test_results). While the ID itself is an internal reference, it functions as a key identifier linking to sensitive health data, which falls under the Special Category of health data.""}]",11.45
+medical_services.lab_test_results.ordered_by@primary,[],,12.11
+insurance_claims.claims_submissions.status@primary,[],,6.96
+insurance_claims.policy_holders.termination_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The termination date is a temporal attribute linked to a specific policyholder record, contributing to the identification of a natural person.""}]",10.6
+hospital_operations.equipment_inventory.equipment_id@primary,[],,4.86
+hospital_operations.room_availability.building@primary,[],,6.29
+life_insurance.policy_contracts.policy_type@primary,[],,6.73
+life_insurance.claims_history.claim_id@primary,[],,10.95
+life_insurance.claims_history.incident_date@primary,[],,10.37
+life_insurance.claims_history.claim_amount@primary,[],,6.24
+life_insurance.claims_history.investigator_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an identifier (investigator_id) which can be used to identify or link to a specific natural person (the investigator).""}]",9.14
+life_insurance.claims_history.decision_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The date is linked to a claims_history, which is contextually linked to an identifiable natural person (indirect identifier).""}]",12.19
+auto_insurance.vehicle_policies.policy_id@primary,[],,5.8
+auto_insurance.vehicle_policies.status@primary,[],,8.79
+auto_insurance.accident_reports.other_party_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.73
+auto_insurance.accident_reports.injury_description@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column describes an injury, which constitutes health data, a special category of personal data under GDPR.""}]",8.47
+property_insurance.home_policies.owner_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.44
+property_insurance.home_policies.owner_ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a Social Security Number (SSN), which is a direct identifier of a natural person.""}]",6.68
+property_insurance.home_policies.deductible@primary,[],,8.65
+client_cases.client_matter.case_status@primary,[],,6.38
+client_cases.legal_documents.author_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.97
+client_cases.legal_documents.file_path@primary,[],,8.24
+client_cases.billing_entries.invoice_id@primary,[],,6.9
+client_cases.billing_entries.description@primary,[],,7.51
+client_cases.billing_entries.status@primary,[],,5.44
+court_records.hearing_schedule.hearing_id@primary,[],,7.88
+court_records.hearing_schedule.hearing_type@primary,[],,7.16
+court_records.judgment_entries.judgment_date@primary,[],,16.64
+compliance_tracking.regulatory_filings.filing_type@primary,[],,7.46
+compliance_tracking.regulatory_filings.status@primary,[],,8.24
+compliance_tracking.regulatory_filings.reviewer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.7
+compliance_tracking.ethics_complaints.reporter_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an email address, which is a direct identifier for a natural person.""}]",6.77
+shipping_operations.shipment_tracking.shipment_id@primary,[],,8.08
+shipping_operations.shipment_tracking.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier (name)""}]",6.41
+shipping_operations.warehouse_locations.capacity_sqft@primary,[],,4.66
+shipping_operations.route_optimization.route_id@primary,[],,5.04
+shipping_operations.route_optimization.end_location@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Location data can be used as an indirect identifier when linked to specific routes, customers, or recipients.""}]",10.39
+shipping_operations.route_optimization.estimated_time_minutes@primary,[],,5.19
+supply_chain_management.vendor_contracts.contact_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.59
+supply_chain_management.vendor_contracts.contact_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a contact phone number, which is a direct identifier of a natural person.""}]",6.71
+supply_chain_management.vendor_contracts.end_date@primary,[],,6.82
+supply_chain_management.inventory_transfers.from_warehouse_id@primary,[],,5.98
+supply_chain_management.inventory_transfers.product_sku@primary,[],,6.34
+supply_chain_management.inventory_transfers.transfer_date@primary,[],,7.57
+production_floor.assembly_lines.shift_schedule@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The shift schedule, when linked to an employee, constitutes indirect personal data (occupation/work schedule) which can be used to identify a natural person.""}]",12.53
+production_floor.assembly_lines.hourly_capacity@primary,[],,5.11
+supply_chain.purchase_orders.po_id@primary,[],,6.43
+film_production.cast_members.cast_id@primary,[],,10.15
+film_production.cast_members.movie_id@primary,[],,5.38
+film_production.cast_members.actor_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a first name, which is a direct identifier (name) of a natural person.""}]",7.52
+film_production.crew_staff.movie_id@primary,[],,6.96
+cinema_operations.ticket_sales.seat_row@primary,[],,6.84
+artist_catalog.artists.artist_id@primary,[],,7.31
+artist_catalog.artists.real_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a last name, which is a direct identifier of a natural person.""}]",7.04
+artist_catalog.artists.is_active@primary,[],,6.5
+artist_catalog.album_releases.label@primary,[],,6.19
+artist_catalog.track_listings.album_id@primary,[],,5.49
+artist_catalog.track_listings.writer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.66
+artist_catalog.track_listings.is_single@primary,[],,5.71
+royalties.royalty_payments.royalty_period@primary,[],,7.71
+royalties.royalty_payments.streams@primary,[],,8.82
+royalties.royalty_payments.payment_date@primary,[],,7.68
+royalties.songwriting_credits.writer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.41
+royalties.songwriting_credits.ownership_percentage@primary,[],,7.04
+live_performances.concert_schedule.artist_id@primary,[],,6.41
+live_performances.concert_schedule.tickets_sold@primary,[],,4.76
+live_performances.venue_master.venue_id@primary,[],,5.14
+live_performances.venue_master.city@primary,[],,7.33
+live_performances.venue_master.contact_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.73
+live_performances.venue_master.contact_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a contact phone number, which is a direct identifier under GDPR.""}]",6.67
+live_performances.tour_dates.artist_id@primary,[],,7.69
+live_performances.tour_dates.start_date@primary,[],,7.36
+pet_owners.owner_registration.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is a direct identifier (name) of an individual.""}]",6.88
+pet_owners.owner_registration.license_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The license_number functions as a unique identifier linked to an owner registration, which can be used to identify or track a natural person or entity.""}]",8.7
+pet_owners.pet_records.species@primary,[],,5.7
+pet_owners.pet_records.breed@primary,[],,4.91
+veterinary_clinic.medical_history.pet_id@primary,[],,8.14
+veterinary_clinic.medical_history.total_charge@primary,[],,10.76
+prescription_management.prescriptions.dosage@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special category under GDPR Article 9)""}]",6.74
+inventory_management.medication_inventory.drug_id@primary,[],,6.18
+inventory_management.medication_inventory.strength@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (medication strength) falls under Special Categories of Personal Data (GDPR Article 9).""}]",8.65
+property_listings.residential_listings.state@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Location data (State) linked to residential listings, which can contribute to indirect identification of a natural person.""}]",11.07
+property_listings.commercial_listings.property_name@primary,[],,8.26
+property_listings.commercial_listings.address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The address is a direct identifier under the definition of Personal Data (location data).""}]",7.04
+agent_directory.agent_profiles.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is a direct identifier of a natural person (name).""}]",7.38
+agent_directory.transaction_history.property_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a property address, which is a direct identifier under GDPR definitions.""}]",7.0
+property_management.tenant_records.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers of natural persons.""}]",7.06
+property_management.maintenance_requests.issue_type@primary,[],,7.11
+property_management.maintenance_requests.description@primary,[],,10.81
+property_management.maintenance_requests.priority@primary,[],,5.95
+customer_analytics.shopper_profiles.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The 'first_name' is a direct identifier of a natural person.""}]",6.95
+customer_analytics.shopper_profiles.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is a direct identifier (name) relating to an identified or identifiable natural person.""}]",7.41
+customer_analytics.shopper_profiles.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a phone number, which is a direct identifier relating to an identifiable natural person.""}]",6.68
+customer_analytics.shopper_profiles.state@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The state is an indirect identifier (location data) that can be used in combination with other profile information to identify a natural person.""}]",9.79
+customer_analytics.purchase_history.customer_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column customer_id is a unique identifier used to track a specific customer, allowing for the identification of a natural person.""}]",8.57
+customer_analytics.returns_exchanges.customer_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a unique identifier (customer_id) which can be used to identify or link to an identifiable natural person (the customer).""}]",9.14
+customer_analytics.returns_exchanges.original_amount@primary,[],,5.31
+customer_analytics.returns_exchanges.refund_amount@primary,[],,9.11
+inventory_management.product_master.product_name@primary,[],,6.5
+inventory_management.purchase_orders.po_number@primary,[],,6.38
+inventory_management.purchase_orders.supplier_id@primary,[],,5.84
+inventory_management.purchase_orders.order_date@primary,[],,8.32
+inventory_management.purchase_orders.expected_delivery@primary,[],,7.57
+inventory_management.purchase_orders.status@primary,[],,5.6
+inventory_management.purchase_orders.total_cost@primary,[],,5.71
+store_operations.store_locations.city@primary,[],,8.39
+store_operations.store_locations.manager_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.68
+store_operations.store_locations.opening_date@primary,[],,6.55
+store_operations.store_locations.square_footage@primary,[],,4.96
+user_profiles.account_holder.username@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The username is an identifier used to identify a specific natural person (account holder) within the system, making it personal data.""}]",8.68
+user_profiles.follower_connections.followed_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column tracks a date related to follower connections, which constitutes behavioral data that can be used for indirect identification and profiling of a natural person.""}]",11.51
+content_posts.posts.post_id@primary,[],,5.18
+content_posts.posts.likes_count@primary,[],,4.78
+advertising_platform.advertisers.advertiser_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an identifier (advertiser_id) which, in the context of the 'advertisers' table, functions as a unique identifier linking to an identifiable natural person.""}]",12.11
+advertising_platform.advertisers.contact_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.63
+advertising_platform.advertisers.credit_limit@primary,[],,8.86
+advertising_platform.campaign_records.campaign_id@primary,[],,6.7
+advertising_platform.campaign_records.campaign_name@primary,[],,7.36
+advertising_platform.campaign_records.impressions@primary,[],,6.91
+professional_teams.game_schedule.home_team@primary,[],,4.93
+professional_teams.game_schedule.sport_type@primary,[],,4.93
+sports_betting.betting_lines.game_id@primary,[],,6.26
+sports_betting.betting_lines.line_value@primary,[],,5.17
+sports_betting.wager_records.customer_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The customer_id is an identifier that can be used to directly or indirectly identify a natural person (a customer).""}]",9.56
+sports_betting.wager_records.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a customer name, which is a direct identifier of a natural person.""}]",7.4
+sports_betting.wager_records.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers of natural persons.""}]",7.16
+user_accounts.employee_directory.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The 'first_name' is a direct identifier (name) of an individual, falling under the definition of Personal Data.""}]",6.44
+user_accounts.employee_directory.email_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an email address, which is a direct identifier of a natural person.""}]",6.38
+user_accounts.employee_directory.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a phone number, which is a direct identifier under GDPR.""}]",7.04
+user_accounts.system_permissions.expiration_date@primary,[],,13.08
+user_accounts.password_history.user_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The user_id is a unique identifier used to identify a natural person.""}]",8.8
+network_infrastructure.devices.ip_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier (IP address)""}]",6.55
+network_infrastructure.devices.serial_number@primary,[],,6.75
+network_infrastructure.dns_records.zone_name@primary,[],,5.18
+network_infrastructure.dns_records.modified_date@primary,[],,8.39
+software_licensing.software_licenses.software_name@primary,[],,5.26
+software_licensing.software_licenses.annual_cost@primary,[],,4.71
+software_licensing.installations.install_id@primary,[],,7.52
+software_licensing.installations.device_id@primary,[],,6.87
+helpdesk_tickets.ticket_records.status@primary,[],,5.52
+development_teams.developer_profiles.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier (email)""}]",6.56
+development_teams.developer_profiles.team_name@primary,[],,5.37
+development_teams.project_assignments.developer_id@primary,[],,9.85
+development_teams.project_assignments.role_on_project@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier (occupation/employment status)""}]",10.72
+development_teams.project_assignments.estimated_hours@primary,[],,6.62
+development_teams.project_assignments.actual_hours@primary,[],,4.94
+customer_accounts.subscriber_profiles.subscriber_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The subscriber_id is a unique identifier used to identify and link to a specific natural person's profile.""}]",10.79
+customer_accounts.subscriber_profiles.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is a direct identifier (name) relating to an identified or identifiable natural person.""}]",7.55
+customer_accounts.billing_history.billing_period@primary,[],,6.3
+customer_accounts.billing_history.amount_paid@primary,[],,9.21
+network_monitoring.tower_sites.tower_height_ft@primary,[],,4.89
+network_monitoring.signal_readings.signal_strength_dbm@primary,[],,4.47
+network_monitoring.signal_readings.connected_users@primary,[],,8.56
+network_monitoring.signal_readings.latency_ms@primary,[],,4.77
+fleet_management.vehicle_inventory.vehicle_type@primary,[],,4.79
+fleet_management.vehicle_inventory.status@primary,[],,5.5
+fleet_management.driver_records.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a first name, which is a direct identifier (name) of a natural person.""}]",7.51
+public_transit.transit_routes.end_stop@primary,[],,7.06
+customer_bookings.reservation_records.booking_id@primary,[],,8.76
+customer_bookings.reservation_records.email_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The email_address is a direct identifier for an identifiable natural person, falling under the definition of PII.""}]",6.95
+customer_bookings.reservation_records.booking_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier (date of transaction), which can be used in combination with other data to identify an individual.""}]",12.28
+airline_operations.flight_schedule.available_seats@primary,[],,4.81
+hotel_operations.guest_checkin.guest_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a first name, which is a direct identifier of a natural person.""}]",6.98
+hotel_operations.guest_checkin.checkout_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The checkout date is linked to a specific guest record, making it an indirect identifier that can be used to identify the natural person (the guest).""}]",9.1
+student_enrollment.student_master.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is a direct identifier used to identify a natural person.""}]",7.24
+student_enrollment.student_master.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of birth is an indirect identifier that can be used to identify a natural person.""}]",7.33
+student_enrollment.student_master.ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""SSN is a direct identifier relating to an identified or identifiable natural person.""}]",6.47
+student_enrollment.student_master.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers of natural persons.""}]",7.33
+student_enrollment.transcript_records.course_id@primary,[],,7.13
+student_enrollment.transcript_records.course_name@primary,[],,5.93
+student_enrollment.financial_aid.state_award@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The data is linked within a student enrollment context, suggesting it can be used to identify an individual (indirect identifier).""}]",9.44
+student_enrollment.financial_aid.institutional_award@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column is part of a student enrollment system and links specific awards to an identifiable natural person (the student).""}]",9.03
+student_enrollment.financial_aid.disbursement_date@primary,[],,6.0
+faculty_hr.faculty_directory.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The 'last_name' column contains a component of a full name, which is a direct identifier under the definition of Personal Data.""}]",7.62
+faculty_hr.payroll_records.pay_period@primary,[],,6.01
+faculty_hr.payroll_records.summer_salary@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains financial data (salary) from payroll records, which is sensitive personal data that can be used to identify or profile an individual.""}]",10.68
+academic_operations.degree_programs.degree_type@primary,[],,5.63
+academic_operations.degree_programs.department@primary,[],,6.53
+academic_operations.library_inventory.subject_area@primary,[],,5.88
+aircraft_missions.spacecraft_registry.operator_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",7.66
+aircraft_missions.spacecraft_registry.mission_objectives@primary,[],,6.2
+aircraft_missions.launch_operations.launch_id@primary,[],,5.89
+aviation_fleet.airplane_inventory.model_name@primary,[],,5.46
+aviation_fleet.flight_plans.flight_id@primary,[],,6.9
+aviation_fleet.flight_plans.origin_airport@primary,[],,8.57
+aviation_fleet.flight_plans.scheduled_departure@primary,[],,7.89
+aviation_fleet.flight_plans.fuel_needed_lbs@primary,[],,7.15
+aviation_fleet.pilot_certifications.medical_expiry@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR Article 9)""}]",7.64
+aviation_fleet.pilot_certifications.total_flight_hours@primary,[],,7.53
+farm_operations.field_inventory.irrigation_type@primary,[],,5.03
+farm_operations.harvest_records.total_revenue@primary,[],,5.31
+livestock_management.animal_herd.birth_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a date of birth, which is defined as an indirect identifier under the PII definition.""}]",10.21
+livestock_management.feeding_schedules.animal_id@primary,[],,4.13
+livestock_management.feeding_schedules.quantity_lbs@primary,[],,5.2
+livestock_management.feeding_schedules.feeding_time@primary,[],,6.2
+agricultural_inventory.equipment_registry.equipment_type@primary,[],,5.12
+agricultural_inventory.equipment_registry.year_purchased@primary,[],,6.11
+agricultural_inventory.chemical_storage.requires_special_handling@primary,[],,6.87
+celestial_catalog.star_systems.galaxy@primary,[],,5.65
+celestial_catalog.star_systems.distance_light_years@primary,[],,4.08
+celestial_catalog.star_systems.number_of_planets@primary,[],,4.16
+celestial_catalog.exoplanets.planet_id@primary,[],,4.74
+celestial_catalog.exoplanets.planet_name@primary,[],,5.19
+celestial_catalog.exoplanets.is_habitable@primary,[],,4.65
+celestial_catalog.moon_catalog.planet_id@primary,[],,5.35
+observation_logs.telescope_sessions.observation_date@primary,[],,8.26
+observation_logs.telescope_sessions.weather_conditions@primary,[],,4.57
+observation_logs.image_archive.filter_used@primary,[],,9.27
+vehicle_sales.customer_leads.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers of natural persons.""}]",7.11
+vehicle_sales.customer_leads.phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a phone number, which is a direct identifier for an identifiable natural person.""}]",6.95
+vehicle_sales.customer_leads.trade_in_vin@primary,[],,6.7
+service_department.service_tickets.ticket_id@primary,[],,7.63
+service_department.service_tickets.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a customer name, which is a direct identifier of a natural person.""}]",7.13
+service_department.parts_inventory.part_id@primary,[],,5.87
+service_department.parts_inventory.quantity_on_hand@primary,[],,4.7
+service_department.parts_inventory.supplier_name@primary,[],,6.7
+medical_research.patient_records.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The 'first_name' is a direct identifier (name) of an identifiable natural person.""}]",7.99
+medical_research.patient_records.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier (name component)""}]",8.19
+medical_research.genetic_samples.source_organism@primary,[],,8.61
+ecology.species_catalog.scientific_name@primary,[],,4.68
+ecology.species_catalog.family@primary,[],,6.77
+ecology.species_catalog.is_endangered@primary,[],,5.33
+ecology.ecosystem_surveys.park_id@primary,[],,6.02
+ecology.ecosystem_surveys.observer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.58
+ecology.ecosystem_surveys.habitat_type@primary,[],,4.92
+ecology.fauna_records.class@primary,[],,6.29
+ecology.fauna_records.avg_lifespan_years@primary,[],,4.82
+ecology.fauna_records.is_endangered@primary,[],,4.93
+genetics_research.gene_sequences.chromosome@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Genetic data, which falls under the Special Categories of personal data (GDPR Article 9 - Genetic data)""}]",10.7
+genetics_research.gene_sequences.start_position@primary,[],,8.42
+genetics_research.gene_sequences.function_description@primary,[],,7.62
+genetics_research.gene_sequences.related_diseases@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data and genetic data (Special categories under GDPR)""}]",8.15
+genetics_research.genetic_variants.gene_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Genetic data (Special category data under GDPR Article 9)""}]",8.53
+publishing_catalog.sales_records.sale_date@primary,[],,8.77
+publishing_catalog.sales_records.units_sold@primary,[],,4.95
+library_management.catalog_entries.isbn@primary,[],,8.02
+library_management.catalog_entries.call_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier (phone number)""}]",6.47
+library_management.catalog_entries.total_copies@primary,[],,5.03
+library_management.borrower_accounts.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a phone number, which is a direct identifier of a natural person.""}]",6.89
+library_management.loan_transactions.loan_id@primary,[],,7.11
+library_management.loan_transactions.late_days@primary,[],,7.42
+element_properties.compound_database.compound_id@primary,[],,6.54
+element_properties.compound_database.state_at_room_temp@primary,[],,4.64
+laboratory_operations.chemical_inventory.purity_percent@primary,[],,4.92
+wallet_management.wallet_addresses.created_date@primary,[],,8.2
+wallet_management.transaction_history.tx_hash@primary,[],,6.9
+wallet_management.transaction_history.direction@primary,[],,7.02
+wallet_management.transaction_history.counterparty_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an address, which is a direct identifier of a natural person.""}]",7.04
+exchange_operations.trading_pairs.pair_id@primary,[],,5.86
+exchange_operations.trading_pairs.base_currency@primary,[],,5.28
+exchange_operations.order_book.quantity@primary,[],,4.75
+exchange_operations.user_accounts_crypto.user_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The user_id is a unique identifier linking to an identified or identifiable natural person (user account).""}]",11.77
+k12_schools.student_enrollment.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The 'first_name' is a direct identifier relating to an identified or identifiable natural person (name).""}]",6.14
+k12_schools.student_enrollment.guardian_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an email address, which is a direct identifier for an identifiable natural person.""}]",6.21
+k12_schools.class_schedule.schedule_id@primary,[],,4.68
+k12_schools.class_schedule.course_name@primary,[],,6.84
+tutoring_services.student_tutors.student_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.38
+tutoring_services.student_tutors.tutor_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column 'tutor_id' functions as an identifier linking to an individual (a tutor), making it personal data.""}]",9.01
+tutoring_services.student_tutors.status@primary,[],,9.99
+tutoring_services.session_logs.session_date@primary,[],,8.34
+educational_resources.textbook_inventory.book_id@primary,[],,4.82
+educational_resources.textbook_inventory.author@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The 'author' column typically contains the name of an individual, which is a direct identifier of a natural person.""}]",7.51
+educational_resources.textbook_inventory.isbn@primary,[],,4.36
+educational_resources.textbook_inventory.subject@primary,[],,6.99
+educational_resources.textbook_inventory.copies_owned@primary,[],,4.23
+educational_resources.technology_assets.assigned_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.37
+utility_accounts.customer_accounts.service_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a service address, which is a direct identifier under GDPR definitions.""}]",7.0
+utility_accounts.consumption_records.meter_read_date@primary,[],,8.95
+infrastructure.power_plants.plant_type@primary,[],,4.62
+infrastructure.power_plants.capacity_mw@primary,[],,4.96
+infrastructure.substation_monitoring.substation_name@primary,[],,6.55
+infrastructure.substation_monitoring.load_percent@primary,[],,4.79
+product_catalog.designer_profiles.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Email addresses are direct identifiers of natural persons.""}]",6.93
+fashion_sales.customer_measurements.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier (name)""}]",6.93
+fashion_sales.order_history.customer_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The customer_id is a unique identifier that can be used to identify or link to an identifiable natural person (customer).""}]",9.07
+fashion_sales.order_history.color@primary,[],,5.43
+investment_accounts.client_portfolios.account_type@primary,[],,6.05
+investment_accounts.trade_execution.portfolio_id@primary,[],,11.17
+investment_accounts.trade_execution.security_symbol@primary,[],,6.18
+investment_accounts.trade_execution.transaction_type@primary,[],,6.9
+investment_accounts.trade_execution.quantity@primary,[],,4.91
+investment_accounts.trade_execution.price_per_share@primary,[],,4.86
+investment_accounts.trade_execution.execution_venue@primary,[],,7.74
+investment_accounts.dividend_payments.reinvestment_flag@primary,[],,5.94
+corporate_accounting.general_ledger.account_name@primary,[],,12.09
+corporate_accounting.general_ledger.credit_amount@primary,[],,8.19
+corporate_accounting.general_ledger.journal_entry_id@primary,[],,6.13
+corporate_accounting.general_ledger.approval_status@primary,[],,6.57
+corporate_accounting.accounts_payable.invoice_amount@primary,[],,4.81
+regulatory_reporting.sec_filings.filing_id@primary,[],,8.05
+regulatory_reporting.sec_filings.company_name@primary,[],,5.21
+regulatory_reporting.sec_filings.fiscal_year@primary,[],,7.18
+regulatory_reporting.sec_filings.filing_date@primary,[],,7.08
+regulatory_reporting.sec_filings.filed_by_user@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column 'filed_by_user' contains an identifier linking the filing to a specific natural person (the user), which qualifies as personal data.""}]",8.97
+regulatory_reporting.audit_records.audit_id@primary,[],,8.78
+regulatory_reporting.audit_records.action_type@primary,[],,9.23
+regulatory_reporting.audit_records.ip_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an IP address, which is explicitly listed as a direct identifier for Personal Data under the provided definition.""}]",6.99
+restaurant_operations.menu_items.allergens@primary,[],,5.19
+restaurant_operations.employee_schedule.schedule_id@primary,[],,5.41
+restaurant_operations.employee_schedule.role@primary,[],,8.99
+restaurant_operations.employee_schedule.shift_date@primary,[],,10.22
+restaurant_operations.employee_schedule.shift_end@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column relates to an employee's schedule, which constitutes indirect personal data (occupation/work pattern) when linked to an employee identifier.""}]",12.95
+restaurant_operations.daily_sales.transaction_date@primary,[],,6.95
+restaurant_operations.daily_sales.unit_price@primary,[],,5.36
+food_distribution.supplier_inventory.contact_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.88
+food_distribution.supplier_inventory.lead_time_days@primary,[],,5.0
+nutrition_database.food_nutrients.food_id@primary,[],,5.44
+nutrition_database.food_nutrients.fat_grams@primary,[],,5.64
+nutrition_database.food_nutrients.sugar_grams@primary,[],,4.86
+nutrition_database.diet_plans.plan_name@primary,[],,6.39
+nutrition_database.diet_plans.carbs_grams@primary,[],,6.87
+nutrition_database.diet_plans.is_keto@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column relates to diet plans, which constitutes health data (Special Category under GDPR).""}]",12.26
+player_profiles.player_accounts.username@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The username is an identifier used to identify a specific natural person (the account holder).""}]",9.28
+player_profiles.player_accounts.email_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The email_address is a direct identifier relating to an identified or identifiable natural person.""}]",6.42
+player_profiles.player_stats.games_won@primary,[],,5.44
+player_profiles.player_stats.achievement_count@primary,[],,5.05
+player_profiles.achievement_records.game_title@primary,[],,7.4
+player_profiles.achievement_records.points_value@primary,[],,5.83
+player_profiles.achievement_records.rarity_percent@primary,[],,6.89
+game_development.game_titles.game_id@primary,[],,5.28
+game_development.game_titles.game_title@primary,[],,4.31
+game_development.game_titles.genre@primary,[],,4.95
+game_development.game_titles.platforms@primary,[],,4.53
+game_development.bug_tracking.assigned_developer@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column 'assigned_developer' likely contains personal identifiers (names or unique IDs) relating to an identified or identifiable natural person.""}]",8.1
+game_development.patch_notes.game_id@primary,[],,4.91
+game_development.patch_notes.fixes@primary,[],,7.64
+esports_operations.tournament_records.tournament_name@primary,[],,5.45
+esports_operations.tournament_records.start_date@primary,[],,8.31
+esports_operations.tournament_records.prize_pool@primary,[],,4.98
+esports_operations.player_contracts.contract_id@primary,[],,5.86
+esports_operations.player_contracts.start_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column start_date, in the context of a player_contracts table, functions as an indirect identifier linking to an identifiable natural person (the player).""}]",12.73
+esports_operations.player_contracts.agent_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.76
+citizen_registry.civil_registry.state@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column is part of a civil_registry, which links location data to an identifiable natural person (indirect identifier).""}]",9.71
+citizen_registry.civil_registry.zip_code@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The zip_code is location data that, when linked to other data in a civil registry, can be used to identify an identifiable natural person (indirect identifier).""}]",8.54
+citizen_registry.civil_registry.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier (phone number)""}]",6.26
+citizen_registry.property_tax_records.due_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The due_date is linked to property tax records in a citizen registry, implying a potential link to an identifiable natural person.""}]",11.02
+public_safety.vehicle_registrations.registration_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The registration_id, when linked to vehicle_registrations, functions as an indirect identifier that can be used to identify or link to a natural person (the vehicle owner).""}]",12.48
+public_safety.vehicle_registrations.model@primary,[],,7.79
+public_safety.vehicle_registrations.expiration_date@primary,[],,9.08
+municipal_services.service_requests.citizen_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The citizen_id is a unique identifier that can be used to directly identify or link to an identifiable natural person.""}]",7.37
+municipal_services.service_requests.service_type@primary,[],,5.51
+municipal_services.service_requests.location@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Location data, especially when linked to service requests, can serve as an indirect identifier relating to an identifiable natural person (e.g., residence or service location).""}]",9.72
+municipal_services.service_requests.description@primary,[],,9.32
+municipal_services.service_requests.priority@primary,[],,8.83
+municipal_services.business_licenses.license_id@primary,[],,9.34
+municipal_services.business_licenses.is_active@primary,[],,5.06
+municipal_services.building_permits.permit_id@primary,[],,7.31
+municipal_services.building_permits.applicant_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.75
+municipal_services.building_permits.estimated_cost@primary,[],,5.29
+municipal_services.building_permits.application_date@primary,[],,6.66
+municipal_services.building_permits.approval_date@primary,[],,8.45
+patient_records.patient_master.home_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The home address is a direct identifier relating to an identifiable natural person.""}]",6.86
+patient_records.patient_master.emergency_contact_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",7.27
+patient_records.medical_history.record_id@primary,[],,9.99
+patient_records.medical_history.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The patient_id is an identifier used to link medical history to an identifiable natural person, making it an indirect identifier.""}]",9.52
+patient_records.billing_records.procedure_code@primary,[],,12.57
+medical_services.prescription_records.medication_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR Article 9), as medication names are directly linked to an individual's medical history.""}]",7.67
+medical_services.prescription_records.pharmacy_id@primary,[],,6.29
+medical_services.prescription_records.date_prescribed@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR Article 9)""}]",7.81
+medical_services.prescription_records.expiration_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The expiration date in the context of prescription records is highly sensitive as it relates directly to an individual's health and medical history (Special Category data under GDPR Article 9).""}]",8.1
+medical_services.lab_test_results.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Patient ID is an identifier that links to health records, which constitutes Special Category data under GDPR.""}]",8.59
+medical_services.lab_test_results.test_type@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR Article 9), as test results are intrinsically linked to an identifiable natural person.""}]",9.1
+medical_services.lab_test_results.is_abnormal@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR Article 9)""}]",9.89
+insurance_claims.claims_submissions.patient_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The patient_id is a unique identifier used to identify an individual (a natural person) within the context of insurance claims, making it a direct or indirect identifier.""}]",8.09
+insurance_claims.claims_submissions.submission_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of submission can serve as an indirect identifier when linked to a specific claim record, potentially identifying the natural person making the submission.""}]",9.65
+insurance_claims.claims_submissions.patient_copay@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column relates to financial data associated with a patient record (claims_submissions), which constitutes sensitive health-related information (Special Category data under GDPR).""}]",11.2
+insurance_claims.claims_submissions.denial_reason@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The denial reason, in the context of insurance claims, often relates directly to the claimant's health status or medical history, which constitutes Special Category data (Health data).""}]",11.24
+insurance_claims.policy_holders.holder_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a first name, which is a direct identifier (name).""}]",6.89
+insurance_claims.policy_holders.holder_last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a last name, which is a direct identifier of a natural person.""}]",7.48
+insurance_claims.policy_holders.holder_ssn@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier (SSN)""}]",5.71
+insurance_claims.policy_holders.group_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The group_number is linked to policy_holders, serving as an identifier for an identifiable natural person.""}]",8.95
+insurance_claims.policy_holders.deductible_remaining@primary,[],,8.05
+hospital_operations.staff_schedule.shift_id@primary,[],,8.27
+hospital_operations.equipment_inventory.status@primary,[],,7.08
+hospital_operations.room_availability.room_id@primary,[],,4.93
+hospital_operations.room_availability.room_type@primary,[],,6.98
+hospital_operations.room_availability.floor@primary,[],,6.0
+hospital_operations.room_availability.is_occupied@primary,[],,5.71
+life_insurance.policy_contracts.policy_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The policy number acts as an indirect identifier linking a specific contract to an identifiable natural person.""}]",10.38
+life_insurance.policy_contracts.insured_first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier (name)""}]",6.5
+life_insurance.policy_contracts.coverage_amount@primary,[],,5.5
+life_insurance.claims_history.policy_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Policy numbers, especially when linked to claims history, function as indirect identifiers that can be used to identify an individual (a natural person) in the context of a specific contract or claim history.""}]",9.48
+life_insurance.claims_history.claimant_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",7.01
+auto_insurance.vehicle_policies.customer_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a customer phone number, which is a direct identifier.""}]",6.75
+auto_insurance.vehicle_policies.coverage_type@primary,[],,5.08
+auto_insurance.vehicle_policies.effective_date@primary,[],,8.19
+auto_insurance.accident_reports.report_id@primary,[],,7.34
+auto_insurance.accident_reports.policy_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The policy_id is a unique identifier that links to specific records, allowing for the identification of an individual's insurance contract and associated personal data.""}]",11.45
+auto_insurance.accident_reports.police_report_number@primary,[],,8.94
+property_insurance.home_policies.policy_id@primary,[],,7.97
+property_insurance.home_policies.property_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a property address, which is a direct identifier of a natural person or property owner.""}]",7.5
+property_insurance.home_policies.property_value@primary,[],,6.97
+property_insurance.home_policies.home_features@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column is part of a home_policies table, implying the features are linked to an identifiable property or policyholder, making the data potentially indirectly identifying.""}]",12.34
+client_cases.client_matter.jurisdiction@primary,[],,7.49
+client_cases.client_matter.case_description@primary,[],,8.32
+client_cases.legal_documents.matter_id@primary,[],,7.2
+client_cases.billing_entries.total_amount@primary,[],,5.17
+court_records.hearing_schedule.case_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The case_number is an administrative identifier within court records, which can be used to identify or link to specific legal proceedings involving natural persons.""}]",13.34
+court_records.hearing_schedule.court_name@primary,[],,7.17
+court_records.hearing_schedule.scheduled_date@primary,[],,9.35
+compliance_tracking.regulatory_filings.entity_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column name 'entity_name' suggests the storage of names, which can identify natural persons or legal entities.""}]",17.72
+compliance_tracking.ethics_complaints.description@primary,[],,9.37
+shipping_operations.shipment_tracking.order_number@primary,[],,6.43
+shipping_operations.shipment_tracking.customer_address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a customer address, which is considered personal data and can directly identify an individual.""}]",7.51
+shipping_operations.shipment_tracking.status@primary,[],,6.66
+shipping_operations.shipment_tracking.ship_date@primary,[],,5.64
+shipping_operations.warehouse_locations.address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an address, which is explicitly listed as a direct identifier of a natural person under the PII definition.""}]",7.56
+supply_chain_management.vendor_contracts.contact_email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Direct identifier (email address)""}]",6.22
+supply_chain_management.inventory_transfers.status@primary,[],,7.57
+supply_chain_management.delivery_schedules.shipment_id@primary,[],,7.3
+supply_chain_management.delivery_schedules.delivery_date@primary,[],,6.75
+supply_chain_management.delivery_schedules.time_slot@primary,[],,5.07
+supply_chain_management.delivery_schedules.driver_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",6.98
+production_floor.assembly_lines.line_id@primary,[],,5.29
+production_floor.assembly_lines.line_name@primary,[],,4.69
+production_floor.assembly_lines.location@primary,[],,7.72
+production_floor.employee_shifts.employee_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Employee ID is a unique identifier that can be used to directly identify an individual (natural person).""}]",8.1
+production_floor.employee_shifts.line_id@primary,[],,7.46
+quality_control.inspection_records.quantity_inspected@primary,[],,4.76
+quality_control.inspection_records.quantity_failed@primary,[],,4.57
+quality_control.inspection_records.defect_types@primary,[],,5.71
+quality_control.inspection_records.result@primary,[],,9.55
+quality_control.equipment_maintenance.equipment_id@primary,[],,4.9
+quality_control.equipment_maintenance.equipment_name@primary,[],,6.93
+quality_control.equipment_maintenance.serial_number@primary,[],,6.82
+quality_control.equipment_maintenance.maintenance_cost@primary,[],,5.19
+supply_chain.purchase_orders.status@primary,[],,7.15
+supply_chain.warehouse_inventory.quantity_reserved@primary,[],,4.24
+film_production.cast_members.role_name@primary,[],,7.21
+film_production.cast_members.salary@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Salary is sensitive personal data (financial information) directly related to an identified natural person (cast member).""}]",9.71
+film_production.crew_staff.role@primary,[],,8.49
+cinema_operations.screen_schedule.show_time@primary,[],,5.14
+cinema_operations.screen_schedule.ticket_price@primary,[],,5.77
+cinema_operations.ticket_sales.customer_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a customer's name, which is a direct identifier of a natural person.""}]",6.69
+cinema_operations.ticket_sales.amount_paid@primary,[],,5.34
+artist_catalog.album_releases.genre@primary,[],,5.22
+royalties.royalty_payments.payment_id@primary,[],,8.57
+royalties.royalty_payments.rate_per_stream@primary,[],,5.51
+royalties.royalty_payments.agency_fee@primary,[],,6.07
+royalties.royalty_payments.net_payment@primary,[],,8.25
+royalties.songwriting_credits.credit_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column 'credit_id' functions as an identifier within the context of songwriting credits and royalties, which can be used to identify an individual (the songwriter).""}]",10.41
+live_performances.concert_schedule.venue_name@primary,[],,4.69
+live_performances.concert_schedule.capacity@primary,[],,4.64
+live_performances.tour_dates.tour_name@primary,[],,5.48
+live_performances.tour_dates.end_date@primary,[],,8.29
+pet_owners.owner_registration.address@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an address, which is a direct identifier under the definition of Personal Data.""}]",6.81
+pet_owners.pet_records.pet_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which can serve as an indirect identifier when linked to owner records (pet_owners table).""}]",13.15
+veterinary_clinic.appointment_schedule.owner_phone@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Phone numbers are direct identifiers of a natural person.""}]",7.54
+veterinary_clinic.appointment_schedule.doctor_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a name, which is a direct identifier of a natural person.""}]",5.84
+veterinary_clinic.medical_history.record_id@primary,[],,9.72
+veterinary_clinic.medical_history.treatment@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column relates to medical history and treatment, which constitutes health data, a special category of personal data under GDPR.""}]",9.04
+prescription_management.prescriptions.date_of_birth@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of birth is an indirect identifier and can be used to identify a natural person, and is related to health data.""}]",7.16
+prescription_management.prescriptions.medication_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (Special Category under GDPR Article 9)""}]",7.0
+prescription_management.prescriptions.ndc_code@primary,[],,7.99
+prescription_management.prescriptions.date_written@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Health data (date of prescription)""}]",8.46
+property_listings.commercial_listings.square_feet@primary,[],,4.74
+property_listings.commercial_listings.is_available@primary,[],,4.12
+agent_directory.transaction_history.commission_amount@primary,[],,7.57
+property_management.tenant_records.unit_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Unit number in tenant records is an indirect identifier linking to an identifiable natural person (the tenant).""}]",10.07
+property_management.maintenance_requests.request_id@primary,[],,6.33
+property_management.maintenance_requests.unit_number@primary,[],,7.01
+property_management.maintenance_requests.status@primary,[],,6.3
+customer_analytics.shopper_profiles.customer_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The customer_id is an identifier used to link records to an identifiable natural person (shopper), making it an indirect identifier.""}]",10.05
+customer_analytics.shopper_profiles.loyalty_points@primary,[],,4.52
+customer_analytics.shopper_profiles.signup_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier - Date of activity linked to a specific profile.""}]",13.78
+customer_analytics.shopper_profiles.total_lifetime_value@primary,[],,4.5
+customer_analytics.shopper_profiles.preferred_store_id@primary,[],,7.49
+customer_analytics.purchase_history.cashier_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an identifier (cashier_id) which, in the context of a purchase history, can be used to link data back to an identified natural person or transaction.""}]",11.17
+customer_analytics.returns_exchanges.return_id@primary,[],,7.31
+inventory_management.product_master.upc_code@primary,[],,4.97
+inventory_management.product_master.category@primary,[],,5.08
+inventory_management.stock_levels.stock_id@primary,[],,4.65
+inventory_management.stock_levels.quantity_on_hand@primary,[],,4.59
+inventory_management.stock_levels.quantity_reserved@primary,[],,4.55
+inventory_management.stock_levels.last_sale_date@primary,[],,6.45
+store_operations.store_locations.store_name@primary,[],,6.06
+store_operations.store_locations.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a phone number, which is a direct identifier under GDPR.""}]",6.41
+store_operations.employee_shifts.employee_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The employee_id is a unique identifier that can be used to directly or indirectly identify a natural person (an employee).""}]",8.1
+store_operations.employee_shifts.employee_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an employee name, which is a direct identifier of a natural person.""}]",6.61
+store_operations.employee_shifts.shift_end@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Indirect identifier (work schedule, linked to an employee record)""}]",13.44
+store_operations.terminal_transactions.subtotal@primary,[],,6.13
+store_operations.terminal_transactions.tender_type@primary,[],,4.83
+user_profiles.account_holder.user_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The user_id is a unique identifier used to identify a natural person within the system, qualifying it as a direct or indirect identifier.""}]",10.26
+user_profiles.account_holder.email@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains an email address, which is a direct identifier of a natural person.""}]",6.68
+user_profiles.account_holder.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a first name, which is a direct identifier of a natural person.""}]",6.99
+user_profiles.account_holder.last_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The last name is a direct identifier component (name) relating to an identified or identifiable natural person.""}]",6.92
+user_profiles.follower_connections.connection_id@primary,[],,6.51
+user_profiles.follower_connections.user_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The user_id is a unique identifier used to identify a specific natural person within the system, making it personal data.""}]",9.21
+content_posts.posts.user_id@primary,[],,9.65
+content_posts.posts.post_type@primary,[],,5.75
+advertising_platform.campaign_records.start_date@primary,[],,8.11
+advertising_platform.campaign_records.clicks@primary,[],,5.65
+professional_teams.player_roster.status@primary,[],,6.86
+professional_teams.game_schedule.game_date@primary,[],,4.58
+professional_teams.game_schedule.tv_network@primary,[],,6.9
+sports_betting.betting_lines.payout_odds@primary,[],,5.23
+user_accounts.employee_directory.manager_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The manager_id links to an employee record in the employee_directory, which identifies a natural person (indirect identifier).""}]",10.25
+user_accounts.employee_directory.ad_username@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The username is an indirect identifier used to identify an individual (employee).""}]",8.73
+user_accounts.employee_directory.is_active@primary,[],,6.36
+user_accounts.system_permissions.permission_id@primary,[],,6.67
+user_accounts.password_history.record_id@primary,[],,7.48
+user_accounts.password_history.password_hash@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column stores a password hash, which is sensitive authentication data directly linked to an identifiable user account.""}]",12.05
+user_accounts.password_history.created_date@primary,[],,7.26
+network_infrastructure.devices.device_id@primary,[],,7.86
+network_infrastructure.devices.device_name@primary,[],,6.26
+network_infrastructure.devices.mac_address@primary,[],,8.36
+network_infrastructure.devices.model@primary,[],,6.69
+software_licensing.software_licenses.vendor@primary,[],,6.48
+software_licensing.installations.license_id@primary,[],,6.72
+software_licensing.installations.last_use_date@primary,[],,7.13
+helpdesk_tickets.ticket_records.resolved_date@primary,[],,6.94
+helpdesk_tickets.sla_metrics.response_due@primary,[],,6.26
+helpdesk_tickets.sla_metrics.resolution_due@primary,[],,7.37
+development_teams.developer_profiles.role@primary,[],,8.84
+development_teams.developer_profiles.hire_date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Date of employment is an indirect identifier that can be used to identify an individual when linked to a profile.""}]",8.53
+development_teams.project_assignments.status@primary,[],,7.24
+customer_accounts.subscriber_profiles.plan_name@primary,[],,7.23
+customer_accounts.subscriber_profiles.monthly_rate@primary,[],,5.48
+customer_accounts.billing_history.status@primary,[],,12.22
+network_monitoring.tower_sites.latitude@primary,[],,6.07
+fleet_management.vehicle_inventory.year@primary,[],,5.61
+fleet_management.driver_records.driver_id@primary,[],,9.54
+public_transit.ridership_data.date@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The date field, in the context of ridership data, can serve as an indirect identifier (e.g., date of travel or registration date) that can be linked to an identifiable natural person.""}]",14.18
+customer_bookings.reservation_records.confirmation_number@primary,[],,7.54
+customer_bookings.passenger_details.passenger_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The passenger_id functions as a unique identifier linking to an identified natural person (a passenger).""}]",10.93
+customer_bookings.passenger_details.booking_id@primary,[],,7.47
+customer_bookings.passenger_details.passport_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Passport numbers are direct identifiers that can uniquely identify a natural person.""}]",6.25
+airline_operations.flight_schedule.base_fare@primary,[],,5.61
+airline_operations.crew_assignments.duty_start@primary,[],,8.86
+hotel_operations.room_inventory.base_rate@primary,[],,5.17
+student_enrollment.student_master.first_name@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The first name is a direct identifier (name) of an identifiable natural person.""}]",7.29
+student_enrollment.student_master.phone_number@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The column contains a phone number, which is a direct identifier relating to an identifiable natural person.""}]",6.68
+student_enrollment.student_master.gpa@primary,[],,6.32
+student_enrollment.transcript_records.semester@primary,[],,7.98
+student_enrollment.transcript_records.grade_points@primary,[],,6.35
+student_enrollment.financial_aid.award_year@primary,[],,6.85
+student_enrollment.financial_aid.award_type@primary,[],,6.22
+student_enrollment.financial_aid.federal_award@primary,[],,11.16
+student_enrollment.financial_aid.total_award@primary,[],,5.73
+faculty_hr.faculty_directory.faculty_id@primary,[],,10.31
+faculty_hr.faculty_directory.office_location@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The office location, when linked to a faculty directory, can serve as an indirect identifier (location data) that contributes to identifying a natural person.""}]",9.23
+faculty_hr.course_assignments.faculty_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The faculty_id is an identifier that links to an identified natural person (a faculty member).""}]",10.29
+faculty_hr.course_assignments.course_id@primary,[],,6.76
+faculty_hr.course_assignments.year@primary,[],,6.29
+faculty_hr.course_assignments.current_enrollment@primary,[],,7.57
+faculty_hr.course_assignments.delivery_format@primary,[],,5.36
+faculty_hr.payroll_records.faculty_id@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""The faculty_id is an identifier that can be used to directly or indirectly identify a specific natural person (a faculty member).""}]",8.35
+faculty_hr.payroll_records.benefits_deduction@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Financial data linked to payroll records is sensitive personal data that can be used to identify an individual.""}]",11.39
+faculty_hr.payroll_records.net_pay@primary,['PII'],"[{""tag"": ""PII"", ""evidence"": ""Financial data (net pay) linked to payroll records constitutes personal data, serving as an indirect identifier of an identifiable natural person.""}]",9.8
+academic_operations.course_catalog.course_title@primary,[],,5.83
+academic_operations.course_catalog.catalog_number@primary,[],,4.56
+academic_operations.course_catalog.prerequisites@primary,[],,6.02
+academic_operations.course_catalog.is_active@primary,[],,4.64
+academic_operations.building_rooms.room_id@primary,[],,4.85
+academic_operations.building_rooms.floor@primary,[],,5.46
+academic_operations.building_rooms.room_number@primary,[],,6.45
+academic_operations.building_rooms.has_whiteboard@primary,[],,4.63
+academic_operations.degree_programs.program_name@primary,[],,4.71
+academic_operations.library_inventory.total_copies@primary,[],,4.72

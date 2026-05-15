@@ -1,82 +1,163 @@
-# Artificial Intelligence-Powered Data Governance Platform: Experimental Replication Package
+# PDGP Evaluation Framework
 
 This repository contains the experimental code and data for the paper titled: *"Artificial Intelligence-Powered Data Governance Platform: A Design Science Research Approach"*.
 
-## Citation
+## Features
 
-If you use this code or refer to our results in your research, please cite the paper:
-
-```bibtex
-@article{_,
-  title     = {Artificial Intelligence-Powered Data Governance Platform: A Design Science Research Approach},
-  author    = {},
-  year      = {},
-  journal   = {},
-  volume    = {},
-  pages     = {},
-  publisher = {},
-  issn      = {},
-  doi       = {}
-}
-```
+- **LLM-based classification**: Uses large language models to classify database columns as PII or non-PII
+- **Rule-based baseline**: Implements DataHub Classify patterns for comparison
+- **Multi-model evaluation**: Supports testing different LLM models and configurations
+- **Comprehensive metrics**: Precision, Recall, F1, Accuracy, processing time
+- **Apache Atlas integration**: Fetches metadata from and applies tags to Atlas
 
 ## Repository Structure
-The package is organized to map directly to the workflow of the experiment.
--   `evaluation_notebook.ipynb`: The main Jupyter Notebook that runs the evaluation and generates results.
--   `data/`: Contains the input data for the experiment:
-    -   **`create_schemas.sql`**: The SQL script used to create the 99 tables and 323 columns in Apache Hive.
-    -   `ground_truth.csv`: The ground truth data used for the effectiveness analysis.
--   `results/`: Contains the output CSV files and PDF figures generated after running the experiment.
--   `requirements.txt`: Lists all Python dependencies.
--   `LICENSE`: Attribution 4.0 International License.
 
-## Setup Instructions
+```
+.
+├── main.py              # LLM evaluation framework
+├── baseline.py          # Rule-based baseline classifier
+├── proactive.py         # Core LLM classification logic
+├── generate_figures.py  # Visualization script
+├── requirements.txt     # Python dependencies
+├── import-hive.sh       # Hive schema import script
+└── data/                # Database schemas and ground truth
+    ├── *.hql           # 33 domain schemas (aerospace, healthcare, finance, etc.)
+    └── ground_truth.csv # Expert-annotated ground truth (1776 columns)
+```
 
-### Prerequisites
+## Prerequisites
+
 To replicate this experiment, you need a running environment with the following components:
-1.  An Apache Atlas instance.
-2.  An Apache Ranger instance.
-3.  An Apache Hive data warehouse.
-4.  A locally hosted, OpenAI-compatible LLM server.
-5.  Python 3.8+
 
-### Installation and Data Setup
+- An Apache Atlas instance
+- An Apache Ranger instance
+- An Apache Hive data warehouse
+- An OpenAI-compatible provider
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/makermi/proactive-governance-experiment.git
-   cd proactive-governance-experiment
-   ```
-2. Populate your Apache Hive data warehouse: Execute the SQL script to create the test schemas:
-   ```bash
-   hive -f data/create_schemas.sql
-   ```
+## Installation and Data Setup
 
-3.  Setup the Python environment: Create a virtual environment and install dependencies:
-    ```bash
-    python -m venv venv
-    source venv/bin/activate
-    pip install -r requirements.txt
-    ```
+Clone this repository:
 
-### Configuration
-
-The experiment requires API endpoints and credentials. Create a file named `.env` in the project root and add your values:
-```
-ATLAS_USER="admin"
-ATLAS_PASS="your-atlas-password"
+```bash
+git clone https://github.com/makermi/proactive-governance-experiment.git
+cd proactive-governance-experiment
 ```
 
-**Note:** Confirm that Apache Atlas, Apache Ranger, and Apache Hive instances are well configured, i.e., all necessary plugins, hooks, tags, and services must be configured and enabled *before* running the experiment.
+Populate your Apache Hive data warehouse:
+
+```bash
+# Execute the SQL script to create the test schemas
+./import-hive.sh data/
+```
+
+Setup the Python environment:
+
+```bash
+# Create a virtual environment and install dependencies
+python -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
+## Configuration
+
+The experiment requires API endpoints and credentials via command-line arguments:
+
+```bash
+# Apache Atlas connection
+--atlas-host http://your-atlas-host:21000
+--atlas-user admin
+--atlas-pass your-password
+
+# LLM provider connection
+--base-url http://your-ollama-host:11434/v1
+--api-key dummy
+--llm-model your-model-name
+```
 
 ## Running the Experiment
-Follow these steps to generate the results:
-1.  Launch the Jupyter Notebook server:
-    ```bash
-    jupyter notebook
-    ```
-2.  Open `evaluation_notebook.ipynb` in your browser.
-3.  Update the hostnames within the notebook code for your Atlas and LLM server to match your environment.
-4.  Run all cells in the notebook from top to bottom.
 
-The notebook executes the full evaluation pipeline, prints the summary tables, and saves the raw results and figures to the `results/` directory.
+**Note:** Confirm that Apache Atlas, Apache Ranger, and Apache Hive instances are well configured, i.e., all necessary plugins, hooks, tags, and services must be configured and enabled before running the experiment.
+
+```bash
+# Example configuration (adjust for your environment)
+python main.py --atlas-host http://your-atlas:21000 --base-url http://your-llm:11434/v1
+
+# Test without applying tags
+python main.py --dry-run
+
+# Run the full evaluation pipeline
+python main.py --llm-model gpt-oss:20b
+
+# Run the rule-based baseline for comparison
+python baseline.py --input results/latest/assets_fetched.csv
+
+```
+
+The experiment executes the full evaluation pipeline, prints the summary tables, and saves the raw results and figures to the `results/` directory.
+
+## Arguments
+
+### main.py
+
+| Argument | Default | Description |
+|----------|---------|-------------|
+| `--atlas-host` | http://10.20.20.167:21000 | Apache Atlas host URL |
+| `--atlas-user` | admin | Apache Atlas username |
+| `--atlas-pass` | admin | Apache Atlas password |
+| `--base-url` | http://10.20.20.21:11434/v1 | OpenAI-compatible API endpoint |
+| `--api-key` | dummy | API key for LLM provider |
+| `--llm-model` | gpt-oss:20b | LLM model identifier |
+| `--tags` | ["PII"] | Classification tags to apply |
+| `--types` | ["hive_column"] | Asset types to classify |
+| `--data-dir` | data | Directory containing ground truth CSV |
+| `--results-dir` | results | Directory for output results |
+| `--load-assets` | None | Load previously fetched assets from CSV |
+| `--reasoning` | none | Reasoning effort (none/low/medium/high) |
+| `--dry-run` | - | Test without applying tags to Atlas |
+| `--no-timestamp` | - | Use 'latest' instead of timestamp for results dir |
+| `-v, --verbose` | - | Enable verbose/debug logging |
+
+### baseline.py
+
+| Argument | Default | Description |
+|----------|---------|-------------|
+| `--input` | - | Input CSV with asset names (required) |
+| `--output-dir` | results/rule_based | Output directory |
+
+## Output
+
+Results are saved to `results/YYYYMMDD_HHMMSS/` with:
+
+- `results.csv` - Classification results
+- `comparison.csv` - Comparison with ground truth
+- `summary_stats.csv` - Metrics summary
+- `assets_fetched.csv` - Fetched asset inventory
+- `evaluation.log` - Execution log
+
+## Example Results
+
+### LLM (gpt-oss:20b)
+
+| Metric | Value |
+|--------|-------|
+| F1 | 0.848 |
+| Precision | 0.776 |
+| Recall | 0.934 |
+| Mean Time | 4.6s/asset |
+
+### Rule-Based Baseline
+
+| Metric | Value |
+|--------|-------|
+| F1 | 0.620 |
+| Precision | 0.586 |
+| Recall | 0.657 |
+
+**LLM improvement: +37% F1 over rule-based baseline**
+
+## Dataset
+
+- **1776 hive_column** entities distributed across **200 hive_table** entities within **87 hive_db** entities.
+- **33 domains**: aerospace, agriculture, astronomy, automotive, biology, books, chemistry, cryptocurrency, education, energy, fashion, finance, food, games, government, healthcare, insurance, legal, logistics, manufacturing, movies, music, pets, pharmacy, real estate, retail, social media, sports, technology, telecom, transportation, travel, university.
+- The ground truth was annotated based on GDPR Article 4(1) definition of personal data.

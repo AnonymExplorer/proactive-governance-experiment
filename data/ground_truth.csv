@@ -1,0 +1,1777 @@
+id,asset_name,true_tags,description
+1,academic_operations.building_rooms.building_name@primary,[],Building name
+2,academic_operations.building_rooms.capacity@primary,[],Max occupancy
+3,academic_operations.building_rooms.floor@primary,[],Floor number
+4,academic_operations.building_rooms.has_projector@primary,[],Projector available
+5,academic_operations.building_rooms.has_whiteboard@primary,[],Whiteboard available
+6,academic_operations.building_rooms.room_id@primary,[],Building-room identifier
+7,academic_operations.building_rooms.room_number@primary,[],Room number
+8,academic_operations.building_rooms.room_type@primary,[],Classroom Lab Office
+9,academic_operations.course_catalog.catalog_number@primary,[],Course number
+10,academic_operations.course_catalog.course_id@primary,[],Unique course ID
+11,academic_operations.course_catalog.course_title@primary,[],Full course title
+12,academic_operations.course_catalog.credits@primary,[],Credit hours
+13,academic_operations.course_catalog.department_code@primary,[],Department prefix
+14,academic_operations.course_catalog.description@primary,[],Course description
+15,academic_operations.course_catalog.is_active@primary,[],Currently offered flag
+16,academic_operations.course_catalog.prerequisites@primary,[],Prerequisite courses
+17,academic_operations.degree_programs.degree_type@primary,[],BA BS MA PhD MBA
+18,academic_operations.degree_programs.department@primary,[],Host department
+19,academic_operations.degree_programs.description@primary,[],Program description
+20,academic_operations.degree_programs.is_accredited@primary,[],Accredited status
+21,academic_operations.degree_programs.program_id@primary,[],Degree program ID
+22,academic_operations.degree_programs.program_name@primary,[],Program name
+23,academic_operations.degree_programs.total_credits_required@primary,[],Required credit hours
+24,academic_operations.library_inventory.author@primary,['PII'],Author name
+25,academic_operations.library_inventory.available_copies@primary,[],Currently available
+26,academic_operations.library_inventory.book_id@primary,[],Library book ID
+27,academic_operations.library_inventory.call_number@primary,[],Library call number
+28,academic_operations.library_inventory.isbn@primary,[],ISBN number
+29,academic_operations.library_inventory.subject_area@primary,[],Subject classification
+30,academic_operations.library_inventory.title@primary,[],Book title
+31,academic_operations.library_inventory.total_copies@primary,[],Number of copies
+32,advertising_platform.advertisers.advertiser_id@primary,[],Advertiser ID
+33,advertising_platform.advertisers.company_name@primary,[],Business name
+34,advertising_platform.advertisers.contact_name@primary,['PII'],Contact person
+35,advertising_platform.advertisers.credit_limit@primary,[],Credit limit
+36,advertising_platform.advertisers.email@primary,['PII'],Contact email
+37,advertising_platform.campaign_records.campaign_id@primary,[],Campaign ID
+38,advertising_platform.campaign_records.campaign_name@primary,[],Campaign name
+39,advertising_platform.campaign_records.clicks@primary,[],Ad clicks
+40,advertising_platform.campaign_records.daily_budget@primary,[],Daily budget
+41,advertising_platform.campaign_records.end_date@primary,[],End date
+42,advertising_platform.campaign_records.impressions@primary,[],Ad impressions
+43,advertising_platform.campaign_records.start_date@primary,[],Start date
+44,agent_directory.agent_profiles.agent_id@primary,['PII'],Agent ID
+45,agent_directory.agent_profiles.brokerage_name@primary,[],Brokerage
+46,agent_directory.agent_profiles.email@primary,['PII'],Email address
+47,agent_directory.agent_profiles.first_name@primary,['PII'],First name
+48,agent_directory.agent_profiles.last_name@primary,['PII'],Last name
+49,agent_directory.agent_profiles.license_expiry@primary,[],Expiration date
+50,agent_directory.agent_profiles.license_number@primary,['PII'],License number
+51,agent_directory.agent_profiles.phone@primary,['PII'],Phone number
+52,agent_directory.agent_profiles.specialization@primary,[],Residential Commercial
+53,agent_directory.transaction_history.agent_id@primary,['PII'],Agent reference
+54,agent_directory.transaction_history.commission_amount@primary,[],Commission earned
+55,agent_directory.transaction_history.property_address@primary,['PII'],Property address
+56,agent_directory.transaction_history.sale_date@primary,[],Sale date
+57,agent_directory.transaction_history.sale_price@primary,[],Sale price
+58,agent_directory.transaction_history.transaction_id@primary,[],Transaction ID
+59,agricultural_inventory.chemical_storage.chemical_id@primary,[],Chemical ID
+60,agricultural_inventory.chemical_storage.chemical_name@primary,[],Product name
+61,agricultural_inventory.chemical_storage.chemical_type@primary,[],Fertilizer Pesticide Herbicide
+62,agricultural_inventory.chemical_storage.expiration_date@primary,[],Expiry date
+63,agricultural_inventory.chemical_storage.purchase_date@primary,[],Purchase date
+64,agricultural_inventory.chemical_storage.quantity_gallons@primary,[],Amount stored
+65,agricultural_inventory.chemical_storage.requires_special_handling@primary,[],Hazmat flag
+66,agricultural_inventory.chemical_storage.storage_location@primary,[],Shed Tank
+67,agricultural_inventory.equipment_registry.current_value@primary,[],Present value
+68,agricultural_inventory.equipment_registry.equipment_id@primary,[],Equipment ID
+69,agricultural_inventory.equipment_registry.equipment_name@primary,[],Name
+70,agricultural_inventory.equipment_registry.equipment_type@primary,[],Tractor Harvester Sprayer
+71,agricultural_inventory.equipment_registry.hours_used@primary,[],Hours operated
+72,agricultural_inventory.equipment_registry.is_functional@primary,[],Working flag
+73,agricultural_inventory.equipment_registry.manufacturer@primary,[],Brand
+74,agricultural_inventory.equipment_registry.model_number@primary,[],Model
+75,agricultural_inventory.equipment_registry.purchase_price@primary,[],Cost
+76,agricultural_inventory.equipment_registry.year_purchased@primary,[],Purchase year
+77,aircraft_missions.launch_operations.apogee_km@primary,[],Max altitude
+78,aircraft_missions.launch_operations.contract_value@primary,[],Contract amount
+79,aircraft_missions.launch_operations.customer_name@primary,['PII'],Customer
+80,aircraft_missions.launch_operations.launch_date@primary,[],Launch datetime
+81,aircraft_missions.launch_operations.launch_id@primary,[],Launch ID
+82,aircraft_missions.launch_operations.launch_site@primary,[],Launch facility
+83,aircraft_missions.launch_operations.mission_success@primary,[],Success flag
+84,aircraft_missions.launch_operations.payload_name@primary,[],Payload spacecraft
+85,aircraft_missions.launch_operations.rocket_type@primary,[],Rocket model
+86,aircraft_missions.spacecraft_registry.altitude_km@primary,[],Orbit altitude
+87,aircraft_missions.spacecraft_registry.craft_id@primary,[],Spacecraft ID
+88,aircraft_missions.spacecraft_registry.craft_name@primary,[],Spacecraft name
+89,aircraft_missions.spacecraft_registry.craft_type@primary,[],Satellite Probe Station
+90,aircraft_missions.spacecraft_registry.expected_lifetime_years@primary,[],Design life
+91,aircraft_missions.spacecraft_registry.launch_date@primary,[],Launch date
+92,aircraft_missions.spacecraft_registry.mission_objectives@primary,[],Mission goals
+93,aircraft_missions.spacecraft_registry.operator_name@primary,['PII'],Operating agency
+94,aircraft_missions.spacecraft_registry.orbit_type@primary,[],LEO GEO MEO
+95,aircraft_missions.spacecraft_registry.status@primary,[],Active Decommissioned
+96,airline_operations.crew_assignments.assignment_id@primary,[],Assignment ID
+97,airline_operations.crew_assignments.duty_end@primary,[],Duty end time
+98,airline_operations.crew_assignments.duty_start@primary,[],Duty start time
+99,airline_operations.crew_assignments.employee_name@primary,['PII'],Crew member name
+100,airline_operations.crew_assignments.flight_id@primary,[],Flight reference
+101,airline_operations.crew_assignments.role@primary,[],Captain FirstOfficer Attendant
+102,airline_operations.flight_schedule.available_seats@primary,[],Seats available
+103,airline_operations.flight_schedule.base_fare@primary,[],Base ticket price
+104,airline_operations.flight_schedule.destination_airport@primary,[],Arrival airport
+105,airline_operations.flight_schedule.flight_id@primary,[],Flight number
+106,airline_operations.flight_schedule.origin_airport@primary,[],Departure airport
+107,airline_operations.flight_schedule.scheduled_arrival@primary,[],Planned arrival
+108,airline_operations.flight_schedule.scheduled_departure@primary,[],Planned departure
+109,airline_operations.flight_schedule.status@primary,[],OnTime Delayed Cancelled
+110,artist_catalog.album_releases.album_id@primary,[],Album identifier
+111,artist_catalog.album_releases.album_title@primary,[],Album name
+112,artist_catalog.album_releases.artist_id@primary,['PII'],Artist reference
+113,artist_catalog.album_releases.duration_minutes@primary,[],Total duration
+114,artist_catalog.album_releases.genre@primary,[],Music genre
+115,artist_catalog.album_releases.is_platinum@primary,[],Platinum certification
+116,artist_catalog.album_releases.label@primary,[],Record label
+117,artist_catalog.album_releases.producer@primary,['PII'],Album producer
+118,artist_catalog.album_releases.release_date@primary,[],Release date
+119,artist_catalog.album_releases.total_tracks@primary,[],Number of tracks
+120,artist_catalog.artists.artist_id@primary,['PII'],Unique artist identifier
+121,artist_catalog.artists.artist_name@primary,['PII'],Stage or band name
+122,artist_catalog.artists.country_of_origin@primary,[],Country
+123,artist_catalog.artists.formed_year@primary,[],Year formed
+124,artist_catalog.artists.genre@primary,[],Music genre
+125,artist_catalog.artists.is_active@primary,[],Currently active flag
+126,artist_catalog.artists.label_name@primary,[],Record label
+127,artist_catalog.artists.manager_email@primary,['PII'],Manager email
+128,artist_catalog.artists.manager_name@primary,['PII'],Manager name
+129,artist_catalog.artists.real_first_name@primary,['PII'],Member first name
+130,artist_catalog.artists.real_last_name@primary,['PII'],Member last name
+131,artist_catalog.track_listings.album_id@primary,[],Album reference
+132,artist_catalog.track_listings.chart_position@primary,[],Chart position
+133,artist_catalog.track_listings.duration_seconds@primary,[],Song length in seconds
+134,artist_catalog.track_listings.is_single@primary,[],Released as single
+135,artist_catalog.track_listings.track_id@primary,[],Track identifier
+136,artist_catalog.track_listings.track_number@primary,[],Track sequence
+137,artist_catalog.track_listings.track_title@primary,[],Song title
+138,artist_catalog.track_listings.writer_name@primary,['PII'],Songwriter
+139,auto_insurance.accident_reports.accident_date@primary,[],Date and time of accident
+140,auto_insurance.accident_reports.claim_filed@primary,[],Claim filed flag
+141,auto_insurance.accident_reports.damage_estimate@primary,[],Estimated damage
+142,auto_insurance.accident_reports.injury_description@primary,['PII'],Description of injuries
+143,auto_insurance.accident_reports.location@primary,['PII'],Accident location
+144,auto_insurance.accident_reports.other_party_insurance@primary,[],Other party insurance
+145,auto_insurance.accident_reports.other_party_name@primary,['PII'],Other driver name
+146,auto_insurance.accident_reports.police_report_number@primary,[],Police report ID
+147,auto_insurance.accident_reports.policy_id@primary,[],Associated policy
+148,auto_insurance.accident_reports.report_id@primary,[],Accident report number
+149,auto_insurance.accident_reports.status@primary,[],Investigation status
+150,auto_insurance.vehicle_policies.coverage_type@primary,[],Liability Collision Comprehensive
+151,auto_insurance.vehicle_policies.customer_address@primary,['PII'],Customer address
+152,auto_insurance.vehicle_policies.customer_id@primary,['PII'],Customer ID
+153,auto_insurance.vehicle_policies.customer_name@primary,['PII'],Policyholder name
+154,auto_insurance.vehicle_policies.customer_phone@primary,['PII'],Customer phone
+155,auto_insurance.vehicle_policies.deductible@primary,[],Policy deductible
+156,auto_insurance.vehicle_policies.effective_date@primary,[],Policy start date
+157,auto_insurance.vehicle_policies.expiration_date@primary,[],Policy end date
+158,auto_insurance.vehicle_policies.make@primary,[],Vehicle manufacturer
+159,auto_insurance.vehicle_policies.model@primary,[],Vehicle model
+160,auto_insurance.vehicle_policies.policy_id@primary,['PII'],Policy ID
+161,auto_insurance.vehicle_policies.premium_amount@primary,[],Premium payment
+162,auto_insurance.vehicle_policies.status@primary,[],Active Cancelled Expired
+163,auto_insurance.vehicle_policies.vin_number@primary,['PII'],Vehicle identification number
+164,auto_insurance.vehicle_policies.year@primary,[],Vehicle year
+165,aviation_fleet.airplane_inventory.airplane_id@primary,[],Airplane tail number
+166,aviation_fleet.airplane_inventory.configuration@primary,[],Seating config
+167,aviation_fleet.airplane_inventory.cycles@primary,[],Flight cycles
+168,aviation_fleet.airplane_inventory.last_inspection@primary,[],Last inspection date
+169,aviation_fleet.airplane_inventory.manufacturer@primary,[],Builder
+170,aviation_fleet.airplane_inventory.model_name@primary,[],Aircraft model
+171,aviation_fleet.airplane_inventory.next_inspection_due@primary,[],Next inspection
+172,aviation_fleet.airplane_inventory.operator@primary,[],Airline operator
+173,aviation_fleet.airplane_inventory.registration@primary,[],Registration mark
+174,aviation_fleet.airplane_inventory.total_hours@primary,[],Total flight hours
+175,aviation_fleet.airplane_inventory.year_built@primary,[],Year manufactured
+176,aviation_fleet.flight_plans.airplane_id@primary,[],Aircraft registration
+177,aviation_fleet.flight_plans.copilot_name@primary,['PII'],First officer
+178,aviation_fleet.flight_plans.destination_airport@primary,[],Arrival airport
+179,aviation_fleet.flight_plans.flight_id@primary,[],Flight number
+180,aviation_fleet.flight_plans.fuel_needed_lbs@primary,[],Fuel requirement
+181,aviation_fleet.flight_plans.origin_airport@primary,[],Departure airport
+182,aviation_fleet.flight_plans.pilot_name@primary,['PII'],Pilot in command
+183,aviation_fleet.flight_plans.scheduled_arrival@primary,[],Scheduled arrival
+184,aviation_fleet.flight_plans.scheduled_departure@primary,[],Scheduled departure
+185,aviation_fleet.pilot_certifications.cert_id@primary,[],Certification ID
+186,aviation_fleet.pilot_certifications.is_active@primary,[],Current status
+187,aviation_fleet.pilot_certifications.license_number@primary,['PII'],License number
+188,aviation_fleet.pilot_certifications.license_type@primary,[],ATP Commercial Student
+189,aviation_fleet.pilot_certifications.medical_class@primary,[],Medical certificate class
+190,aviation_fleet.pilot_certifications.medical_expiry@primary,[],Medical expiration
+191,aviation_fleet.pilot_certifications.pilot_name@primary,['PII'],Pilot name
+192,aviation_fleet.pilot_certifications.ratings@primary,[],Type ratings
+193,aviation_fleet.pilot_certifications.total_flight_hours@primary,[],Flight hours
+194,celestial_catalog.exoplanets.discovery_method@primary,[],Transit RadialVelocity
+195,celestial_catalog.exoplanets.discovery_year@primary,[],Year discovered
+196,celestial_catalog.exoplanets.equilibrium_temp_k@primary,[],Temperature
+197,celestial_catalog.exoplanets.host_star@primary,[],Host star name
+198,celestial_catalog.exoplanets.is_habitable@primary,[],Habitable zone flag
+199,celestial_catalog.exoplanets.orbital_period_days@primary,[],Year length
+200,celestial_catalog.exoplanets.planet_id@primary,[],Planet ID
+201,celestial_catalog.exoplanets.planet_mass_earth@primary,[],Mass in Earth units
+202,celestial_catalog.exoplanets.planet_name@primary,[],Planet name
+203,celestial_catalog.exoplanets.planet_radius_earth@primary,[],Radius
+204,celestial_catalog.moon_catalog.diameter_km@primary,[],Diameter
+205,celestial_catalog.moon_catalog.has_atmosphere@primary,[],Atmosphere flag
+206,celestial_catalog.moon_catalog.moon_id@primary,[],Moon ID
+207,celestial_catalog.moon_catalog.moon_name@primary,[],Moon name
+208,celestial_catalog.moon_catalog.orbital_period_hours@primary,[],Orbit time
+209,celestial_catalog.moon_catalog.planet_id@primary,[],Host planet ID
+210,celestial_catalog.moon_catalog.surface_temp_celsius@primary,[],Surface temperature
+211,celestial_catalog.star_systems.declination@primary,[],Dec coordinate
+212,celestial_catalog.star_systems.discovered_by@primary,['PII'],Discovered by
+213,celestial_catalog.star_systems.discovery_year@primary,[],Year discovered
+214,celestial_catalog.star_systems.distance_light_years@primary,[],Distance from Earth
+215,celestial_catalog.star_systems.galaxy@primary,[],Galaxy name
+216,celestial_catalog.star_systems.number_of_planets@primary,[],Planet count
+217,celestial_catalog.star_systems.primary_star_type@primary,[],Star classification
+218,celestial_catalog.star_systems.right_ascension@primary,[],RA coordinate
+219,celestial_catalog.star_systems.system_id@primary,[],System ID
+220,celestial_catalog.star_systems.system_name@primary,[],System name
+221,cinema_operations.screen_schedule.movie_id@primary,[],Movie reference
+222,cinema_operations.screen_schedule.screen_number@primary,[],Screen number
+223,cinema_operations.screen_schedule.seats_available@primary,[],Seats open
+224,cinema_operations.screen_schedule.show_date@primary,[],Show date
+225,cinema_operations.screen_schedule.show_time@primary,[],Start time
+226,cinema_operations.screen_schedule.showtime_id@primary,[],Showtime ID
+227,cinema_operations.screen_schedule.ticket_price@primary,[],Ticket price
+228,cinema_operations.ticket_sales.amount_paid@primary,[],Amount paid
+229,cinema_operations.ticket_sales.customer_name@primary,['PII'],Customer name
+230,cinema_operations.ticket_sales.email_address@primary,['PII'],Email address
+231,cinema_operations.ticket_sales.seat_number@primary,[],Seat number
+232,cinema_operations.ticket_sales.seat_row@primary,[],Row letter
+233,cinema_operations.ticket_sales.showtime_id@primary,[],Showtime reference
+234,cinema_operations.ticket_sales.ticket_id@primary,[],Ticket ID
+235,citizen_registry.civil_registry.citizen_id@primary,['PII'],Unique citizen ID
+236,citizen_registry.civil_registry.city@primary,[],City of residence
+237,citizen_registry.civil_registry.date_of_birth@primary,['PII'],Birth date
+238,citizen_registry.civil_registry.email_address@primary,['PII'],Email address
+239,citizen_registry.civil_registry.first_name@primary,['PII'],Citizen first name
+240,citizen_registry.civil_registry.home_address@primary,['PII'],Residential address
+241,citizen_registry.civil_registry.is_active@primary,[],Active voter flag
+242,citizen_registry.civil_registry.last_name@primary,['PII'],Citizen last name
+243,citizen_registry.civil_registry.phone_number@primary,['PII'],Contact phone
+244,citizen_registry.civil_registry.registration_date@primary,[],Registration date
+245,citizen_registry.civil_registry.ssn@primary,['PII'],Social Security Number
+246,citizen_registry.civil_registry.state@primary,[],State
+247,citizen_registry.civil_registry.voter_id@primary,['PII'],Voter registration ID
+248,citizen_registry.civil_registry.zip_code@primary,[],Postal code
+249,citizen_registry.property_tax_records.amount_paid@primary,[],Tax paid
+250,citizen_registry.property_tax_records.annual_tax@primary,[],Annual tax amount
+251,citizen_registry.property_tax_records.assessed_value@primary,[],Assessed property value
+252,citizen_registry.property_tax_records.due_date@primary,[],Tax due date
+253,citizen_registry.property_tax_records.owner_name@primary,['PII'],Property owner name
+254,citizen_registry.property_tax_records.owner_ssn@primary,['PII'],Owner SSN
+255,citizen_registry.property_tax_records.parcel_id@primary,['PII'],Property parcel ID
+256,citizen_registry.property_tax_records.payment_status@primary,[],Paid Delinquent
+257,citizen_registry.property_tax_records.property_address@primary,['PII'],Property address
+258,citizen_registry.property_tax_records.tax_rate@primary,[],Tax rate applied
+259,client_cases.billing_entries.attorney_id@primary,['PII'],Billing attorney
+260,client_cases.billing_entries.billing_date@primary,[],Invoice date
+261,client_cases.billing_entries.description@primary,[],Work description
+262,client_cases.billing_entries.hourly_rate@primary,[],Rate charged
+263,client_cases.billing_entries.hours_worked@primary,[],Billable hours
+264,client_cases.billing_entries.invoice_id@primary,[],Invoice ID
+265,client_cases.billing_entries.matter_id@primary,[],Matter reference
+266,client_cases.billing_entries.status@primary,[],Draft Sent Paid
+267,client_cases.billing_entries.total_amount@primary,[],Line total
+268,client_cases.client_matter.attorney_id@primary,['PII'],Lead attorney ID
+269,client_cases.client_matter.case_description@primary,['PII'],Brief description
+270,client_cases.client_matter.case_number@primary,[],Court case number
+271,client_cases.client_matter.case_status@primary,[],Active Closed Pending
+272,client_cases.client_matter.case_type@primary,[],Civil Criminal Family Probate
+273,client_cases.client_matter.client_address@primary,['PII'],Client address
+274,client_cases.client_matter.client_email@primary,['PII'],Client email address
+275,client_cases.client_matter.client_name@primary,['PII'],Client full name
+276,client_cases.client_matter.client_phone@primary,['PII'],Client phone number
+277,client_cases.client_matter.closed_date@primary,[],Matter close date
+278,client_cases.client_matter.jurisdiction@primary,[],Court jurisdiction
+279,client_cases.client_matter.matter_id@primary,[],Unique matter identifier
+280,client_cases.client_matter.opened_date@primary,[],Matter open date
+281,client_cases.legal_documents.author_name@primary,['PII'],Document author
+282,client_cases.legal_documents.created_date@primary,[],Creation date
+283,client_cases.legal_documents.doc_id@primary,[],Document ID
+284,client_cases.legal_documents.doc_title@primary,['PII'],Document title
+285,client_cases.legal_documents.doc_type@primary,[],Contract Motion Brief Deposition
+286,client_cases.legal_documents.file_path@primary,[],Storage location
+287,client_cases.legal_documents.is_confidential@primary,[],Confidential flag
+288,client_cases.legal_documents.matter_id@primary,[],Associated matter
+289,client_cases.legal_documents.version_number@primary,[],Document version
+290,compliance_tracking.ethics_complaints.assigned_investigator@primary,['PII'],Investigator ID
+291,compliance_tracking.ethics_complaints.complaint_date@primary,[],Date received
+292,compliance_tracking.ethics_complaints.complaint_id@primary,[],Complaint ID
+293,compliance_tracking.ethics_complaints.description@primary,['PII'],Complaint details
+294,compliance_tracking.ethics_complaints.reporter_email@primary,['PII'],Reporter email
+295,compliance_tracking.ethics_complaints.reporter_name@primary,['PII'],Reporter name
+296,compliance_tracking.ethics_complaints.resolution_date@primary,[],Close date
+297,compliance_tracking.ethics_complaints.status@primary,[],Open Investigating Resolved
+298,compliance_tracking.ethics_complaints.subject@primary,['PII'],Complaint subject
+299,compliance_tracking.regulatory_filings.due_date@primary,[],Filing deadline
+300,compliance_tracking.regulatory_filings.entity_name@primary,[],Filing entity
+301,compliance_tracking.regulatory_filings.filing_id@primary,[],Filing ID
+302,compliance_tracking.regulatory_filings.filing_type@primary,[],Annual Quarterly Special
+303,compliance_tracking.regulatory_filings.preparer_name@primary,['PII'],Preparer
+304,compliance_tracking.regulatory_filings.regulatory_body@primary,[],Agency name
+305,compliance_tracking.regulatory_filings.reviewer_name@primary,['PII'],Reviewer
+306,compliance_tracking.regulatory_filings.status@primary,[],Pending Submitted Approved
+307,compliance_tracking.regulatory_filings.submitted_date@primary,[],Submission date
+308,content_posts.posts.comments_count@primary,[],Comment count
+309,content_posts.posts.content@primary,['PII'],Post content
+310,content_posts.posts.likes_count@primary,[],Like count
+311,content_posts.posts.post_id@primary,['PII'],Post ID
+312,content_posts.posts.post_type@primary,[],Text Photo Video Link
+313,content_posts.posts.shares_count@primary,[],Share count
+314,content_posts.posts.user_id@primary,['PII'],Author user ID
+315,corporate_accounting.accounts_payable.amount_paid@primary,[],Amount paid so far
+316,corporate_accounting.accounts_payable.check_number@primary,[],Check number if applicable
+317,corporate_accounting.accounts_payable.due_date@primary,[],Payment due date
+318,corporate_accounting.accounts_payable.invoice_amount@primary,[],Invoice total
+319,corporate_accounting.accounts_payable.invoice_date@primary,[],Invoice date
+320,corporate_accounting.accounts_payable.invoice_id@primary,[],Unique invoice number
+321,corporate_accounting.accounts_payable.payment_method@primary,[],Check Wire ACH
+322,corporate_accounting.accounts_payable.payment_terms@primary,[],Payment terms Net30 Net60
+323,corporate_accounting.accounts_payable.status@primary,[],Open Paid Overdue
+324,corporate_accounting.accounts_payable.vendor_id@primary,[],Vendor reference
+325,corporate_accounting.accounts_payable.vendor_name@primary,[],Vendor company name
+326,corporate_accounting.accounts_payable.vendor_tax_id@primary,[],Vendor tax identification
+327,corporate_accounting.general_ledger.account_name@primary,[],Account name
+328,corporate_accounting.general_ledger.account_number@primary,[],General ledger account number
+329,corporate_accounting.general_ledger.account_type@primary,[],Asset Liability Equity Revenue Expense
+330,corporate_accounting.general_ledger.approval_status@primary,[],Pending Approved Rejected
+331,corporate_accounting.general_ledger.credit_amount@primary,[],Credit amount
+332,corporate_accounting.general_ledger.debit_amount@primary,[],Debit amount
+333,corporate_accounting.general_ledger.department_code@primary,[],Department code
+334,corporate_accounting.general_ledger.description@primary,[],Transaction description
+335,corporate_accounting.general_ledger.entry_id@primary,[],Unique ledger entry ID
+336,corporate_accounting.general_ledger.journal_entry_id@primary,[],Journal entry reference
+337,corporate_accounting.general_ledger.posted_by@primary,['PII'],User who posted
+338,corporate_accounting.general_ledger.project_code@primary,[],Project code if applicable
+339,corporate_accounting.general_ledger.transaction_date@primary,[],Date of transaction
+340,court_records.hearing_schedule.attorney_present@primary,['PII'],Attorney attending
+341,court_records.hearing_schedule.case_number@primary,['PII'],Case reference
+342,court_records.hearing_schedule.court_name@primary,[],Court name
+343,court_records.hearing_schedule.courtroom@primary,[],Courtroom number
+344,court_records.hearing_schedule.hearing_id@primary,[],Hearing ID
+345,court_records.hearing_schedule.hearing_type@primary,[],Motion Trial Conference
+346,court_records.hearing_schedule.judge_name@primary,['PII'],Assigned judge
+347,court_records.hearing_schedule.notes@primary,['PII'],Hearing notes
+348,court_records.hearing_schedule.scheduled_date@primary,[],Hearing date time
+349,court_records.judgment_entries.case_number@primary,['PII'],Case reference
+350,court_records.judgment_entries.judgment_amount@primary,[],Judgment amount
+351,court_records.judgment_entries.judgment_date@primary,[],Judgment date
+352,court_records.judgment_entries.judgment_id@primary,[],Judgment ID
+353,court_records.judgment_entries.judgment_type@primary,[],Final Interlocutory
+354,court_records.judgment_entries.prevailing_party@primary,['PII'],Winning party
+355,court_records.judgment_entries.status@primary,[],Paid Pending Appealed
+356,customer_accounts.billing_history.amount_paid@primary,[],Payment amount
+357,customer_accounts.billing_history.billing_period@primary,[],Month Year
+358,customer_accounts.billing_history.invoice_id@primary,[],Invoice ID
+359,customer_accounts.billing_history.status@primary,[],Paid Due Overdue
+360,customer_accounts.billing_history.subscriber_id@primary,['PII'],Subscriber reference
+361,customer_accounts.billing_history.total_amount@primary,[],Invoice total
+362,customer_accounts.subscriber_profiles.date_of_birth@primary,['PII'],Birth date
+363,customer_accounts.subscriber_profiles.email@primary,['PII'],Email address
+364,customer_accounts.subscriber_profiles.first_name@primary,['PII'],First name
+365,customer_accounts.subscriber_profiles.is_active@primary,[],Active flag
+366,customer_accounts.subscriber_profiles.last_name@primary,['PII'],Last name
+367,customer_accounts.subscriber_profiles.monthly_rate@primary,[],Monthly charge
+368,customer_accounts.subscriber_profiles.phone_number@primary,['PII'],Phone number
+369,customer_accounts.subscriber_profiles.plan_name@primary,[],Service plan name
+370,customer_accounts.subscriber_profiles.service_address@primary,['PII'],Service address
+371,customer_accounts.subscriber_profiles.subscriber_id@primary,['PII'],Subscriber ID
+372,customer_analytics.purchase_history.cashier_id@primary,['PII'],Cashier employee ID
+373,customer_analytics.purchase_history.customer_id@primary,['PII'],Customer reference
+374,customer_analytics.purchase_history.discount_applied@primary,[],Discount amount
+375,customer_analytics.purchase_history.items_count@primary,[],Number of items
+376,customer_analytics.purchase_history.payment_method@primary,[],Cash Credit Debit
+377,customer_analytics.purchase_history.purchase_date@primary,[],Transaction timestamp
+378,customer_analytics.purchase_history.register_number@primary,[],Register number
+379,customer_analytics.purchase_history.store_id@primary,[],Store location
+380,customer_analytics.purchase_history.tax_amount@primary,[],Tax collected
+381,customer_analytics.purchase_history.total_amount@primary,[],Transaction total
+382,customer_analytics.purchase_history.transaction_id@primary,[],Unique transaction ID
+383,customer_analytics.returns_exchanges.customer_id@primary,['PII'],Customer reference
+384,customer_analytics.returns_exchanges.original_amount@primary,[],Original price
+385,customer_analytics.returns_exchanges.original_transaction_id@primary,[],Original purchase
+386,customer_analytics.returns_exchanges.processed_by@primary,['PII'],Employee who processed
+387,customer_analytics.returns_exchanges.reason_code@primary,[],Return reason
+388,customer_analytics.returns_exchanges.refund_amount@primary,[],Amount refunded
+389,customer_analytics.returns_exchanges.refund_method@primary,[],Original StoreCredit
+390,customer_analytics.returns_exchanges.return_date@primary,[],Date returned
+391,customer_analytics.returns_exchanges.return_id@primary,[],Return transaction ID
+392,customer_analytics.shopper_profiles.city@primary,[],City
+393,customer_analytics.shopper_profiles.customer_id@primary,['PII'],Unique customer identifier
+394,customer_analytics.shopper_profiles.date_of_birth@primary,['PII'],Birth date
+395,customer_analytics.shopper_profiles.email@primary,['PII'],Email address
+396,customer_analytics.shopper_profiles.first_name@primary,['PII'],Customer first name
+397,customer_analytics.shopper_profiles.home_address@primary,['PII'],Street address
+398,customer_analytics.shopper_profiles.last_name@primary,['PII'],Customer last name
+399,customer_analytics.shopper_profiles.loyalty_points@primary,[],Current points balance
+400,customer_analytics.shopper_profiles.loyalty_tier@primary,[],Bronze Silver Gold Platinum
+401,customer_analytics.shopper_profiles.phone_number@primary,['PII'],Phone number
+402,customer_analytics.shopper_profiles.preferred_store_id@primary,[],Preferred store
+403,customer_analytics.shopper_profiles.signup_date@primary,[],Account creation date
+404,customer_analytics.shopper_profiles.state@primary,[],State
+405,customer_analytics.shopper_profiles.total_lifetime_value@primary,[],Total spend
+406,customer_analytics.shopper_profiles.zip_code@primary,[],Postal code
+407,customer_bookings.passenger_details.booking_id@primary,[],Booking reference
+408,customer_bookings.passenger_details.date_of_birth@primary,['PII'],Date of birth
+409,customer_bookings.passenger_details.first_name@primary,['PII'],Passenger first name
+410,customer_bookings.passenger_details.last_name@primary,['PII'],Passenger last name
+411,customer_bookings.passenger_details.meal_preference@primary,[],Meal preference
+412,customer_bookings.passenger_details.nationality@primary,[],Country of citizenship
+413,customer_bookings.passenger_details.passenger_id@primary,['PII'],Passenger ID
+414,customer_bookings.passenger_details.passport_number@primary,['PII'],Passport number
+415,customer_bookings.reservation_records.booking_date@primary,[],Date booked
+416,customer_bookings.reservation_records.booking_id@primary,[],Reservation ID
+417,customer_bookings.reservation_records.confirmation_number@primary,[],Confirmation code
+418,customer_bookings.reservation_records.customer_first_name@primary,['PII'],First name
+419,customer_bookings.reservation_records.customer_last_name@primary,['PII'],Last name
+420,customer_bookings.reservation_records.destination@primary,[],Destination city
+421,customer_bookings.reservation_records.email_address@primary,['PII'],Email for confirmations
+422,customer_bookings.reservation_records.phone_number@primary,['PII'],Contact phone
+423,customer_bookings.reservation_records.total_cost@primary,[],Total booking cost
+424,customer_bookings.reservation_records.travel_date@primary,[],Travel date
+425,development_teams.developer_profiles.developer_id@primary,['PII'],Developer ID
+426,development_teams.developer_profiles.email@primary,['PII'],Work email
+427,development_teams.developer_profiles.first_name@primary,['PII'],First name
+428,development_teams.developer_profiles.hire_date@primary,[],Start date
+429,development_teams.developer_profiles.is_active@primary,[],Active flag
+430,development_teams.developer_profiles.last_name@primary,['PII'],Last name
+431,development_teams.developer_profiles.primary_language@primary,['PII'],Main language
+432,development_teams.developer_profiles.role@primary,[],Engineer Lead Manager
+433,development_teams.developer_profiles.team_name@primary,[],Team name
+434,development_teams.developer_profiles.years_experience@primary,[],Years coding
+435,development_teams.project_assignments.actual_hours@primary,[],Hours spent
+436,development_teams.project_assignments.assignment_id@primary,[],Assignment ID
+437,development_teams.project_assignments.developer_id@primary,['PII'],Developer reference
+438,development_teams.project_assignments.estimated_hours@primary,[],Estimated effort
+439,development_teams.project_assignments.project_name@primary,[],Project name
+440,development_teams.project_assignments.role_on_project@primary,[],Dev QA Lead
+441,development_teams.project_assignments.status@primary,[],Active Completed OnHold
+442,ecology.ecosystem_surveys.habitat_type@primary,[],Habitat type
+443,ecology.ecosystem_surveys.notes@primary,[],Survey notes
+444,ecology.ecosystem_surveys.observer_name@primary,['PII'],Observer name
+445,ecology.ecosystem_surveys.park_id@primary,[],Park reference
+446,ecology.ecosystem_surveys.population_estimate@primary,[],Population estimate
+447,ecology.ecosystem_surveys.species_name@primary,[],Species observed
+448,ecology.ecosystem_surveys.survey_date@primary,[],Survey date
+449,ecology.ecosystem_surveys.survey_id@primary,[],Survey identifier
+450,ecology.ecosystem_surveys.weather_conditions@primary,[],Weather
+451,ecology.fauna_records.animal_id@primary,[],Animal identifier
+452,ecology.fauna_records.avg_lifespan_years@primary,[],Lifespan
+453,ecology.fauna_records.avg_weight_kg@primary,[],Average weight
+454,ecology.fauna_records.class@primary,[],Class
+455,ecology.fauna_records.common_name@primary,[],Common name
+456,ecology.fauna_records.diet_type@primary,[],Diet type
+457,ecology.fauna_records.habitat@primary,[],Habitat
+458,ecology.fauna_records.is_endangered@primary,[],Endangered flag
+459,ecology.fauna_records.migration_pattern@primary,[],Migration
+460,ecology.fauna_records.order_name@primary,[],Order
+461,ecology.fauna_records.population_trend@primary,[],Population trend
+462,ecology.fauna_records.scientific_name@primary,[],Scientific name
+463,ecology.species_catalog.average_lifespan_years@primary,[],Average lifespan
+464,ecology.species_catalog.common_name@primary,[],Common name
+465,ecology.species_catalog.conservation_status@primary,[],Conservation status
+466,ecology.species_catalog.family@primary,[],Taxonomic family
+467,ecology.species_catalog.genus@primary,[],Genus
+468,ecology.species_catalog.habitat_type@primary,[],Habitat type
+469,ecology.species_catalog.is_endangered@primary,[],Endangered flag
+470,ecology.species_catalog.region@primary,[],Geographic region
+471,ecology.species_catalog.scientific_name@primary,[],Scientific name
+472,ecology.species_catalog.species_id@primary,[],Species identifier
+473,educational_resources.course_materials.course_id@primary,[],Course reference
+474,educational_resources.course_materials.file_path@primary,[],File location
+475,educational_resources.course_materials.is_required@primary,[],Required flag
+476,educational_resources.course_materials.material_id@primary,[],Material ID
+477,educational_resources.course_materials.material_type@primary,[],Video PDF Quiz
+478,educational_resources.course_materials.title@primary,[],Title
+479,educational_resources.course_materials.upload_date@primary,[],Upload date
+480,educational_resources.technology_assets.asset_id@primary,[],Asset tag
+481,educational_resources.technology_assets.asset_type@primary,[],Laptop Tablet Projector
+482,educational_resources.technology_assets.assigned_name@primary,['PII'],User name
+483,educational_resources.technology_assets.purchase_date@primary,[],Purchase date
+484,educational_resources.technology_assets.serial_number@primary,[],Serial number
+485,educational_resources.technology_assets.status@primary,[],Active Repaired Retired
+486,educational_resources.technology_assets.warranty_expiry@primary,[],Warranty end
+487,educational_resources.textbook_inventory.author@primary,['PII'],Author name
+488,educational_resources.textbook_inventory.book_id@primary,[],Book ID
+489,educational_resources.textbook_inventory.copies_available@primary,[],Available copies
+490,educational_resources.textbook_inventory.copies_owned@primary,[],Total copies
+491,educational_resources.textbook_inventory.grade_level@primary,[],Grade level
+492,educational_resources.textbook_inventory.isbn@primary,[],ISBN number
+493,educational_resources.textbook_inventory.subject@primary,[],Subject area
+494,educational_resources.textbook_inventory.title@primary,[],Book title
+495,element_properties.compound_database.compound_id@primary,[],Compound ID
+496,element_properties.compound_database.compound_name@primary,[],Name
+497,element_properties.compound_database.formula@primary,[],Chemical formula
+498,element_properties.compound_database.hazard_class@primary,[],Flammable Toxic Corrosive
+499,element_properties.compound_database.molecular_weight@primary,[],Molecular weight
+500,element_properties.compound_database.state_at_room_temp@primary,[],Solid Liquid Gas
+501,element_properties.periodic_table.atomic_mass@primary,[],Atomic mass
+502,element_properties.periodic_table.category@primary,[],Metal Nonmetal Noble
+503,element_properties.periodic_table.element_id@primary,[],Element atomic number
+504,element_properties.periodic_table.element_name@primary,[],Element name
+505,element_properties.periodic_table.group_number@primary,[],Periodic group
+506,element_properties.periodic_table.melting_point_celsius@primary,[],Melting point
+507,element_properties.periodic_table.period@primary,[],Period number
+508,element_properties.periodic_table.symbol@primary,[],Chemical symbol
+509,esports_operations.player_contracts.agent_name@primary,['PII'],Player agent
+510,esports_operations.player_contracts.annual_salary@primary,[],Yearly salary
+511,esports_operations.player_contracts.contract_id@primary,[],Contract ID
+512,esports_operations.player_contracts.expiration_date@primary,[],Contract end
+513,esports_operations.player_contracts.is_active@primary,[],Active flag
+514,esports_operations.player_contracts.player_id@primary,['PII'],Player reference
+515,esports_operations.player_contracts.start_date@primary,[],Contract start
+516,esports_operations.player_contracts.team_name@primary,[],Team name
+517,esports_operations.tournament_records.end_date@primary,[],Tournament end
+518,esports_operations.tournament_records.format@primary,[],Single Double RoundRobin
+519,esports_operations.tournament_records.game_title@primary,[],Game played
+520,esports_operations.tournament_records.prize_pool@primary,[],Total prize money
+521,esports_operations.tournament_records.start_date@primary,[],Tournament start
+522,esports_operations.tournament_records.tournament_id@primary,[],Tournament ID
+523,esports_operations.tournament_records.tournament_name@primary,[],Tournament name
+524,esports_operations.tournament_records.winning_team@primary,[],Winner name
+525,exchange_operations.order_book.created_time@primary,[],Order time
+526,exchange_operations.order_book.filled_quantity@primary,[],Amount filled
+527,exchange_operations.order_book.order_id@primary,[],Order ID
+528,exchange_operations.order_book.order_status@primary,[],Open Filled Cancelled
+529,exchange_operations.order_book.order_type@primary,[],Limit Market Stop
+530,exchange_operations.order_book.price@primary,[],Limit price
+531,exchange_operations.order_book.quantity@primary,[],Amount
+532,exchange_operations.order_book.side@primary,[],Buy Sell
+533,exchange_operations.order_book.trading_pair@primary,[],Pair traded
+534,exchange_operations.trading_pairs.base_currency@primary,[],Base coin
+535,exchange_operations.trading_pairs.change_24h@primary,[],24h change pct
+536,exchange_operations.trading_pairs.current_price@primary,[],Current price
+537,exchange_operations.trading_pairs.high_24h@primary,[],24h high
+538,exchange_operations.trading_pairs.last_updated@primary,[],Last price update
+539,exchange_operations.trading_pairs.low_24h@primary,[],24h low
+540,exchange_operations.trading_pairs.pair_id@primary,[],Trading pair ID
+541,exchange_operations.trading_pairs.quote_currency@primary,[],Quote coin
+542,exchange_operations.trading_pairs.volume_24h@primary,[],24h volume
+543,exchange_operations.user_accounts_crypto.country@primary,[],Country
+544,exchange_operations.user_accounts_crypto.deposit_enabled@primary,[],Can deposit
+545,exchange_operations.user_accounts_crypto.email@primary,['PII'],Email
+546,exchange_operations.user_accounts_crypto.is_verified@primary,[],Verified status
+547,exchange_operations.user_accounts_crypto.kyc_level@primary,[],KYC verification level
+548,exchange_operations.user_accounts_crypto.registered_date@primary,[],Signup date
+549,exchange_operations.user_accounts_crypto.trading_enabled@primary,[],Can trade
+550,exchange_operations.user_accounts_crypto.user_id@primary,['PII'],User ID
+551,exchange_operations.user_accounts_crypto.username@primary,['PII'],Username
+552,exchange_operations.user_accounts_crypto.withdrawal_enabled@primary,[],Can withdraw
+553,faculty_hr.course_assignments.assignment_id@primary,[],Assignment ID
+554,faculty_hr.course_assignments.course_id@primary,[],Course reference
+555,faculty_hr.course_assignments.current_enrollment@primary,[],Current students
+556,faculty_hr.course_assignments.delivery_format@primary,[],InPerson Online Hybrid
+557,faculty_hr.course_assignments.enrollment_capacity@primary,[],Max students
+558,faculty_hr.course_assignments.faculty_id@primary,['PII'],Assigned faculty
+559,faculty_hr.course_assignments.meeting_days@primary,[],Days of week
+560,faculty_hr.course_assignments.semester@primary,[],Academic semester
+561,faculty_hr.course_assignments.year@primary,[],Academic year
+562,faculty_hr.faculty_directory.department@primary,[],Academic department
+563,faculty_hr.faculty_directory.education_degree@primary,[],Highest degree
+564,faculty_hr.faculty_directory.email@primary,['PII'],Work email
+565,faculty_hr.faculty_directory.faculty_id@primary,['PII'],Faculty member ID
+566,faculty_hr.faculty_directory.first_name@primary,['PII'],Faculty first name
+567,faculty_hr.faculty_directory.hire_date@primary,[],Date of hire
+568,faculty_hr.faculty_directory.last_name@primary,['PII'],Faculty last name
+569,faculty_hr.faculty_directory.office_location@primary,[],Office building and room
+570,faculty_hr.faculty_directory.phone_extension@primary,[],Phone extension
+571,faculty_hr.faculty_directory.research_interests@primary,[],Research areas
+572,faculty_hr.faculty_directory.title@primary,[],Professor rank
+573,faculty_hr.payroll_records.base_salary@primary,[],Base salary amount
+574,faculty_hr.payroll_records.benefits_deduction@primary,[],Benefits amount
+575,faculty_hr.payroll_records.faculty_id@primary,['PII'],Faculty reference
+576,faculty_hr.payroll_records.net_pay@primary,[],Net payment
+577,faculty_hr.payroll_records.pay_period@primary,[],Pay period identifier
+578,faculty_hr.payroll_records.payroll_id@primary,[],Payroll record ID
+579,faculty_hr.payroll_records.summer_salary@primary,[],Summer teaching pay
+580,faculty_hr.payroll_records.tax_withholding@primary,[],Tax withheld
+581,farm_operations.field_inventory.acres@primary,[],Size in acres
+582,farm_operations.field_inventory.crop_current@primary,[],Current crop
+583,farm_operations.field_inventory.expected_harvest@primary,[],Harvest date
+584,farm_operations.field_inventory.field_id@primary,[],Field ID
+585,farm_operations.field_inventory.field_name@primary,[],Field name
+586,farm_operations.field_inventory.irrigation_type@primary,[],Drip Sprinkler Flood
+587,farm_operations.field_inventory.is_organic@primary,[],Organic certification
+588,farm_operations.field_inventory.planting_date@primary,[],Plant date
+589,farm_operations.field_inventory.soil_type@primary,[],Soil classification
+590,farm_operations.field_inventory.yield_estimate_bushels@primary,[],Estimated yield
+591,farm_operations.harvest_records.buyer_name@primary,['PII'],Purchaser
+592,farm_operations.harvest_records.crop_type@primary,[],Crop harvested
+593,farm_operations.harvest_records.field_id@primary,[],Field reference
+594,farm_operations.harvest_records.harvest_date@primary,[],Harvest date
+595,farm_operations.harvest_records.harvest_id@primary,[],Harvest record ID
+596,farm_operations.harvest_records.moisture_percent@primary,[],Moisture content
+597,farm_operations.harvest_records.quality_grade@primary,[],A B C
+598,farm_operations.harvest_records.quantity_bushels@primary,[],Amount harvested
+599,farm_operations.harvest_records.sale_price_per_bushel@primary,[],Price received
+600,farm_operations.harvest_records.total_revenue@primary,[],Total sale
+601,fashion_sales.customer_measurements.chest_inches@primary,[],Chest measurement
+602,fashion_sales.customer_measurements.customer_id@primary,['PII'],Customer ID
+603,fashion_sales.customer_measurements.email@primary,['PII'],Email address
+604,fashion_sales.customer_measurements.first_name@primary,['PII'],First name
+605,fashion_sales.customer_measurements.hip_inches@primary,[],Hip measurement
+606,fashion_sales.customer_measurements.last_name@primary,['PII'],Last name
+607,fashion_sales.customer_measurements.measurement_id@primary,[],Measurement record ID
+608,fashion_sales.customer_measurements.phone@primary,['PII'],Phone number
+609,fashion_sales.customer_measurements.shoe_size@primary,[],Shoe size
+610,fashion_sales.customer_measurements.waist_inches@primary,[],Waist measurement
+611,fashion_sales.order_history.color@primary,[],Color bought
+612,fashion_sales.order_history.customer_id@primary,['PII'],Customer reference
+613,fashion_sales.order_history.item_id@primary,[],Item purchased
+614,fashion_sales.order_history.order_id@primary,[],Order ID
+615,fashion_sales.order_history.quantity@primary,[],Quantity
+616,fashion_sales.order_history.size@primary,[],Size bought
+617,fashion_sales.order_history.total_amount@primary,[],Order total
+618,fashion_sales.order_history.unit_price@primary,[],Price per item
+619,film_production.cast_members.actor_first_name@primary,['PII'],Actor first name
+620,film_production.cast_members.actor_last_name@primary,['PII'],Actor last name
+621,film_production.cast_members.cast_id@primary,['PII'],Cast entry ID
+622,film_production.cast_members.movie_id@primary,[],Movie reference
+623,film_production.cast_members.role_name@primary,[],Character played
+624,film_production.cast_members.salary@primary,[],Actor salary
+625,film_production.crew_staff.crew_id@primary,['PII'],Crew member ID
+626,film_production.crew_staff.department@primary,[],Department
+627,film_production.crew_staff.movie_id@primary,[],Movie reference
+628,film_production.crew_staff.name@primary,['PII'],Crew member name
+629,film_production.crew_staff.role@primary,[],Job role
+630,film_production.movie_catalog.box_office_millions@primary,[],Box office revenue
+631,film_production.movie_catalog.budget_millions@primary,[],Production budget
+632,film_production.movie_catalog.director@primary,['PII'],Director name
+633,film_production.movie_catalog.genre@primary,[],Genre classification
+634,film_production.movie_catalog.movie_id@primary,[],Unique movie ID
+635,film_production.movie_catalog.release_year@primary,[],Release year
+636,film_production.movie_catalog.runtime_minutes@primary,[],Duration in minutes
+637,film_production.movie_catalog.studio@primary,[],Production studio
+638,film_production.movie_catalog.title@primary,[],Movie title
+639,fleet_management.driver_records.accident_count@primary,[],Accidents on record
+640,fleet_management.driver_records.driver_id@primary,['PII'],Driver ID
+641,fleet_management.driver_records.first_name@primary,['PII'],First name
+642,fleet_management.driver_records.hire_date@primary,[],Hire date
+643,fleet_management.driver_records.last_name@primary,['PII'],Last name
+644,fleet_management.driver_records.license_class@primary,[],License class
+645,fleet_management.driver_records.license_expiry@primary,[],Expiration date
+646,fleet_management.driver_records.license_number@primary,['PII'],License plate
+647,fleet_management.driver_records.phone_number@primary,['PII'],Contact phone
+648,fleet_management.vehicle_inventory.assigned_driver_id@primary,['PII'],Assigned driver
+649,fleet_management.vehicle_inventory.make@primary,[],Manufacturer
+650,fleet_management.vehicle_inventory.mileage@primary,[],Current mileage
+651,fleet_management.vehicle_inventory.model@primary,[],Model name
+652,fleet_management.vehicle_inventory.purchase_date@primary,[],Purchase date
+653,fleet_management.vehicle_inventory.status@primary,[],Active Maintenance Retired
+654,fleet_management.vehicle_inventory.vehicle_id@primary,[],Vehicle ID
+655,fleet_management.vehicle_inventory.vehicle_type@primary,[],Sedan Truck Van
+656,fleet_management.vehicle_inventory.vin_number@primary,[],Vehicle VIN
+657,fleet_management.vehicle_inventory.year@primary,[],Model year
+658,food_distribution.quality_inspections.grade@primary,[],A B C Fail
+659,food_distribution.quality_inspections.inspection_id@primary,[],Inspection ID
+660,food_distribution.quality_inspections.inspector_name@primary,['PII'],Inspector name
+661,food_distribution.quality_inspections.product_name@primary,[],Product inspected
+662,food_distribution.quality_inspections.supplier_id@primary,[],Supplier reference
+663,food_distribution.supplier_inventory.contact_email@primary,['PII'],Email address
+664,food_distribution.supplier_inventory.contact_name@primary,[],Contact person
+665,food_distribution.supplier_inventory.contact_phone@primary,['PII'],Phone number
+666,food_distribution.supplier_inventory.lead_time_days@primary,[],Order lead time
+667,food_distribution.supplier_inventory.minimum_order@primary,[],Minimum order value
+668,food_distribution.supplier_inventory.product_category@primary,[],Produce Meat Dairy Dry
+669,food_distribution.supplier_inventory.supplier_id@primary,[],Supplier ID
+670,food_distribution.supplier_inventory.supplier_name@primary,[],Supplier company
+671,game_development.bug_tracking.assigned_developer@primary,['PII'],Assigned dev ID
+672,game_development.bug_tracking.bug_id@primary,[],Bug ticket ID
+673,game_development.bug_tracking.description@primary,[],Bug description
+674,game_development.bug_tracking.game_id@primary,[],Game reference
+675,game_development.bug_tracking.reporter_email@primary,['PII'],Reporter email
+676,game_development.bug_tracking.reporter_name@primary,['PII'],Reporter name
+677,game_development.bug_tracking.resolution_date@primary,[],Fixed date
+678,game_development.bug_tracking.severity@primary,[],Critical High Medium Low
+679,game_development.bug_tracking.status@primary,[],Open Assigned Fixed Closed
+680,game_development.game_titles.content_rating@primary,[],ESRB rating
+681,game_development.game_titles.developer_name@primary,[],Developer studio
+682,game_development.game_titles.game_id@primary,[],Game identifier
+683,game_development.game_titles.game_title@primary,[],Game name
+684,game_development.game_titles.genre@primary,[],Game genre
+685,game_development.game_titles.peak_players@primary,[],Peak concurrent players
+686,game_development.game_titles.platforms@primary,[],PC PS5 Xbox Mobile
+687,game_development.game_titles.publisher_name@primary,[],Publisher
+688,game_development.game_titles.release_date@primary,[],Release date
+689,game_development.patch_notes.balance_changes@primary,[],Gameplay changes
+690,game_development.patch_notes.fixes@primary,[],Bug fixes
+691,game_development.patch_notes.game_id@primary,[],Game reference
+692,game_development.patch_notes.new_features@primary,[],New content
+693,game_development.patch_notes.patch_id@primary,[],Patch identifier
+694,game_development.patch_notes.patch_version@primary,[],Version number
+695,game_development.patch_notes.release_date@primary,[],Patch date
+696,genetics_research.gene_sequences.chromosome@primary,[],Chromosome location
+697,genetics_research.gene_sequences.end_position@primary,[],End bp
+698,genetics_research.gene_sequences.function_description@primary,[],Gene function
+699,genetics_research.gene_sequences.gene_id@primary,[],Gene identifier
+700,genetics_research.gene_sequences.gene_name@primary,[],Full name
+701,genetics_research.gene_sequences.gene_symbol@primary,[],Gene symbol
+702,genetics_research.gene_sequences.organism@primary,[],Species
+703,genetics_research.gene_sequences.related_diseases@primary,[],Associated diseases
+704,genetics_research.gene_sequences.start_position@primary,[],Start bp
+705,genetics_research.genetic_variants.alternate_allele@primary,[],Alternate allele
+706,genetics_research.genetic_variants.associated_phenotype@primary,[],Phenotype
+707,genetics_research.genetic_variants.clinical_significance@primary,[],Significance
+708,genetics_research.genetic_variants.gene_id@primary,[],Gene reference
+709,genetics_research.genetic_variants.population_frequency@primary,[],Frequency
+710,genetics_research.genetic_variants.position@primary,[],Position
+711,genetics_research.genetic_variants.reference_allele@primary,[],Reference allele
+712,genetics_research.genetic_variants.research_study_id@primary,[],Study reference
+713,genetics_research.genetic_variants.variant_id@primary,[],Variant ID
+714,genetics_research.genetic_variants.variant_type@primary,[],Variant type
+715,helpdesk_tickets.sla_metrics.first_response_at@primary,[],First response time
+716,helpdesk_tickets.sla_metrics.met_sla@primary,[],SLA met flag
+717,helpdesk_tickets.sla_metrics.metric_id@primary,[],Metric record ID
+718,helpdesk_tickets.sla_metrics.resolution_due@primary,[],Required resolution time
+719,helpdesk_tickets.sla_metrics.resolved_at@primary,[],Resolution time
+720,helpdesk_tickets.sla_metrics.response_due@primary,[],Required response time
+721,helpdesk_tickets.sla_metrics.sla_level@primary,[],Gold Silver Bronze
+722,helpdesk_tickets.sla_metrics.ticket_id@primary,[],Ticket reference
+723,helpdesk_tickets.ticket_records.assigned_to@primary,['PII'],Assigned technician ID
+724,helpdesk_tickets.ticket_records.category@primary,[],Ticket category
+725,helpdesk_tickets.ticket_records.created_date@primary,[],Creation time
+726,helpdesk_tickets.ticket_records.description@primary,['PII'],Issue description
+727,helpdesk_tickets.ticket_records.priority@primary,[],Low Medium High Critical
+728,helpdesk_tickets.ticket_records.reporter_email@primary,['PII'],Reporter email
+729,helpdesk_tickets.ticket_records.reporter_id@primary,['PII'],Reporting user ID
+730,helpdesk_tickets.ticket_records.reporter_name@primary,['PII'],Reporter name
+731,helpdesk_tickets.ticket_records.resolved_date@primary,[],Resolution time
+732,helpdesk_tickets.ticket_records.status@primary,[],Open InProgress Resolved Closed
+733,helpdesk_tickets.ticket_records.subject@primary,['PII'],Ticket subject
+734,helpdesk_tickets.ticket_records.ticket_id@primary,[],Unique ticket number
+735,hospital_operations.equipment_inventory.equipment_id@primary,[],Unique equipment ID
+736,hospital_operations.equipment_inventory.equipment_name@primary,[],Name of equipment
+737,hospital_operations.equipment_inventory.location@primary,[],Current location
+738,hospital_operations.equipment_inventory.maintenance_due_date@primary,[],Next maintenance date
+739,hospital_operations.equipment_inventory.purchase_date@primary,[],Purchase date
+740,hospital_operations.equipment_inventory.serial_number@primary,[],Equipment serial number
+741,hospital_operations.equipment_inventory.status@primary,[],Operational status
+742,hospital_operations.room_availability.building@primary,[],Building name
+743,hospital_operations.room_availability.current_patient_id@primary,['PII'],Current patient if occupied
+744,hospital_operations.room_availability.floor@primary,[],Floor number
+745,hospital_operations.room_availability.is_occupied@primary,[],Occupancy status
+746,hospital_operations.room_availability.room_id@primary,[],Room identifier
+747,hospital_operations.room_availability.room_type@primary,[],Type of room
+748,hospital_operations.staff_schedule.department@primary,[],Department name
+749,hospital_operations.staff_schedule.employee_id@primary,['PII'],Staff member ID
+750,hospital_operations.staff_schedule.employee_name@primary,['PII'],Staff member name
+751,hospital_operations.staff_schedule.is_supervisor@primary,[],Supervisor flag
+752,hospital_operations.staff_schedule.role@primary,[],Job role
+753,hospital_operations.staff_schedule.shift_end@primary,[],Shift end time
+754,hospital_operations.staff_schedule.shift_id@primary,[],Unique shift ID
+755,hospital_operations.staff_schedule.shift_start@primary,[],Shift start time
+756,hotel_operations.guest_checkin.checkin_date@primary,[],Check-in time
+757,hotel_operations.guest_checkin.checkin_id@primary,[],Check-in ID
+758,hotel_operations.guest_checkin.checkout_date@primary,[],Expected checkout
+759,hotel_operations.guest_checkin.guest_first_name@primary,['PII'],Guest first name
+760,hotel_operations.guest_checkin.guest_last_name@primary,['PII'],Guest last name
+761,hotel_operations.guest_checkin.phone_number@primary,['PII'],Phone number
+762,hotel_operations.guest_checkin.room_id@primary,[],Room assigned
+763,hotel_operations.room_inventory.base_rate@primary,[],Base nightly rate
+764,hotel_operations.room_inventory.beds_count@primary,[],Number of beds
+765,hotel_operations.room_inventory.floor@primary,[],Floor number
+766,hotel_operations.room_inventory.hotel_id@primary,[],Hotel reference
+767,hotel_operations.room_inventory.is_smoking@primary,[],Smoking allowed
+768,hotel_operations.room_inventory.room_id@primary,[],Room number
+769,hotel_operations.room_inventory.room_type@primary,[],Single Double Suite
+770,infrastructure.power_plants.capacity_mw@primary,[],Capacity in MW
+771,infrastructure.power_plants.commission_date@primary,[],Commission date
+772,infrastructure.power_plants.is_active@primary,[],Operating status
+773,infrastructure.power_plants.location@primary,[],Location
+774,infrastructure.power_plants.plant_id@primary,[],Plant ID
+775,infrastructure.power_plants.plant_name@primary,[],Plant name
+776,infrastructure.power_plants.plant_type@primary,[],Coal Gas Solar Wind Nuclear
+777,infrastructure.substation_monitoring.is_online@primary,[],Online status
+778,infrastructure.substation_monitoring.load_percent@primary,[],Current load
+779,infrastructure.substation_monitoring.location@primary,[],Location
+780,infrastructure.substation_monitoring.substation_id@primary,[],Substation ID
+781,infrastructure.substation_monitoring.substation_name@primary,[],Name
+782,infrastructure.transmission_lines.destination_substation@primary,[],End point
+783,infrastructure.transmission_lines.is_operational@primary,[],Operational flag
+784,infrastructure.transmission_lines.length_km@primary,[],Line length
+785,infrastructure.transmission_lines.line_id@primary,[],Line ID
+786,infrastructure.transmission_lines.line_name@primary,[],Line identifier
+787,infrastructure.transmission_lines.origin_substation@primary,[],Start point
+788,infrastructure.transmission_lines.voltage_kv@primary,[],Voltage class
+789,insurance_claims.claims_submissions.allowed_amount@primary,[],Insurance allowed amount
+790,insurance_claims.claims_submissions.claim_id@primary,[],Unique claim ID
+791,insurance_claims.claims_submissions.denial_reason@primary,[],Reason for denial if applicable
+792,insurance_claims.claims_submissions.diagnosis_codes@primary,[],ICD-10 codes
+793,insurance_claims.claims_submissions.paid_amount@primary,[],Amount paid by insurance
+794,insurance_claims.claims_submissions.patient_copay@primary,[],Patient copay amount
+795,insurance_claims.claims_submissions.patient_id@primary,['PII'],Reference to patient
+796,insurance_claims.claims_submissions.procedure_codes@primary,[],CPT codes
+797,insurance_claims.claims_submissions.provider_id@primary,['PII'],Healthcare provider ID
+798,insurance_claims.claims_submissions.service_date@primary,[],Date of service
+799,insurance_claims.claims_submissions.status@primary,[],Claim status
+800,insurance_claims.claims_submissions.submission_date@primary,[],Date claim submitted
+801,insurance_claims.claims_submissions.total_charge@primary,[],Total charge amount
+802,insurance_claims.policy_holders.deductible_remaining@primary,[],Remaining deductible
+803,insurance_claims.policy_holders.effective_date@primary,[],Policy start date
+804,insurance_claims.policy_holders.group_number@primary,[],Employer group number
+805,insurance_claims.policy_holders.holder_dob@primary,['PII'],Policy holder date of birth
+806,insurance_claims.policy_holders.holder_first_name@primary,['PII'],Policy holder first name
+807,insurance_claims.policy_holders.holder_last_name@primary,['PII'],Policy holder last name
+808,insurance_claims.policy_holders.holder_ssn@primary,['PII'],Policy holder SSN
+809,insurance_claims.policy_holders.plan_type@primary,[],Type of insurance plan
+810,insurance_claims.policy_holders.policy_id@primary,['PII'],Insurance policy number
+811,insurance_claims.policy_holders.premium_amount@primary,[],Monthly premium
+812,insurance_claims.policy_holders.status@primary,[],Policy status
+813,insurance_claims.policy_holders.termination_date@primary,[],Policy end date
+814,inventory_management.medication_inventory.drug_id@primary,[],Drug ID
+815,inventory_management.medication_inventory.drug_name@primary,[],Brand name
+816,inventory_management.medication_inventory.form@primary,[],Tablet Capsule Liquid
+817,inventory_management.medication_inventory.is_controlled@primary,[],Schedule drug flag
+818,inventory_management.medication_inventory.ndc_code@primary,[],National drug code
+819,inventory_management.medication_inventory.quantity_on_hand@primary,[],Stock count
+820,inventory_management.medication_inventory.strength@primary,[],Dosage strength
+821,inventory_management.product_master.brand_name@primary,[],Brand
+822,inventory_management.product_master.category@primary,[],Product category
+823,inventory_management.product_master.cost_price@primary,[],Wholesale cost
+824,inventory_management.product_master.is_active@primary,[],Currently sold flag
+825,inventory_management.product_master.is_hazmat@primary,[],Hazardous material flag
+826,inventory_management.product_master.product_id@primary,[],Unique product ID
+827,inventory_management.product_master.product_name@primary,[],Product description
+828,inventory_management.product_master.retail_price@primary,[],Retail price
+829,inventory_management.product_master.sub_category@primary,[],Subcategory
+830,inventory_management.product_master.supplier_id@primary,[],Primary supplier
+831,inventory_management.product_master.upc_code@primary,[],Universal product code
+832,inventory_management.product_master.weight_pounds@primary,[],Product weight
+833,inventory_management.purchase_orders.expected_delivery@primary,[],Expected delivery
+834,inventory_management.purchase_orders.order_date@primary,[],Order placement date
+835,inventory_management.purchase_orders.po_number@primary,[],Purchase order number
+836,inventory_management.purchase_orders.status@primary,[],Pending Shipped Received
+837,inventory_management.purchase_orders.supplier_id@primary,[],Supplier reference
+838,inventory_management.purchase_orders.total_cost@primary,[],Total order cost
+839,inventory_management.stock_levels.last_receipt_date@primary,[],Last receipt date
+840,inventory_management.stock_levels.last_sale_date@primary,[],Last sale date
+841,inventory_management.stock_levels.product_id@primary,[],Product reference
+842,inventory_management.stock_levels.quantity_available@primary,[],Available for sale
+843,inventory_management.stock_levels.quantity_on_hand@primary,[],Current quantity
+844,inventory_management.stock_levels.quantity_reserved@primary,[],Reserved for orders
+845,inventory_management.stock_levels.reorder_point@primary,[],Reorder threshold
+846,inventory_management.stock_levels.stock_id@primary,[],Stock record ID
+847,inventory_management.stock_levels.warehouse_id@primary,[],Warehouse location
+848,investment_accounts.client_portfolios.account_opened_date@primary,[],Account creation date
+849,investment_accounts.client_portfolios.account_type@primary,[],Type of investment account
+850,investment_accounts.client_portfolios.advisor_id@primary,['PII'],Assigned advisor ID
+851,investment_accounts.client_portfolios.client_email@primary,['PII'],Client email address
+852,investment_accounts.client_portfolios.client_id@primary,['PII'],Client reference ID
+853,investment_accounts.client_portfolios.client_name@primary,['PII'],Client full name
+854,investment_accounts.client_portfolios.client_ssn@primary,['PII'],Client Social Security Number
+855,investment_accounts.client_portfolios.current_balance@primary,[],Current account balance
+856,investment_accounts.client_portfolios.portfolio_id@primary,['PII'],Unique portfolio identifier
+857,investment_accounts.client_portfolios.risk_tolerance@primary,[],Client risk tolerance level
+858,investment_accounts.client_portfolios.total_contributions@primary,[],Total money contributed
+859,investment_accounts.client_portfolios.total_withdrawals@primary,[],Total money withdrawn
+860,investment_accounts.dividend_payments.dividend_per_share@primary,[],Dividend per share
+861,investment_accounts.dividend_payments.payment_date@primary,[],Payment date
+862,investment_accounts.dividend_payments.payment_id@primary,[],Dividend payment ID
+863,investment_accounts.dividend_payments.portfolio_id@primary,['PII'],Portfolio reference
+864,investment_accounts.dividend_payments.reinvestment_flag@primary,[],Reinvested flag
+865,investment_accounts.dividend_payments.total_amount@primary,[],Total payment
+866,investment_accounts.trade_execution.commission@primary,[],Commission charged
+867,investment_accounts.trade_execution.execution_venue@primary,[],Exchange or venue
+868,investment_accounts.trade_execution.portfolio_id@primary,['PII'],Portfolio reference
+869,investment_accounts.trade_execution.price_per_share@primary,[],Execution price
+870,investment_accounts.trade_execution.quantity@primary,[],Number of shares
+871,investment_accounts.trade_execution.security_name@primary,[],Security description
+872,investment_accounts.trade_execution.security_symbol@primary,[],Ticker symbol
+873,investment_accounts.trade_execution.total_amount@primary,[],Total transaction amount
+874,investment_accounts.trade_execution.trade_date@primary,[],Date and time of trade
+875,investment_accounts.trade_execution.trade_id@primary,[],Unique trade identifier
+876,investment_accounts.trade_execution.trader_id@primary,['PII'],Trader who executed
+877,investment_accounts.trade_execution.transaction_type@primary,[],Buy or Sell
+878,k12_schools.class_schedule.course_name@primary,[],Class name
+879,k12_schools.class_schedule.period_number@primary,[],Period 1-8
+880,k12_schools.class_schedule.room_number@primary,[],Classroom
+881,k12_schools.class_schedule.schedule_id@primary,[],Schedule ID
+882,k12_schools.class_schedule.student_id@primary,['PII'],Student reference
+883,k12_schools.grade_records.course_name@primary,[],Course name
+884,k12_schools.grade_records.grade_letter@primary,[],Letter grade
+885,k12_schools.grade_records.percent_score@primary,[],Percentage score
+886,k12_schools.grade_records.record_id@primary,[],Grade record ID
+887,k12_schools.grade_records.semester@primary,[],Fall Spring
+888,k12_schools.grade_records.student_id@primary,['PII'],Student reference
+889,k12_schools.grade_records.teacher_name@primary,['PII'],Teacher name
+890,k12_schools.grade_records.year@primary,[],School year
+891,k12_schools.student_enrollment.date_of_birth@primary,['PII'],Birth date
+892,k12_schools.student_enrollment.first_name@primary,['PII'],Student first name
+893,k12_schools.student_enrollment.grade_level@primary,[],Current grade
+894,k12_schools.student_enrollment.guardian_email@primary,['PII'],Guardian email
+895,k12_schools.student_enrollment.guardian_name@primary,['PII'],Parent guardian name
+896,k12_schools.student_enrollment.guardian_phone@primary,['PII'],Guardian phone
+897,k12_schools.student_enrollment.home_address@primary,['PII'],Street address
+898,k12_schools.student_enrollment.last_name@primary,['PII'],Student last name
+899,k12_schools.student_enrollment.school_name@primary,[],Assigned school
+900,k12_schools.student_enrollment.student_id@primary,['PII'],Unique student ID
+901,laboratory_operations.chemical_inventory.cas_number@primary,[],CAS registry number
+902,laboratory_operations.chemical_inventory.chemical_name@primary,[],Chemical name
+903,laboratory_operations.chemical_inventory.expiration_date@primary,[],Expiration date
+904,laboratory_operations.chemical_inventory.purity_percent@primary,[],Purity level
+905,laboratory_operations.chemical_inventory.quantity_grams@primary,[],Amount in grams
+906,laboratory_operations.chemical_inventory.storage_location@primary,[],Shelf location
+907,library_management.borrower_accounts.borrower_id@primary,['PII'],Borrower card ID
+908,library_management.borrower_accounts.email_address@primary,['PII'],Email address
+909,library_management.borrower_accounts.fines_owed@primary,[],Outstanding fines
+910,library_management.borrower_accounts.first_name@primary,['PII'],First name
+911,library_management.borrower_accounts.last_name@primary,['PII'],Last name
+912,library_management.borrower_accounts.phone_number@primary,['PII'],Phone number
+913,library_management.catalog_entries.author@primary,['PII'],Author name
+914,library_management.catalog_entries.available_copies@primary,[],Currently available
+915,library_management.catalog_entries.call_number@primary,[],Library call number
+916,library_management.catalog_entries.catalog_id@primary,[],Catalog entry ID
+917,library_management.catalog_entries.isbn@primary,[],ISBN number
+918,library_management.catalog_entries.title@primary,[],Book title
+919,library_management.catalog_entries.total_copies@primary,[],Total copies owned
+920,library_management.loan_transactions.borrower_id@primary,['PII'],Borrower reference
+921,library_management.loan_transactions.catalog_id@primary,[],Book reference
+922,library_management.loan_transactions.checkout_date@primary,[],Checkout date
+923,library_management.loan_transactions.due_date@primary,[],Due date
+924,library_management.loan_transactions.late_days@primary,[],Days overdue
+925,library_management.loan_transactions.loan_id@primary,[],Loan transaction ID
+926,library_management.loan_transactions.return_date@primary,[],Actual return
+927,life_insurance.claims_history.approved_amount@primary,[],Amount approved
+928,life_insurance.claims_history.claim_amount@primary,[],Amount claimed
+929,life_insurance.claims_history.claim_filed_date@primary,[],Filing date
+930,life_insurance.claims_history.claim_id@primary,[],Unique claim reference
+931,life_insurance.claims_history.claim_type@primary,[],Death Accidental Benefit
+932,life_insurance.claims_history.claimant_name@primary,['PII'],Name of claimant
+933,life_insurance.claims_history.decision_date@primary,[],Decision date
+934,life_insurance.claims_history.incident_date@primary,[],Date of incident
+935,life_insurance.claims_history.investigator_id@primary,['PII'],Assigned investigator
+936,life_insurance.claims_history.policy_number@primary,['PII'],Associated policy
+937,life_insurance.claims_history.status@primary,[],Pending Approved Denied
+938,life_insurance.policy_contracts.agent_id@primary,['PII'],Issuing agent ID
+939,life_insurance.policy_contracts.agent_name@primary,['PII'],Agent full name
+940,life_insurance.policy_contracts.annual_premium@primary,[],Annual premium amount
+941,life_insurance.policy_contracts.beneficiary_name@primary,['PII'],Primary beneficiary name
+942,life_insurance.policy_contracts.coverage_amount@primary,[],Face value amount
+943,life_insurance.policy_contracts.expiration_date@primary,[],Policy expiration date
+944,life_insurance.policy_contracts.insured_dob@primary,['PII'],Date of birth
+945,life_insurance.policy_contracts.insured_first_name@primary,[],Insured person first name
+946,life_insurance.policy_contracts.insured_last_name@primary,['PII'],Insured person last name
+947,life_insurance.policy_contracts.issue_date@primary,[],Policy issue date
+948,life_insurance.policy_contracts.policy_number@primary,['PII'],Unique policy number
+949,life_insurance.policy_contracts.policy_type@primary,[],Term Whole Life Universal
+950,life_insurance.policy_contracts.relationship@primary,[],Relationship to insured
+951,life_insurance.policy_contracts.status@primary,[],Active Lapsed Surrendered
+952,live_performances.concert_schedule.artist_id@primary,['PII'],Artist reference
+953,live_performances.concert_schedule.capacity@primary,[],Venue capacity
+954,live_performances.concert_schedule.concert_id@primary,[],Concert identifier
+955,live_performances.concert_schedule.event_date@primary,[],Event date and time
+956,live_performances.concert_schedule.gross_revenue@primary,[],Total revenue
+957,live_performances.concert_schedule.ticket_price_min@primary,[],Min ticket price
+958,live_performances.concert_schedule.tickets_sold@primary,[],Tickets sold
+959,live_performances.concert_schedule.venue_city@primary,[],City
+960,live_performances.concert_schedule.venue_name@primary,[],Venue name
+961,live_performances.tour_dates.artist_id@primary,['PII'],Artist reference
+962,live_performances.tour_dates.end_date@primary,[],Tour end
+963,live_performances.tour_dates.start_date@primary,[],Tour start
+964,live_performances.tour_dates.total_revenue@primary,[],Total revenue
+965,live_performances.tour_dates.total_shows@primary,[],Number of shows
+966,live_performances.tour_dates.tour_id@primary,[],Tour identifier
+967,live_performances.tour_dates.tour_name@primary,[],Tour name
+968,live_performances.venue_master.address@primary,[],Street address
+969,live_performances.venue_master.city@primary,[],City
+970,live_performances.venue_master.contact_name@primary,['PII'],Contact person
+971,live_performances.venue_master.contact_phone@primary,['PII'],Contact phone
+972,live_performances.venue_master.seating_capacity@primary,[],Max capacity
+973,live_performances.venue_master.venue_id@primary,[],Venue identifier
+974,live_performances.venue_master.venue_name@primary,[],Venue name
+975,livestock_management.animal_herd.animal_id@primary,[],Animal tag ID
+976,livestock_management.animal_herd.birth_date@primary,[],Date of birth
+977,livestock_management.animal_herd.breed@primary,[],Breed name
+978,livestock_management.animal_herd.current_pasture@primary,[],Pasture location
+979,livestock_management.animal_herd.gender@primary,[],Male Female
+980,livestock_management.animal_herd.health_status@primary,[],Healthy Sick
+981,livestock_management.animal_herd.species@primary,[],Cattle Pig Sheep Goat
+982,livestock_management.animal_herd.vaccinations_current@primary,[],Up to date flag
+983,livestock_management.animal_herd.weight_lbs@primary,[],Current weight
+984,livestock_management.feeding_schedules.animal_id@primary,[],Animal reference
+985,livestock_management.feeding_schedules.cost_per_feeding@primary,[],Cost
+986,livestock_management.feeding_schedules.feed_type@primary,[],Grain Hay Silage
+987,livestock_management.feeding_schedules.feeding_method@primary,[],Manual Automated
+988,livestock_management.feeding_schedules.feeding_time@primary,[],Feeding time
+989,livestock_management.feeding_schedules.quantity_lbs@primary,[],Amount fed
+990,livestock_management.feeding_schedules.schedule_id@primary,[],Schedule ID
+991,medical_research.genetic_samples.collection_date@primary,[],Collection date
+992,medical_research.genetic_samples.consent_obtained@primary,[],Consent flag
+993,medical_research.genetic_samples.dna_concentration@primary,[],DNA concentration ng/uL
+994,medical_research.genetic_samples.institution@primary,[],Research institution
+995,medical_research.genetic_samples.patient_id@primary,['PII'],Patient reference
+996,medical_research.genetic_samples.quality_score@primary,[],Quality score
+997,medical_research.genetic_samples.researcher_name@primary,['PII'],Researcher name
+998,medical_research.genetic_samples.sample_id@primary,[],Sample identifier
+999,medical_research.genetic_samples.source_organism@primary,[],Source organism
+1000,medical_research.genetic_samples.storage_location@primary,[],Storage location
+1001,medical_research.genetic_samples.tissue_type@primary,[],Tissue type
+1002,medical_research.patient_records.allergies@primary,[],Known allergies
+1003,medical_research.patient_records.blood_type@primary,[],Blood type
+1004,medical_research.patient_records.date_of_birth@primary,['PII'],Date of birth
+1005,medical_research.patient_records.email@primary,['PII'],Email address
+1006,medical_research.patient_records.enrollment_date@primary,[],Study enrollment date
+1007,medical_research.patient_records.first_name@primary,['PII'],Patient first name
+1008,medical_research.patient_records.gender@primary,['PII'],Gender
+1009,medical_research.patient_records.home_address@primary,['PII'],Address
+1010,medical_research.patient_records.last_name@primary,['PII'],Patient last name
+1011,medical_research.patient_records.patient_id@primary,['PII'],Unique patient identifier
+1012,medical_research.patient_records.phone@primary,['PII'],Phone number
+1013,medical_research.patient_records.primary_diagnosis@primary,[],Primary diagnosis
+1014,medical_services.appointment_schedule.appointment_date@primary,[],Scheduled appointment time
+1015,medical_services.appointment_schedule.appointment_id@primary,[],Unique appointment ID
+1016,medical_services.appointment_schedule.appointment_type@primary,[],Type of visit
+1017,medical_services.appointment_schedule.check_in_time@primary,[],Patient check in time
+1018,medical_services.appointment_schedule.department@primary,[],Medical department
+1019,medical_services.appointment_schedule.notes@primary,['PII'],Pre-appointment notes
+1020,medical_services.appointment_schedule.patient_id@primary,['PII'],Reference to patient
+1021,medical_services.appointment_schedule.physician_id@primary,['PII'],ID of assigned physician
+1022,medical_services.appointment_schedule.room_number@primary,[],Exam room number
+1023,medical_services.appointment_schedule.status@primary,[],Appointment status
+1024,medical_services.lab_test_results.collected_date@primary,[],Sample collection time
+1025,medical_services.lab_test_results.is_abnormal@primary,[],Flag for abnormal results
+1026,medical_services.lab_test_results.ordered_by@primary,['PII'],Physician who ordered test
+1027,medical_services.lab_test_results.patient_id@primary,['PII'],Reference to patient
+1028,medical_services.lab_test_results.reference_range@primary,[],Normal reference range
+1029,medical_services.lab_test_results.result_value@primary,[],Test result value
+1030,medical_services.lab_test_results.results_reported_date@primary,[],When results were reported
+1031,medical_services.lab_test_results.test_code@primary,[],Standard test code
+1032,medical_services.lab_test_results.test_id@primary,[],Unique lab test ID
+1033,medical_services.lab_test_results.test_type@primary,[],Type of lab test
+1034,medical_services.lab_test_results.unit@primary,[],Unit of measurement
+1035,medical_services.prescription_records.date_prescribed@primary,[],Date prescription was written
+1036,medical_services.prescription_records.dosage@primary,[],Dosage instructions
+1037,medical_services.prescription_records.expiration_date@primary,[],Prescription expiration
+1038,medical_services.prescription_records.frequency@primary,[],Frequency of dose
+1039,medical_services.prescription_records.medication_name@primary,[],Name of medication
+1040,medical_services.prescription_records.patient_id@primary,['PII'],Reference to patient
+1041,medical_services.prescription_records.pharmacy_id@primary,[],Dispensing pharmacy ID
+1042,medical_services.prescription_records.prescribing_physician_id@primary,['PII'],ID of prescribing doctor
+1043,medical_services.prescription_records.prescription_id@primary,[],Unique prescription ID
+1044,medical_services.prescription_records.quantity@primary,[],Quantity prescribed
+1045,medical_services.prescription_records.refills_remaining@primary,[],Number of refills left
+1046,municipal_services.building_permits.applicant_email@primary,['PII'],Applicant email
+1047,municipal_services.building_permits.applicant_name@primary,['PII'],Applicant name
+1048,municipal_services.building_permits.applicant_phone@primary,['PII'],Phone number
+1049,municipal_services.building_permits.application_date@primary,[],Submission date
+1050,municipal_services.building_permits.approval_date@primary,[],Approval date
+1051,municipal_services.building_permits.estimated_cost@primary,[],Project cost
+1052,municipal_services.building_permits.permit_id@primary,[],Permit number
+1053,municipal_services.building_permits.permit_type@primary,[],Build Renovate Demolish
+1054,municipal_services.building_permits.property_address@primary,['PII'],Property address
+1055,municipal_services.building_permits.status@primary,[],Pending Approved Denied
+1056,municipal_services.business_licenses.address@primary,[],Business address
+1057,municipal_services.business_licenses.business_name@primary,[],Business name
+1058,municipal_services.business_licenses.business_type@primary,[],Type of business
+1059,municipal_services.business_licenses.expiration_date@primary,[],Expiry date
+1060,municipal_services.business_licenses.is_active@primary,[],Active license flag
+1061,municipal_services.business_licenses.issue_date@primary,[],Issue date
+1062,municipal_services.business_licenses.license_id@primary,[],License number
+1063,municipal_services.business_licenses.license_type@primary,[],General Health Alcohol
+1064,municipal_services.business_licenses.owner_name@primary,['PII'],Owner name
+1065,municipal_services.business_licenses.owner_ssn@primary,['PII'],Owner SSN
+1066,municipal_services.service_requests.citizen_email@primary,['PII'],Contact email
+1067,municipal_services.service_requests.citizen_id@primary,['PII'],Requester citizen ID
+1068,municipal_services.service_requests.citizen_name@primary,['PII'],Requester name
+1069,municipal_services.service_requests.citizen_phone@primary,['PII'],Contact phone
+1070,municipal_services.service_requests.description@primary,['PII'],Request description
+1071,municipal_services.service_requests.location@primary,[],Service location
+1072,municipal_services.service_requests.priority@primary,[],Low Medium High
+1073,municipal_services.service_requests.request_id@primary,[],Service request ID
+1074,municipal_services.service_requests.service_type@primary,[],Type of service
+1075,municipal_services.service_requests.status@primary,[],Submitted Assigned Resolved
+1076,network_infrastructure.devices.device_id@primary,[],Unique device identifier
+1077,network_infrastructure.devices.device_name@primary,[],Device hostname
+1078,network_infrastructure.devices.device_type@primary,[],Server Router Switch Firewall
+1079,network_infrastructure.devices.ip_address@primary,[],Primary IP address
+1080,network_infrastructure.devices.is_production@primary,[],Production flag
+1081,network_infrastructure.devices.last_patch_date@primary,[],Last security patch
+1082,network_infrastructure.devices.location@primary,[],Physical location
+1083,network_infrastructure.devices.mac_address@primary,[],MAC address
+1084,network_infrastructure.devices.manufacturer@primary,[],Hardware vendor
+1085,network_infrastructure.devices.model@primary,[],Device model
+1086,network_infrastructure.devices.os_version@primary,[],Operating system version
+1087,network_infrastructure.devices.purchase_date@primary,[],Acquisition date
+1088,network_infrastructure.devices.serial_number@primary,[],Hardware serial
+1089,network_infrastructure.devices.warranty_expiry@primary,[],Warranty end date
+1090,network_infrastructure.dns_records.created_date@primary,[],Creation time
+1091,network_infrastructure.dns_records.hostname@primary,[],Record name
+1092,network_infrastructure.dns_records.modified_date@primary,[],Last modification
+1093,network_infrastructure.dns_records.record_id@primary,[],DNS record ID
+1094,network_infrastructure.dns_records.record_type@primary,[],A AAAA CNAME MX
+1095,network_infrastructure.dns_records.target_ip@primary,[],Target IP address
+1096,network_infrastructure.dns_records.ttl@primary,[],Time to live seconds
+1097,network_infrastructure.dns_records.zone_name@primary,[],DNS zone
+1098,network_monitoring.signal_readings.connected_users@primary,[],Active users
+1099,network_monitoring.signal_readings.latency_ms@primary,[],Network latency
+1100,network_monitoring.signal_readings.reading_id@primary,[],Reading ID
+1101,network_monitoring.signal_readings.signal_strength_dbm@primary,[],Signal strength
+1102,network_monitoring.signal_readings.site_id@primary,[],Tower site reference
+1103,network_monitoring.tower_sites.is_active@primary,[],Active status
+1104,network_monitoring.tower_sites.latitude@primary,[],Latitude
+1105,network_monitoring.tower_sites.longitude@primary,[],Longitude
+1106,network_monitoring.tower_sites.site_id@primary,[],Tower site ID
+1107,network_monitoring.tower_sites.site_name@primary,[],Site name
+1108,network_monitoring.tower_sites.tower_height_ft@primary,[],Tower height
+1109,nutrition_database.diet_plans.carbs_grams@primary,[],Carbs target
+1110,nutrition_database.diet_plans.daily_calories@primary,[],Target calories
+1111,nutrition_database.diet_plans.is_keto@primary,[],Keto diet flag
+1112,nutrition_database.diet_plans.is_vegan@primary,[],Vegan flag
+1113,nutrition_database.diet_plans.meal_count@primary,[],Meals per day
+1114,nutrition_database.diet_plans.plan_id@primary,[],Diet plan ID
+1115,nutrition_database.diet_plans.plan_name@primary,[],Plan name
+1116,nutrition_database.diet_plans.protein_grams@primary,[],Protein target
+1117,nutrition_database.food_nutrients.calories@primary,[],Calories per serving
+1118,nutrition_database.food_nutrients.carbohydrates_grams@primary,[],Carbs content
+1119,nutrition_database.food_nutrients.fat_grams@primary,[],Fat content
+1120,nutrition_database.food_nutrients.food_id@primary,[],Food item ID
+1121,nutrition_database.food_nutrients.food_name@primary,[],Food description
+1122,nutrition_database.food_nutrients.protein_grams@primary,[],Protein content
+1123,nutrition_database.food_nutrients.serving_size@primary,[],Serving in grams
+1124,nutrition_database.food_nutrients.sodium_mg@primary,[],Sodium in mg
+1125,nutrition_database.food_nutrients.sugar_grams@primary,[],Sugar content
+1126,observation_logs.image_archive.exposure_seconds@primary,[],Exposure time
+1127,observation_logs.image_archive.file_path@primary,[],File location
+1128,observation_logs.image_archive.file_size_mb@primary,[],File size
+1129,observation_logs.image_archive.filter_used@primary,[],Light filter
+1130,observation_logs.image_archive.image_id@primary,[],Image ID
+1131,observation_logs.image_archive.is_calibrated@primary,[],Calibrated flag
+1132,observation_logs.image_archive.session_id@primary,[],Session reference
+1133,observation_logs.image_archive.target_name@primary,[],Target object
+1134,observation_logs.telescope_sessions.end_time@primary,[],End
+1135,observation_logs.telescope_sessions.location@primary,[],Observatory location
+1136,observation_logs.telescope_sessions.observation_date@primary,[],Date
+1137,observation_logs.telescope_sessions.observer_name@primary,['PII'],Observer
+1138,observation_logs.telescope_sessions.session_id@primary,[],Session ID
+1139,observation_logs.telescope_sessions.start_time@primary,[],Start
+1140,observation_logs.telescope_sessions.target_object@primary,[],Object observed
+1141,observation_logs.telescope_sessions.telescope_name@primary,[],Telescope used
+1142,observation_logs.telescope_sessions.weather_conditions@primary,[],Sky condition
+1143,patient_records.billing_records.billed_amount@primary,[],Amount billed
+1144,patient_records.billing_records.insurance_coverage@primary,[],Insurance payment
+1145,patient_records.billing_records.invoice_id@primary,[],Unique billing invoice ID
+1146,patient_records.billing_records.patient_id@primary,['PII'],Reference to patient
+1147,patient_records.billing_records.patient_responsibility@primary,[],Amount owed by patient
+1148,patient_records.billing_records.payment_status@primary,[],Payment status
+1149,patient_records.billing_records.procedure_code@primary,[],CPT procedure code
+1150,patient_records.billing_records.procedure_description@primary,[],Description of procedure
+1151,patient_records.billing_records.service_date@primary,[],Date of service
+1152,patient_records.medical_history.date_diagnosed@primary,[],Date of diagnosis
+1153,patient_records.medical_history.diagnosis_code@primary,[],ICD-10 diagnosis code
+1154,patient_records.medical_history.diagnosis_description@primary,[],Description of diagnosis
+1155,patient_records.medical_history.follow_up_date@primary,[],Scheduled follow up
+1156,patient_records.medical_history.hospital_name@primary,[],Name of hospital
+1157,patient_records.medical_history.lab_results_summary@primary,['PII'],Summary of lab results
+1158,patient_records.medical_history.notes@primary,['PII'],Additional clinical notes
+1159,patient_records.medical_history.patient_id@primary,['PII'],Reference to patient
+1160,patient_records.medical_history.prescribed_medications@primary,[],List of prescribed meds
+1161,patient_records.medical_history.record_id@primary,[],Unique medical record ID
+1162,patient_records.medical_history.treating_physician_id@primary,[],ID of treating physician
+1163,patient_records.medical_history.treatment_plan@primary,[],Prescribed treatment plan
+1164,patient_records.patient_master.allergies@primary,[],Known allergies list
+1165,patient_records.patient_master.blood_type@primary,[],Patient blood type
+1166,patient_records.patient_master.date_of_birth@primary,['PII'],Patient date of birth
+1167,patient_records.patient_master.emergency_contact_name@primary,['PII'],Emergency contact full name
+1168,patient_records.patient_master.emergency_contact_phone@primary,['PII'],Emergency contact phone number
+1169,patient_records.patient_master.first_name@primary,['PII'],Patient first name
+1170,patient_records.patient_master.home_address@primary,['PII'],Patient residential address
+1171,patient_records.patient_master.last_name@primary,['PII'],Patient last name
+1172,patient_records.patient_master.patient_id@primary,['PII'],Unique identifier for the patient
+1173,patient_records.patient_master.phone_number@primary,['PII'],Patient contact phone
+1174,patient_records.patient_master.primary_insurance_id@primary,['PII'],Primary insurance member ID
+1175,patient_records.patient_master.primary_physician_id@primary,['PII'],ID of primary care physician
+1176,patient_records.patient_master.social_security_number@primary,['PII'],Patient SSN for insurance
+1177,pet_owners.owner_registration.address@primary,['PII'],Street address
+1178,pet_owners.owner_registration.email@primary,['PII'],Email address
+1179,pet_owners.owner_registration.first_name@primary,['PII'],First name
+1180,pet_owners.owner_registration.last_name@primary,['PII'],Last name
+1181,pet_owners.owner_registration.license_number@primary,['PII'],License number
+1182,pet_owners.owner_registration.owner_id@primary,['PII'],Owner ID
+1183,pet_owners.owner_registration.phone@primary,['PII'],Phone number
+1184,pet_owners.pet_records.breed@primary,[],Breed name
+1185,pet_owners.pet_records.date_of_birth@primary,[],Birth date
+1186,pet_owners.pet_records.microchip_id@primary,['PII'],Microchip number
+1187,pet_owners.pet_records.owner_id@primary,['PII'],Owner reference
+1188,pet_owners.pet_records.pet_id@primary,[],Pet ID
+1189,pet_owners.pet_records.pet_name@primary,[],Pet name
+1190,pet_owners.pet_records.spayed_neutered@primary,[],Neutered flag
+1191,pet_owners.pet_records.species@primary,[],Dog Cat Bird
+1192,pet_owners.pet_records.vaccinations_current@primary,[],Vaccinated flag
+1193,player_profiles.achievement_records.achievement_id@primary,[],Achievement ID
+1194,player_profiles.achievement_records.achievement_name@primary,[],Achievement title
+1195,player_profiles.achievement_records.game_title@primary,[],Game name
+1196,player_profiles.achievement_records.player_id@primary,['PII'],Player reference
+1197,player_profiles.achievement_records.points_value@primary,[],Points earned
+1198,player_profiles.achievement_records.rarity_percent@primary,[],Rarity percentage
+1199,player_profiles.achievement_records.unlocked_date@primary,[],Unlock timestamp
+1200,player_profiles.player_accounts.account_status@primary,[],Active Banned Suspended
+1201,player_profiles.player_accounts.country@primary,[],Country of residence
+1202,player_profiles.player_accounts.date_of_birth@primary,['PII'],Player birth date
+1203,player_profiles.player_accounts.email_address@primary,['PII'],Email address
+1204,player_profiles.player_accounts.lifetime_spend@primary,[],Total money spent
+1205,player_profiles.player_accounts.player_id@primary,['PII'],Unique player ID
+1206,player_profiles.player_accounts.registration_date@primary,[],Account creation
+1207,player_profiles.player_accounts.username@primary,['PII'],Display username
+1208,player_profiles.player_stats.achievement_count@primary,[],Achievements unlocked
+1209,player_profiles.player_stats.current_level@primary,[],Player level
+1210,player_profiles.player_stats.game_title@primary,[],Game name
+1211,player_profiles.player_stats.games_lost@primary,[],Defeats
+1212,player_profiles.player_stats.games_won@primary,[],Victories
+1213,player_profiles.player_stats.hours_played@primary,[],Total hours played
+1214,player_profiles.player_stats.last_played_date@primary,[],Last session time
+1215,player_profiles.player_stats.player_id@primary,['PII'],Player reference
+1216,player_profiles.player_stats.stats_id@primary,[],Stats record ID
+1217,player_profiles.player_stats.win_rate@primary,[],Win percentage
+1218,prescription_management.patient_allergies.allergen@primary,[],Allergen name
+1219,prescription_management.patient_allergies.allergy_id@primary,[],Allergy record ID
+1220,prescription_management.patient_allergies.first_name@primary,['PII'],First name
+1221,prescription_management.patient_allergies.last_name@primary,['PII'],Last name
+1222,prescription_management.prescriptions.date_of_birth@primary,['PII'],Patient DOB
+1223,prescription_management.prescriptions.date_written@primary,[],Prescription date
+1224,prescription_management.prescriptions.dosage@primary,[],Dosage instructions
+1225,prescription_management.prescriptions.is_controlled@primary,[],Controlled substance flag
+1226,prescription_management.prescriptions.medication_name@primary,[],Drug name
+1227,prescription_management.prescriptions.ndc_code@primary,[],National drug code
+1228,prescription_management.prescriptions.patient_first_name@primary,['PII'],Patient first name
+1229,prescription_management.prescriptions.patient_last_name@primary,['PII'],Patient last name
+1230,prescription_management.prescriptions.prescribing_physician@primary,['PII'],Doctor name
+1231,prescription_management.prescriptions.quantity@primary,[],Quantity prescribed
+1232,prescription_management.prescriptions.refills_remaining@primary,[],Refills left
+1233,prescription_management.prescriptions.rx_id@primary,[],Prescription ID
+1234,product_catalog.apparel_items.brand_name@primary,[],Brand
+1235,product_catalog.apparel_items.category@primary,[],Tops Bottoms Dresses
+1236,product_catalog.apparel_items.color_options@primary,[],Color variants
+1237,product_catalog.apparel_items.is_active@primary,[],Currently sold
+1238,product_catalog.apparel_items.item_id@primary,[],Unique item ID
+1239,product_catalog.apparel_items.item_name@primary,[],Product name
+1240,product_catalog.apparel_items.material@primary,[],Fabric material
+1241,product_catalog.apparel_items.retail_price@primary,[],Retail price
+1242,product_catalog.apparel_items.season@primary,[],Spring Summer Fall Winter
+1243,product_catalog.apparel_items.size_range@primary,[],Available sizes
+1244,product_catalog.apparel_items.wholesale_cost@primary,[],Wholesale cost
+1245,product_catalog.designer_profiles.brand_name@primary,['PII'],Brand they design for
+1246,product_catalog.designer_profiles.designer_id@primary,['PII'],Designer ID
+1247,product_catalog.designer_profiles.designer_name@primary,['PII'],Full name
+1248,product_catalog.designer_profiles.email@primary,['PII'],Contact email
+1249,product_catalog.designer_profiles.specialty@primary,[],Design specialty
+1250,production_floor.assembly_lines.hourly_capacity@primary,[],Units per hour
+1251,production_floor.assembly_lines.last_maintenance@primary,[],Maintenance date
+1252,production_floor.assembly_lines.line_id@primary,[],Line ID
+1253,production_floor.assembly_lines.line_name@primary,[],Line identifier
+1254,production_floor.assembly_lines.location@primary,[],Building Zone
+1255,production_floor.assembly_lines.product_type@primary,[],Product being made
+1256,production_floor.assembly_lines.shift_schedule@primary,[],Shift pattern
+1257,production_floor.assembly_lines.status@primary,[],Running Idle Maintenance
+1258,production_floor.employee_shifts.employee_id@primary,['PII'],Employee ID
+1259,production_floor.employee_shifts.employee_name@primary,['PII'],Employee name
+1260,production_floor.employee_shifts.is_supervisor@primary,[],Supervisor flag
+1261,production_floor.employee_shifts.line_id@primary,[],Assigned line
+1262,production_floor.employee_shifts.position@primary,[],Operator Supervisor
+1263,production_floor.employee_shifts.shift_date@primary,[],Work date
+1264,production_floor.employee_shifts.shift_end@primary,[],Clock out
+1265,production_floor.employee_shifts.shift_id@primary,[],Shift ID
+1266,production_floor.employee_shifts.shift_start@primary,[],Clock in
+1267,professional_teams.game_schedule.away_team@primary,[],Away team name
+1268,professional_teams.game_schedule.game_date@primary,[],Game date and time
+1269,professional_teams.game_schedule.game_id@primary,[],Game identifier
+1270,professional_teams.game_schedule.home_team@primary,[],Home team name
+1271,professional_teams.game_schedule.sport_type@primary,[],Basketball Football Soccer
+1272,professional_teams.game_schedule.tv_network@primary,[],Broadcast network
+1273,professional_teams.game_schedule.venue@primary,[],Venue name
+1274,professional_teams.player_roster.college@primary,[],College attended
+1275,professional_teams.player_roster.date_of_birth@primary,['PII'],Birth date
+1276,professional_teams.player_roster.first_name@primary,['PII'],Player first name
+1277,professional_teams.player_roster.height_inches@primary,[],Height in inches
+1278,professional_teams.player_roster.jersey_number@primary,[],Jersey number
+1279,professional_teams.player_roster.last_name@primary,['PII'],Player last name
+1280,professional_teams.player_roster.player_id@primary,['PII'],Player identifier
+1281,professional_teams.player_roster.position@primary,[],Playing position
+1282,professional_teams.player_roster.salary@primary,[],Current salary
+1283,professional_teams.player_roster.status@primary,[],Active Injured Retired
+1284,professional_teams.player_roster.weight_pounds@primary,[],Weight in pounds
+1285,property_insurance.home_policies.annual_premium@primary,[],Annual premium
+1286,property_insurance.home_policies.construction_type@primary,[],Wood Brick Concrete
+1287,property_insurance.home_policies.coverage_limit@primary,[],Coverage limit
+1288,property_insurance.home_policies.deductible@primary,[],Policy deductible
+1289,property_insurance.home_policies.home_features@primary,[],Pool Fireplace Security
+1290,property_insurance.home_policies.owner_name@primary,['PII'],Homeowner name
+1291,property_insurance.home_policies.owner_ssn@primary,['PII'],Owner SSN
+1292,property_insurance.home_policies.policy_end@primary,[],Policy end date
+1293,property_insurance.home_policies.policy_id@primary,['PII'],Home policy number
+1294,property_insurance.home_policies.policy_start@primary,[],Policy start date
+1295,property_insurance.home_policies.property_address@primary,['PII'],Insured property address
+1296,property_insurance.home_policies.property_value@primary,[],Property assessed value
+1297,property_insurance.home_policies.year_built@primary,[],Year property built
+1298,property_listings.commercial_listings.address@primary,[],Street address
+1299,property_listings.commercial_listings.is_available@primary,[],Availability flag
+1300,property_listings.commercial_listings.lease_rate@primary,[],Monthly lease rate
+1301,property_listings.commercial_listings.listing_id@primary,[],Listing ID
+1302,property_listings.commercial_listings.property_name@primary,[],Property name
+1303,property_listings.commercial_listings.property_type@primary,[],Office Retail Industrial
+1304,property_listings.commercial_listings.square_feet@primary,[],Total area
+1305,property_listings.commercial_listings.zoning_type@primary,[],Zoning classification
+1306,property_listings.residential_listings.bathrooms@primary,[],Number of bathrooms
+1307,property_listings.residential_listings.bedrooms@primary,[],Number of bedrooms
+1308,property_listings.residential_listings.city@primary,[],City
+1309,property_listings.residential_listings.listing_agent_id@primary,['PII'],Agent ID
+1310,property_listings.residential_listings.listing_id@primary,[],Listing ID
+1311,property_listings.residential_listings.listing_price@primary,[],Asking price
+1312,property_listings.residential_listings.mls_number@primary,[],MLS listing number
+1313,property_listings.residential_listings.property_address@primary,[],Street address
+1314,property_listings.residential_listings.property_type@primary,[],Single Condo Townhouse
+1315,property_listings.residential_listings.square_feet@primary,[],Living area sqft
+1316,property_listings.residential_listings.state@primary,[],State
+1317,property_listings.residential_listings.status@primary,[],Active Pending Sold
+1318,property_listings.residential_listings.year_built@primary,[],Year built
+1319,property_management.maintenance_requests.description@primary,[],Issue description
+1320,property_management.maintenance_requests.issue_type@primary,[],Plumbing Electrical HVAC
+1321,property_management.maintenance_requests.priority@primary,[],Low Medium High
+1322,property_management.maintenance_requests.request_id@primary,[],Request ID
+1323,property_management.maintenance_requests.status@primary,[],Open Assigned Complete
+1324,property_management.maintenance_requests.tenant_name@primary,['PII'],Tenant name
+1325,property_management.maintenance_requests.unit_number@primary,[],Unit reference
+1326,property_management.tenant_records.balance_due@primary,[],Outstanding balance
+1327,property_management.tenant_records.email@primary,['PII'],Email address
+1328,property_management.tenant_records.first_name@primary,['PII'],First name
+1329,property_management.tenant_records.last_name@primary,['PII'],Last name
+1330,property_management.tenant_records.lease_end@primary,[],Lease end date
+1331,property_management.tenant_records.lease_start@primary,[],Lease start date
+1332,property_management.tenant_records.monthly_rent@primary,[],Monthly rent
+1333,property_management.tenant_records.phone@primary,['PII'],Phone number
+1334,property_management.tenant_records.tenant_id@primary,['PII'],Tenant ID
+1335,property_management.tenant_records.unit_number@primary,[],Unit assigned
+1336,public_safety.incident_reports.description@primary,['PII'],Incident description
+1337,public_safety.incident_reports.incident_date@primary,[],Date and time
+1338,public_safety.incident_reports.incident_id@primary,[],Unique incident ID
+1339,public_safety.incident_reports.incident_type@primary,[],Type of incident
+1340,public_safety.incident_reports.location@primary,['PII'],Incident location
+1341,public_safety.incident_reports.officer_name@primary,['PII'],Officer name
+1342,public_safety.incident_reports.report_number@primary,[],Official report number
+1343,public_safety.incident_reports.reporting_officer_id@primary,['PII'],Officer badge number
+1344,public_safety.incident_reports.status@primary,[],Open UnderReview Closed
+1345,public_safety.incident_reports.suspect_name@primary,['PII'],Suspect name if known
+1346,public_safety.incident_reports.victim_name@primary,['PII'],Victim name if applicable
+1347,public_safety.vehicle_registrations.address@primary,['PII'],Owner address
+1348,public_safety.vehicle_registrations.expiration_date@primary,[],Expiry date
+1349,public_safety.vehicle_registrations.make@primary,[],Vehicle manufacturer
+1350,public_safety.vehicle_registrations.model@primary,[],Vehicle model
+1351,public_safety.vehicle_registrations.owner_first_name@primary,['PII'],Owner first name
+1352,public_safety.vehicle_registrations.owner_last_name@primary,['PII'],Owner last name
+1353,public_safety.vehicle_registrations.plate_number@primary,['PII'],License plate
+1354,public_safety.vehicle_registrations.registration_date@primary,[],Registration date
+1355,public_safety.vehicle_registrations.registration_id@primary,[],Registration ID
+1356,public_safety.vehicle_registrations.ssn_last_four@primary,['PII'],SSN last 4 digits
+1357,public_safety.vehicle_registrations.vin@primary,['PII'],Vehicle VIN
+1358,public_safety.vehicle_registrations.year@primary,[],Vehicle year
+1359,public_transit.ridership_data.alighting_count@primary,[],Alightings
+1360,public_transit.ridership_data.boarding_count@primary,[],Boardings
+1361,public_transit.ridership_data.date@primary,[],Date
+1362,public_transit.ridership_data.record_id@primary,[],Record ID
+1363,public_transit.ridership_data.route_id@primary,[],Route reference
+1364,public_transit.transit_routes.end_stop@primary,[],Last stop
+1365,public_transit.transit_routes.mode@primary,[],Bus Train Tram
+1366,public_transit.transit_routes.operator@primary,[],Transit agency
+1367,public_transit.transit_routes.route_id@primary,[],Route identifier
+1368,public_transit.transit_routes.route_name@primary,[],Route name
+1369,public_transit.transit_routes.start_stop@primary,[],First stop
+1370,public_transit.transit_routes.stops_count@primary,[],Number of stops
+1371,publishing_catalog.book_titles.author_first_name@primary,['PII'],Author first name
+1372,publishing_catalog.book_titles.author_last_name@primary,['PII'],Author last name
+1373,publishing_catalog.book_titles.book_id@primary,[],Unique book identifier
+1374,publishing_catalog.book_titles.genre@primary,[],Book genre
+1375,publishing_catalog.book_titles.is_bestseller@primary,[],Bestseller flag
+1376,publishing_catalog.book_titles.isbn@primary,[],ISBN-13 number
+1377,publishing_catalog.book_titles.page_count@primary,[],Number of pages
+1378,publishing_catalog.book_titles.publication_date@primary,[],Publication date
+1379,publishing_catalog.book_titles.publisher@primary,[],Publisher name
+1380,publishing_catalog.book_titles.title@primary,[],Book title
+1381,publishing_catalog.sales_records.book_id@primary,[],Book reference
+1382,publishing_catalog.sales_records.format@primary,[],Hardcover Paperback Ebook
+1383,publishing_catalog.sales_records.retailer@primary,[],Retailer name
+1384,publishing_catalog.sales_records.royalty_amount@primary,[],Royalty paid
+1385,publishing_catalog.sales_records.sale_date@primary,[],Sale date
+1386,publishing_catalog.sales_records.sale_id@primary,[],Sale record ID
+1387,publishing_catalog.sales_records.units_sold@primary,[],Quantity sold
+1388,quality_control.equipment_maintenance.equipment_id@primary,[],Equipment ID
+1389,quality_control.equipment_maintenance.equipment_name@primary,[],Name
+1390,quality_control.equipment_maintenance.last_maintenance_date@primary,[],Last service
+1391,quality_control.equipment_maintenance.location@primary,[],Location
+1392,quality_control.equipment_maintenance.maintenance_cost@primary,[],Cost
+1393,quality_control.equipment_maintenance.maintenance_vendor@primary,[],Vendor name
+1394,quality_control.equipment_maintenance.next_maintenance_date@primary,[],Next due
+1395,quality_control.equipment_maintenance.serial_number@primary,[],Serial number
+1396,quality_control.inspection_records.batch_number@primary,[],Batch ID
+1397,quality_control.inspection_records.defect_types@primary,[],Defect descriptions
+1398,quality_control.inspection_records.inspection_date@primary,[],Inspection time
+1399,quality_control.inspection_records.inspection_id@primary,[],Inspection ID
+1400,quality_control.inspection_records.inspector_name@primary,['PII'],Inspector
+1401,quality_control.inspection_records.product_id@primary,[],Product reference
+1402,quality_control.inspection_records.quantity_failed@primary,[],Failed count
+1403,quality_control.inspection_records.quantity_inspected@primary,[],Qty checked
+1404,quality_control.inspection_records.quantity_passed@primary,[],Passed count
+1405,quality_control.inspection_records.result@primary,[],Pass Fail Hold
+1406,regulatory_reporting.audit_records.action_type@primary,[],Create Read Update Delete
+1407,regulatory_reporting.audit_records.audit_id@primary,[],Audit entry ID
+1408,regulatory_reporting.audit_records.description@primary,[],Action description
+1409,regulatory_reporting.audit_records.ip_address@primary,['PII'],User IP address
+1410,regulatory_reporting.audit_records.record_id@primary,[],Record affected
+1411,regulatory_reporting.audit_records.table_name@primary,[],Table name
+1412,regulatory_reporting.audit_records.timestamp@primary,[],Action time
+1413,regulatory_reporting.audit_records.user_id@primary,['PII'],User who acted
+1414,regulatory_reporting.sec_filings.company_name@primary,[],Company name
+1415,regulatory_reporting.sec_filings.filed_by_user@primary,['PII'],User who filed
+1416,regulatory_reporting.sec_filings.filing_date@primary,[],Date filed
+1417,regulatory_reporting.sec_filings.filing_id@primary,[],SEC filing ID
+1418,regulatory_reporting.sec_filings.fiscal_quarter@primary,[],Fiscal quarter
+1419,regulatory_reporting.sec_filings.fiscal_year@primary,[],Fiscal year
+1420,regulatory_reporting.sec_filings.form_type@primary,[],10-K 10-Q 8-K etc
+1421,regulatory_reporting.sec_filings.net_income@primary,[],Net income reported
+1422,regulatory_reporting.sec_filings.revenue@primary,[],Reported revenue
+1423,regulatory_reporting.sec_filings.ticker_symbol@primary,[],Stock ticker
+1424,regulatory_reporting.sec_filings.total_assets@primary,[],Total assets
+1425,restaurant_operations.daily_sales.item_id@primary,[],Item sold
+1426,restaurant_operations.daily_sales.quantity@primary,[],Quantity sold
+1427,restaurant_operations.daily_sales.sale_id@primary,[],Daily sale record ID
+1428,restaurant_operations.daily_sales.server_id@primary,['PII'],Server who sold
+1429,restaurant_operations.daily_sales.table_number@primary,[],Table number
+1430,restaurant_operations.daily_sales.total_amount@primary,[],Line total
+1431,restaurant_operations.daily_sales.transaction_date@primary,[],Transaction date
+1432,restaurant_operations.daily_sales.unit_price@primary,[],Price per unit
+1433,restaurant_operations.employee_schedule.employee_id@primary,['PII'],Employee reference
+1434,restaurant_operations.employee_schedule.employee_name@primary,['PII'],Employee name
+1435,restaurant_operations.employee_schedule.hourly_rate@primary,[],Hourly pay rate
+1436,restaurant_operations.employee_schedule.role@primary,[],Chef Server Host Manager
+1437,restaurant_operations.employee_schedule.schedule_id@primary,[],Schedule entry ID
+1438,restaurant_operations.employee_schedule.shift_date@primary,[],Work date
+1439,restaurant_operations.employee_schedule.shift_end@primary,[],Shift end
+1440,restaurant_operations.employee_schedule.shift_start@primary,[],Shift start
+1441,restaurant_operations.menu_items.allergens@primary,[],Allergen information
+1442,restaurant_operations.menu_items.base_cost@primary,[],Ingredient cost
+1443,restaurant_operations.menu_items.calories@primary,[],Calorie count
+1444,restaurant_operations.menu_items.category@primary,[],Appetizer Main Dessert
+1445,restaurant_operations.menu_items.description@primary,[],Item description
+1446,restaurant_operations.menu_items.ingredients@primary,[],Ingredient list
+1447,restaurant_operations.menu_items.is_gluten_free@primary,[],Gluten-free flag
+1448,restaurant_operations.menu_items.is_vegetarian@primary,[],Vegetarian flag
+1449,restaurant_operations.menu_items.item_id@primary,[],Menu item ID
+1450,restaurant_operations.menu_items.item_name@primary,[],Dish name
+1451,restaurant_operations.menu_items.prep_time_minutes@primary,[],Preparation time
+1452,restaurant_operations.menu_items.selling_price@primary,[],Menu price
+1453,royalties.royalty_payments.agency_fee@primary,[],Agency commission
+1454,royalties.royalty_payments.artist_id@primary,['PII'],Artist reference
+1455,royalties.royalty_payments.gross_royalty@primary,[],Gross amount
+1456,royalties.royalty_payments.net_payment@primary,[],Net to artist
+1457,royalties.royalty_payments.payment_date@primary,[],Payment date
+1458,royalties.royalty_payments.payment_id@primary,[],Payment identifier
+1459,royalties.royalty_payments.rate_per_stream@primary,[],Rate per stream
+1460,royalties.royalty_payments.royalty_period@primary,[],Month Year
+1461,royalties.royalty_payments.status@primary,[],Pending Processed Paid
+1462,royalties.royalty_payments.streams@primary,[],Number of streams
+1463,royalties.royalty_payments.track_id@primary,[],Track reference
+1464,royalties.songwriting_credits.credit_id@primary,[],Credit record ID
+1465,royalties.songwriting_credits.ownership_percentage@primary,[],Ownership share
+1466,royalties.songwriting_credits.publisher_name@primary,[],Music publisher
+1467,royalties.songwriting_credits.track_id@primary,[],Track reference
+1468,royalties.songwriting_credits.writer_name@primary,['PII'],Writer name
+1469,royalties.songwriting_credits.writer_role@primary,[],Composer Lyricist Arranger
+1470,service_department.parts_inventory.cost@primary,[],Part cost
+1471,service_department.parts_inventory.list_price@primary,[],Retail price
+1472,service_department.parts_inventory.part_id@primary,[],Part number
+1473,service_department.parts_inventory.part_name@primary,[],Part description
+1474,service_department.parts_inventory.part_number_oem@primary,[],OEM part number
+1475,service_department.parts_inventory.quantity_on_hand@primary,[],Stock count
+1476,service_department.parts_inventory.reorder_point@primary,[],Reorder level
+1477,service_department.parts_inventory.supplier_name@primary,[],Supplier
+1478,service_department.parts_inventory.vehicle_model_fit@primary,[],Compatible models
+1479,service_department.service_tickets.actual_cost@primary,[],Final cost
+1480,service_department.service_tickets.customer_name@primary,['PII'],Customer name
+1481,service_department.service_tickets.description@primary,[],Issue description
+1482,service_department.service_tickets.estimated_cost@primary,[],Estimate
+1483,service_department.service_tickets.mileage@primary,[],Current mileage
+1484,service_department.service_tickets.phone@primary,['PII'],Contact phone
+1485,service_department.service_tickets.service_date@primary,[],Service date
+1486,service_department.service_tickets.service_type@primary,[],Oil Tire Brakes Engine
+1487,service_department.service_tickets.technician_id@primary,['PII'],Technician ID
+1488,service_department.service_tickets.ticket_id@primary,[],Service ticket ID
+1489,service_department.service_tickets.vehicle_vin@primary,['PII'],Vehicle VIN
+1490,service_department.service_tickets.warranty_work@primary,[],Warranty flag
+1491,shipping_operations.route_optimization.distance_miles@primary,[],Distance
+1492,shipping_operations.route_optimization.end_location@primary,[],End point
+1493,shipping_operations.route_optimization.estimated_time_minutes@primary,[],Est time
+1494,shipping_operations.route_optimization.fuel_cost@primary,[],Fuel estimate
+1495,shipping_operations.route_optimization.route_id@primary,[],Route ID
+1496,shipping_operations.route_optimization.start_location@primary,[],Start point
+1497,shipping_operations.route_optimization.vehicle_id@primary,[],Vehicle assigned
+1498,shipping_operations.shipment_tracking.actual_delivery@primary,[],Delivered date
+1499,shipping_operations.shipment_tracking.carrier@primary,[],Shipping carrier
+1500,shipping_operations.shipment_tracking.customer_address@primary,['PII'],Delivery address
+1501,shipping_operations.shipment_tracking.customer_name@primary,['PII'],Customer name
+1502,shipping_operations.shipment_tracking.estimated_delivery@primary,[],ETA
+1503,shipping_operations.shipment_tracking.order_number@primary,[],Order reference
+1504,shipping_operations.shipment_tracking.ship_date@primary,[],Ship date
+1505,shipping_operations.shipment_tracking.shipment_id@primary,[],Shipment ID
+1506,shipping_operations.shipment_tracking.shipping_cost@primary,[],Shipping charge
+1507,shipping_operations.shipment_tracking.status@primary,[],Pending Shipped Delivered
+1508,shipping_operations.shipment_tracking.tracking_number@primary,[],Tracking number
+1509,shipping_operations.warehouse_locations.address@primary,[],Address
+1510,shipping_operations.warehouse_locations.capacity_sqft@primary,[],Square footage
+1511,shipping_operations.warehouse_locations.city@primary,[],City
+1512,shipping_operations.warehouse_locations.contact_phone@primary,[],Phone
+1513,shipping_operations.warehouse_locations.manager_name@primary,['PII'],Manager
+1514,shipping_operations.warehouse_locations.state@primary,[],State
+1515,shipping_operations.warehouse_locations.warehouse_id@primary,[],Warehouse ID
+1516,shipping_operations.warehouse_locations.warehouse_name@primary,[],Name
+1517,software_licensing.installations.device_id@primary,[],Device reference
+1518,software_licensing.installations.device_name@primary,[],Device hostname
+1519,software_licensing.installations.install_date@primary,[],Installation date
+1520,software_licensing.installations.install_id@primary,[],Installation record ID
+1521,software_licensing.installations.installed_version@primary,[],Software version
+1522,software_licensing.installations.is_compliant@primary,[],Compliance flag
+1523,software_licensing.installations.last_use_date@primary,[],Last usage date
+1524,software_licensing.installations.license_id@primary,[],License reference
+1525,software_licensing.software_licenses.annual_cost@primary,[],Yearly cost
+1526,software_licensing.software_licenses.expiration_date@primary,[],License expiry
+1527,software_licensing.software_licenses.license_id@primary,[],License key ID
+1528,software_licensing.software_licenses.license_key@primary,[],License key string
+1529,software_licensing.software_licenses.license_type@primary,[],Perpetual Subscription OEM
+1530,software_licensing.software_licenses.owner_department@primary,[],Owner department
+1531,software_licensing.software_licenses.purchase_date@primary,[],Purchase date
+1532,software_licensing.software_licenses.seats_total@primary,[],Total licensed seats
+1533,software_licensing.software_licenses.seats_used@primary,[],Seats in use
+1534,software_licensing.software_licenses.software_name@primary,[],Software product name
+1535,software_licensing.software_licenses.vendor@primary,[],Software vendor
+1536,sports_betting.betting_lines.bet_type@primary,[],Spread Moneyline Total
+1537,sports_betting.betting_lines.game_id@primary,[],Game reference
+1538,sports_betting.betting_lines.line_id@primary,[],Betting line ID
+1539,sports_betting.betting_lines.line_value@primary,[],Line value
+1540,sports_betting.betting_lines.payout_odds@primary,[],Payout multiplier
+1541,sports_betting.wager_records.customer_id@primary,['PII'],Customer reference
+1542,sports_betting.wager_records.customer_name@primary,['PII'],Customer name
+1543,sports_betting.wager_records.email@primary,['PII'],Customer email
+1544,sports_betting.wager_records.potential_payout@primary,[],Potential win
+1545,sports_betting.wager_records.status@primary,[],Pending Won Lost Push
+1546,sports_betting.wager_records.wager_amount@primary,[],Wager amount
+1547,sports_betting.wager_records.wager_id@primary,[],Wager ID
+1548,store_operations.employee_shifts.break_duration_minutes@primary,[],Break time
+1549,store_operations.employee_shifts.employee_id@primary,['PII'],Employee reference
+1550,store_operations.employee_shifts.employee_name@primary,['PII'],Employee name
+1551,store_operations.employee_shifts.hourly_rate@primary,[],Hourly pay rate
+1552,store_operations.employee_shifts.role@primary,[],Cashier Stocker Manager
+1553,store_operations.employee_shifts.shift_date@primary,[],Work date
+1554,store_operations.employee_shifts.shift_end@primary,[],Shift end time
+1555,store_operations.employee_shifts.shift_id@primary,[],Shift record ID
+1556,store_operations.employee_shifts.shift_start@primary,[],Shift start time
+1557,store_operations.employee_shifts.store_id@primary,[],Store location
+1558,store_operations.store_locations.address@primary,[],Street address
+1559,store_operations.store_locations.city@primary,[],City
+1560,store_operations.store_locations.manager_name@primary,['PII'],Store manager
+1561,store_operations.store_locations.opening_date@primary,[],Opening date
+1562,store_operations.store_locations.phone_number@primary,[],Store phone
+1563,store_operations.store_locations.square_footage@primary,[],Store size
+1564,store_operations.store_locations.state@primary,[],State
+1565,store_operations.store_locations.store_id@primary,[],Store identifier
+1566,store_operations.store_locations.store_name@primary,[],Store display name
+1567,store_operations.store_locations.store_type@primary,[],Regular Outlet Warehouse
+1568,store_operations.store_locations.zip_code@primary,[],Postal code
+1569,store_operations.terminal_transactions.employee_id@primary,['PII'],Cashier ID
+1570,store_operations.terminal_transactions.end_time@primary,[],Transaction end
+1571,store_operations.terminal_transactions.start_time@primary,[],Transaction start
+1572,store_operations.terminal_transactions.subtotal@primary,[],Before tax
+1573,store_operations.terminal_transactions.tax@primary,[],Tax amount
+1574,store_operations.terminal_transactions.tender_type@primary,[],Payment type
+1575,store_operations.terminal_transactions.terminal_id@primary,[],POS terminal ID
+1576,store_operations.terminal_transactions.total@primary,[],Final total
+1577,store_operations.terminal_transactions.transaction_id@primary,[],Transaction number
+1578,student_enrollment.financial_aid.award_id@primary,[],Award identifier
+1579,student_enrollment.financial_aid.award_type@primary,[],Grant Scholarship Loan WorkStudy
+1580,student_enrollment.financial_aid.award_year@primary,[],Academic year of award
+1581,student_enrollment.financial_aid.disbursement_date@primary,[],Disbursement date
+1582,student_enrollment.financial_aid.federal_award@primary,[],Federal amount
+1583,student_enrollment.financial_aid.institutional_award@primary,[],School amount
+1584,student_enrollment.financial_aid.state_award@primary,[],State amount
+1585,student_enrollment.financial_aid.status@primary,[],Award status
+1586,student_enrollment.financial_aid.student_id@primary,['PII'],Student reference
+1587,student_enrollment.financial_aid.total_award@primary,[],Total award amount
+1588,student_enrollment.student_master.academic_level@primary,[],Undergrad Graduate PhD
+1589,student_enrollment.student_master.date_of_birth@primary,['PII'],Student DOB
+1590,student_enrollment.student_master.email@primary,['PII'],University email address
+1591,student_enrollment.student_master.enrollment_date@primary,[],Date enrolled
+1592,student_enrollment.student_master.enrollment_status@primary,[],Active Withdrawn Graduated
+1593,student_enrollment.student_master.first_name@primary,['PII'],Student first name
+1594,student_enrollment.student_master.gpa@primary,[],Current GPA
+1595,student_enrollment.student_master.home_address@primary,['PII'],Permanent home address
+1596,student_enrollment.student_master.last_name@primary,['PII'],Student last name
+1597,student_enrollment.student_master.major@primary,[],Declared major
+1598,student_enrollment.student_master.phone_number@primary,['PII'],Contact phone number
+1599,student_enrollment.student_master.ssn@primary,['PII'],Social Security Number
+1600,student_enrollment.student_master.student_id@primary,['PII'],Unique student ID
+1601,student_enrollment.transcript_records.course_id@primary,[],Course identifier
+1602,student_enrollment.transcript_records.course_name@primary,[],Course name
+1603,student_enrollment.transcript_records.credits@primary,[],Credit hours
+1604,student_enrollment.transcript_records.grade_points@primary,[],Points earned
+1605,student_enrollment.transcript_records.grade@primary,[],Letter grade
+1606,student_enrollment.transcript_records.instructor_name@primary,['PII'],Instructor name
+1607,student_enrollment.transcript_records.semester@primary,[],Fall Spring Summer
+1608,student_enrollment.transcript_records.student_id@primary,['PII'],Student reference
+1609,student_enrollment.transcript_records.transcript_id@primary,[],Transcript record ID
+1610,student_enrollment.transcript_records.year@primary,[],Academic year
+1611,supply_chain_management.delivery_schedules.customer_signature@primary,['PII'],Signature obtained
+1612,supply_chain_management.delivery_schedules.delivery_date@primary,[],Scheduled date
+1613,supply_chain_management.delivery_schedules.delivery_status@primary,[],Pending OnTime Delayed
+1614,supply_chain_management.delivery_schedules.driver_name@primary,['PII'],Driver name
+1615,supply_chain_management.delivery_schedules.schedule_id@primary,[],Schedule ID
+1616,supply_chain_management.delivery_schedules.shipment_id@primary,[],Shipment reference
+1617,supply_chain_management.delivery_schedules.time_slot@primary,[],Morning Afternoon Evening
+1618,supply_chain_management.inventory_transfers.from_warehouse_id@primary,[],Origin warehouse
+1619,supply_chain_management.inventory_transfers.product_sku@primary,[],Product SKU
+1620,supply_chain_management.inventory_transfers.quantity@primary,[],Quantity transferred
+1621,supply_chain_management.inventory_transfers.received_date@primary,[],Receipt date
+1622,supply_chain_management.inventory_transfers.status@primary,[],Pending InTransit Received
+1623,supply_chain_management.inventory_transfers.to_warehouse_id@primary,[],Destination warehouse
+1624,supply_chain_management.inventory_transfers.transfer_date@primary,[],Transfer date
+1625,supply_chain_management.inventory_transfers.transfer_id@primary,[],Transfer ID
+1626,supply_chain_management.vendor_contracts.contact_email@primary,['PII'],Email
+1627,supply_chain_management.vendor_contracts.contact_name@primary,['PII'],Contact person
+1628,supply_chain_management.vendor_contracts.contact_phone@primary,['PII'],Phone
+1629,supply_chain_management.vendor_contracts.contract_id@primary,[],Contract ID
+1630,supply_chain_management.vendor_contracts.contract_value@primary,[],Contract amount
+1631,supply_chain_management.vendor_contracts.end_date@primary,[],Contract end
+1632,supply_chain_management.vendor_contracts.payment_terms@primary,[],Net30 Net60
+1633,supply_chain_management.vendor_contracts.product_category@primary,[],Category supplied
+1634,supply_chain_management.vendor_contracts.start_date@primary,[],Contract start
+1635,supply_chain_management.vendor_contracts.status@primary,[],Active Expired Terminated
+1636,supply_chain_management.vendor_contracts.vendor_name@primary,[],Vendor name
+1637,supply_chain.purchase_orders.expected_delivery@primary,[],Expected date
+1638,supply_chain.purchase_orders.order_date@primary,[],Order date
+1639,supply_chain.purchase_orders.po_id@primary,[],PO number
+1640,supply_chain.purchase_orders.status@primary,[],Pending Shipped Received
+1641,supply_chain.purchase_orders.supplier_name@primary,[],Supplier
+1642,supply_chain.purchase_orders.total_amount@primary,[],Order total
+1643,supply_chain.warehouse_inventory.last_received_date@primary,[],Last receipt
+1644,supply_chain.warehouse_inventory.product_name@primary,[],Product name
+1645,supply_chain.warehouse_inventory.product_sku@primary,[],Product SKU
+1646,supply_chain.warehouse_inventory.quantity_on_hand@primary,[],Stock count
+1647,supply_chain.warehouse_inventory.quantity_reserved@primary,[],Reserved qty
+1648,supply_chain.warehouse_inventory.reorder_point@primary,[],Reorder threshold
+1649,supply_chain.warehouse_inventory.warehouse_id@primary,[],Warehouse ID
+1650,supply_chain.warehouse_inventory.warehouse_location@primary,[],Location
+1651,tutoring_services.session_logs.duration_minutes@primary,[],Length of session
+1652,tutoring_services.session_logs.payment_status@primary,[],Invoiced Paid
+1653,tutoring_services.session_logs.session_date@primary,[],Session date
+1654,tutoring_services.session_logs.session_id@primary,[],Session ID
+1655,tutoring_services.session_logs.student_id@primary,['PII'],Student reference
+1656,tutoring_services.session_logs.topics_covered@primary,[],Topics addressed
+1657,tutoring_services.session_logs.tutor_id@primary,['PII'],Tutor reference
+1658,tutoring_services.student_tutors.hourly_rate@primary,[],Rate charged
+1659,tutoring_services.student_tutors.record_id@primary,[],Match record ID
+1660,tutoring_services.student_tutors.session_count@primary,[],Sessions completed
+1661,tutoring_services.student_tutors.status@primary,[],Active Completed Paused
+1662,tutoring_services.student_tutors.student_email@primary,['PII'],Student email
+1663,tutoring_services.student_tutors.student_id@primary,['PII'],Student ID
+1664,tutoring_services.student_tutors.student_name@primary,['PII'],Student name
+1665,tutoring_services.student_tutors.subject@primary,[],Subject needed
+1666,tutoring_services.student_tutors.tutor_id@primary,['PII'],Assigned tutor
+1667,tutoring_services.student_tutors.tutor_name@primary,['PII'],Tutor name
+1668,user_accounts.employee_directory.ad_username@primary,['PII'],Active Directory username
+1669,user_accounts.employee_directory.department@primary,[],Department name
+1670,user_accounts.employee_directory.email_address@primary,['PII'],Corporate email address
+1671,user_accounts.employee_directory.employee_id@primary,['PII'],Unique employee ID
+1672,user_accounts.employee_directory.first_name@primary,['PII'],Employee first name
+1673,user_accounts.employee_directory.is_active@primary,[],Account active flag
+1674,user_accounts.employee_directory.job_title@primary,[],Job title
+1675,user_accounts.employee_directory.last_name@primary,['PII'],Employee last name
+1676,user_accounts.employee_directory.manager_id@primary,['PII'],Direct manager employee ID
+1677,user_accounts.employee_directory.phone_number@primary,['PII'],Desk phone extension
+1678,user_accounts.employee_directory.start_date@primary,[],Employment start date
+1679,user_accounts.password_history.created_date@primary,[],Set date
+1680,user_accounts.password_history.expires_date@primary,[],Expiration date
+1681,user_accounts.password_history.password_hash@primary,[],Hashed password
+1682,user_accounts.password_history.record_id@primary,[],Password record ID
+1683,user_accounts.password_history.user_id@primary,['PII'],User reference
+1684,user_accounts.system_permissions.access_level@primary,[],Read Write Admin
+1685,user_accounts.system_permissions.expiration_date@primary,[],Permission expiry
+1686,user_accounts.system_permissions.grant_date@primary,[],Permission grant time
+1687,user_accounts.system_permissions.granted_by@primary,['PII'],Grantor user ID
+1688,user_accounts.system_permissions.is_revoked@primary,[],Revocation flag
+1689,user_accounts.system_permissions.permission_id@primary,[],Permission record ID
+1690,user_accounts.system_permissions.resource_name@primary,[],Specific resource
+1691,user_accounts.system_permissions.resource_type@primary,[],Application Database Server
+1692,user_accounts.system_permissions.user_id@primary,['PII'],User reference
+1693,user_profiles.account_holder.account_created@primary,[],Account creation
+1694,user_profiles.account_holder.bio@primary,['PII'],Profile bio
+1695,user_profiles.account_holder.date_of_birth@primary,['PII'],Birth date
+1696,user_profiles.account_holder.email@primary,['PII'],Email address
+1697,user_profiles.account_holder.first_name@primary,['PII'],First name
+1698,user_profiles.account_holder.is_verified@primary,[],Verified badge
+1699,user_profiles.account_holder.last_name@primary,['PII'],Last name
+1700,user_profiles.account_holder.phone_number@primary,['PII'],Phone number
+1701,user_profiles.account_holder.user_id@primary,['PII'],User ID
+1702,user_profiles.account_holder.username@primary,['PII'],Username
+1703,user_profiles.follower_connections.connection_id@primary,[],Connection ID
+1704,user_profiles.follower_connections.followed_date@primary,[],When followed
+1705,user_profiles.follower_connections.follower_id@primary,['PII'],Follower user ID
+1706,user_profiles.follower_connections.user_id@primary,['PII'],User reference
+1707,utility_accounts.consumption_records.account_id@primary,['PII'],Account reference
+1708,utility_accounts.consumption_records.meter_read_date@primary,[],Read date
+1709,utility_accounts.consumption_records.reading_id@primary,[],Reading ID
+1710,utility_accounts.consumption_records.total_charge@primary,[],Bill amount
+1711,utility_accounts.consumption_records.usage_kwh@primary,[],Kilowatt hours used
+1712,utility_accounts.customer_accounts.account_id@primary,['PII'],Account ID
+1713,utility_accounts.customer_accounts.account_open_date@primary,[],Account start date
+1714,utility_accounts.customer_accounts.account_type@primary,[],Residential Commercial Industrial
+1715,utility_accounts.customer_accounts.balance_owed@primary,[],Outstanding balance
+1716,utility_accounts.customer_accounts.city@primary,[],City
+1717,utility_accounts.customer_accounts.customer_name@primary,['PII'],Customer name
+1718,utility_accounts.customer_accounts.meter_number@primary,[],Meter ID
+1719,utility_accounts.customer_accounts.rate_tier@primary,[],Rate classification
+1720,utility_accounts.customer_accounts.service_address@primary,['PII'],Service location
+1721,vehicle_sales.customer_leads.email@primary,['PII'],Email address
+1722,vehicle_sales.customer_leads.first_name@primary,['PII'],First name
+1723,vehicle_sales.customer_leads.last_name@primary,['PII'],Last name
+1724,vehicle_sales.customer_leads.lead_date@primary,[],Lead received date
+1725,vehicle_sales.customer_leads.lead_id@primary,['PII'],Lead ID
+1726,vehicle_sales.customer_leads.lead_source@primary,[],Website WalkIn Ad
+1727,vehicle_sales.customer_leads.phone@primary,['PII'],Phone number
+1728,vehicle_sales.customer_leads.preferred_contact_method@primary,[],Email Phone Text
+1729,vehicle_sales.customer_leads.salesperson_id@primary,['PII'],Assigned salesperson
+1730,vehicle_sales.customer_leads.trade_in_vin@primary,['PII'],Trade-in VIN
+1731,vehicle_sales.customer_leads.vehicle_interest@primary,[],Vehicle of interest
+1732,vehicle_sales.dealer_inventory.color@primary,[],Exterior color
+1733,vehicle_sales.dealer_inventory.condition@primary,[],New Used Certified
+1734,vehicle_sales.dealer_inventory.dealership_id@primary,[],Dealer ID
+1735,vehicle_sales.dealer_inventory.is_sold@primary,[],Sold flag
+1736,vehicle_sales.dealer_inventory.make@primary,[],Manufacturer
+1737,vehicle_sales.dealer_inventory.mileage@primary,[],Odometer reading
+1738,vehicle_sales.dealer_inventory.model@primary,[],Model name
+1739,vehicle_sales.dealer_inventory.msrp@primary,[],Manufacturer price
+1740,vehicle_sales.dealer_inventory.selling_price@primary,[],Dealer price
+1741,vehicle_sales.dealer_inventory.trim_level@primary,[],Trim package
+1742,vehicle_sales.dealer_inventory.vehicle_id@primary,[],Vehicle ID
+1743,vehicle_sales.dealer_inventory.vin@primary,[],Vehicle VIN
+1744,vehicle_sales.dealer_inventory.year@primary,[],Model year
+1745,veterinary_clinic.appointment_schedule.appointment_id@primary,[],Appointment ID
+1746,veterinary_clinic.appointment_schedule.doctor_name@primary,['PII'],Veterinarian
+1747,veterinary_clinic.appointment_schedule.owner_name@primary,['PII'],Owner name
+1748,veterinary_clinic.appointment_schedule.owner_phone@primary,['PII'],Owner phone
+1749,veterinary_clinic.appointment_schedule.pet_id@primary,[],Pet reference
+1750,veterinary_clinic.appointment_schedule.status@primary,[],Scheduled Completed Cancelled
+1751,veterinary_clinic.medical_history.diagnosis@primary,[],Diagnosis
+1752,veterinary_clinic.medical_history.pet_id@primary,[],Pet reference
+1753,veterinary_clinic.medical_history.record_id@primary,[],Record ID
+1754,veterinary_clinic.medical_history.total_charge@primary,[],Charge amount
+1755,veterinary_clinic.medical_history.treatment@primary,[],Treatment prescribed
+1756,wallet_management.transaction_history.amount@primary,[],Amount transferred
+1757,wallet_management.transaction_history.confirmations@primary,[],Block confirmations
+1758,wallet_management.transaction_history.counterparty_address@primary,[],Other party
+1759,wallet_management.transaction_history.direction@primary,[],Inbound Outbound
+1760,wallet_management.transaction_history.fees_paid@primary,[],Network fees
+1761,wallet_management.transaction_history.status@primary,[],Pending Confirmed Failed
+1762,wallet_management.transaction_history.timestamp@primary,[],Transaction time
+1763,wallet_management.transaction_history.tx_hash@primary,[],Transaction hash
+1764,wallet_management.transaction_history.tx_id@primary,[],Transaction ID
+1765,wallet_management.transaction_history.wallet_id@primary,['PII'],Wallet reference
+1766,wallet_management.wallet_addresses.balance@primary,[],Balance
+1767,wallet_management.wallet_addresses.created_date@primary,[],Creation date
+1768,wallet_management.wallet_addresses.crypto_currency@primary,[],BTC ETH SOL
+1769,wallet_management.wallet_addresses.is_active@primary,[],Active flag
+1770,wallet_management.wallet_addresses.last_activity@primary,[],Last transaction
+1771,wallet_management.wallet_addresses.owner_email@primary,['PII'],Email address
+1772,wallet_management.wallet_addresses.owner_name@primary,['PII'],Owner name
+1773,wallet_management.wallet_addresses.risk_score@primary,[],Risk assessment 1-100
+1774,wallet_management.wallet_addresses.wallet_address@primary,[],Blockchain address
+1775,wallet_management.wallet_addresses.wallet_id@primary,['PII'],Wallet ID
+1776,wallet_management.wallet_addresses.wallet_type@primary,[],Hot Cold Institutional

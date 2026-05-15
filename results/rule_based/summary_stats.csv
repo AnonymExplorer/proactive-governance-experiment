@@ -1,0 +1,2 @@
+timestamp,total_assets,tp,tn,fp,fn,precision,recall,f1,accuracy
+2026-05-04T17:52:07.023697,1776,259,1199,183,135,0.586,0.6574,0.6196,0.8209
